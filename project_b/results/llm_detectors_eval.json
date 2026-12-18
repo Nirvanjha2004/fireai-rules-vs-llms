@@ -1,0 +1,86 @@
+{
+  "renamed_or_dropped_column": {
+    "detection_rate_pct": 100.0,
+    "false_alarm_rate_pct": 0.0,
+    "cost_per_1m_usd": 1.66,
+    "throughput_rps": 12.3,
+    "sample_alert": "The dataset schema is invalid. The required column 'borough' is missing and has been incorrectly renamed to 'boro_name'."
+  },
+  "column_type_change": {
+    "detection_rate_pct": 100.0,
+    "false_alarm_rate_pct": 0.0,
+    "cost_per_1m_usd": 8.13,
+    "throughput_rps": 12.8,
+    "sample_alert": "Data quality check failed because rows 4, 10, and 19 contain non-numeric text values ('forty_point_seven', 'N/A', and '40.71N') in the latitude column instead o"
+  },
+  "date_format_switch": {
+    "detection_rate_pct": 100.0,
+    "false_alarm_rate_pct": 0.0,
+    "cost_per_1m_usd": 6.95,
+    "throughput_rps": 10.0,
+    "sample_alert": "A format switch was detected in the created_date field starting at row_id 30. While rows 20-29 follow the expected ISO-8601 format (YYYY-MM-DDTHH:MM:SS.000), ro"
+  },
+  "lat_lon_swapped": {
+    "detection_rate_pct": 100.0,
+    "false_alarm_rate_pct": 0.0,
+    "cost_per_1m_usd": 8.35,
+    "throughput_rps": 13.6,
+    "sample_alert": "Row IDs 3, 11, and 13 have their latitude and longitude values swapped, showing negative longitude-range values in the latitude field and positive latitude-rang"
+  },
+  "exact_duplicates": {
+    "detection_rate_pct": 100.0,
+    "false_alarm_rate_pct": 0.0,
+    "cost_per_1m_usd": 12.11,
+    "throughput_rps": 14.1,
+    "sample_alert": "Exact duplicate rows were detected in the dataset. Row IDs 40, 41, 42, 43, 44, and 45 are later duplicates of row IDs 33, 24, 25, 8, 19, and 30 respectively."
+  },
+  "near_duplicates": {
+    "detection_rate_pct": 100.0,
+    "false_alarm_rate_pct": 0.0,
+    "cost_per_1m_usd": 8.36,
+    "throughput_rps": 45.5,
+    "sample_alert": "Identified multiple near-duplicate records occurring within approximately 10 minutes of an earlier complaint with the same agency, complaint type, zip code, and"
+  },
+  "null_spike_agency": {
+    "detection_rate_pct": 100.0,
+    "false_alarm_rate_pct": 0.0,
+    "cost_per_1m_usd": 1.15,
+    "throughput_rps": 19.1,
+    "sample_alert": "NYPD shows an abnormal spike in empty values for both descriptor and resolution_description at 81.5%, significantly exceeding the near-0% baseline."
+  },
+  "closed_before_created": {
+    "detection_rate_pct": 100.0,
+    "false_alarm_rate_pct": 0.0,
+    "cost_per_1m_usd": 9.46,
+    "throughput_rps": 9.1,
+    "sample_alert": "Data quality check failed because closed_date is strictly earlier than created_date in rows 3, 9, and 18, indicating chronological inconsistencies in record tim"
+  },
+  "zip_borough_mismatch": {
+    "detection_rate_pct": 100.0,
+    "false_alarm_rate_pct": 0.0,
+    "cost_per_1m_usd": 6.36,
+    "throughput_rps": 7.9,
+    "sample_alert": "Row 8 contains a zip code starting with 104 (10472), which corresponds to the BRONX, but the stated borough is BROOKLYN. | Zip-borough mismatch detected in rows"
+  },
+  "complaint_descriptor_mismatch": {
+    "detection_rate_pct": 100.0,
+    "false_alarm_rate_pct": 0.0,
+    "cost_per_1m_usd": 5.96,
+    "throughput_rps": 9.0,
+    "sample_alert": "Found semantically mismatched complaint types and descriptors. Row 10 pairs 'Noise - Commercial' with 'Blocked - Construction' and Row 15 pairs 'Noise - Vehicle"
+  },
+  "resolution_contradicts_status": {
+    "detection_rate_pct": 100.0,
+    "false_alarm_rate_pct": 5.0,
+    "cost_per_1m_usd": 7.9,
+    "throughput_rps": 9.4,
+    "sample_alert": "Row IDs 9 and 16 have a status of 'Closed', but their resolution descriptions explicitly state that the service requests are still open, awaiting assignment, or"
+  },
+  "pii_in_free_text": {
+    "detection_rate_pct": 100.0,
+    "false_alarm_rate_pct": 0.0,
+    "cost_per_1m_usd": 8.22,
+    "throughput_rps": 9.7,
+    "sample_alert": "Rows 2, 5, 8, 14, and 16 contain PII in their resolution descriptions, specifically phone numbers, email addresses, and an individual person's name (David Kowal"
+  }
+}

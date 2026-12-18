@@ -1,0 +1,341 @@
+{
+  "dataset": "NYC 311 Service Requests (2023 stratified sample via Socrata API erm2-nwe9)",
+  "total_rows_profiled": 12000,
+  "clean_rows_after_strict_filter": 11417,
+  "agencies_count": 13,
+  "top_agencies": {
+    "NYPD": 6456,
+    "HPD": 2421,
+    "DSNY": 991,
+    "DEP": 517,
+    "DOT": 386,
+    "DPR": 317,
+    "DOHMH": 256,
+    "DOB": 249
+  },
+  "null_counts": {
+    "unique_key": 0,
+    "created_date": 0,
+    "closed_date": 140,
+    "agency": 0,
+    "complaint_type": 0,
+    "descriptor": 155,
+    "incident_zip": 106,
+    "borough": 0,
+    "status": 0,
+    "resolution_description": 29,
+    "latitude": 131,
+    "longitude": 131
+  },
+  "issues_found": [
+    {
+      "issue": "missing_closed_date",
+      "count": 140,
+      "pct": 1.17,
+      "examples": [
+        {
+          "unique_key": "56525372",
+          "agency": "DPR",
+          "complaint_type": "Damaged Tree",
+          "status": "In Progress",
+          "closed_date": ""
+        },
+        {
+          "unique_key": "56537015",
+          "agency": "DPR",
+          "complaint_type": "Overgrown Tree/Branches",
+          "status": "In Progress",
+          "closed_date": ""
+        },
+        {
+          "unique_key": "56533604",
+          "agency": "TLC",
+          "complaint_type": "Found Property",
+          "status": "In Progress",
+          "closed_date": ""
+        }
+      ]
+    },
+    {
+      "issue": "missing_incident_zip",
+      "count": 106,
+      "pct": 0.88,
+      "examples": [
+        {
+          "unique_key": "56529684",
+          "agency": "NYPD",
+          "complaint_type": "Encampment",
+          "status": "Closed",
+          "incident_zip": ""
+        },
+        {
+          "unique_key": "56536165",
+          "agency": "NYPD",
+          "complaint_type": "Panhandling",
+          "status": "Closed",
+          "incident_zip": ""
+        },
+        {
+          "unique_key": "56533187",
+          "agency": "DOT",
+          "complaint_type": "Ferry Complaint",
+          "status": "Closed",
+          "incident_zip": ""
+        }
+      ]
+    },
+    {
+      "issue": "missing_latitude",
+      "count": 131,
+      "pct": 1.09,
+      "examples": [
+        {
+          "unique_key": "56530078",
+          "agency": "NYPD",
+          "complaint_type": "Noise - Vehicle",
+          "status": "Closed",
+          "latitude": ""
+        },
+        {
+          "unique_key": "56533187",
+          "agency": "DOT",
+          "complaint_type": "Ferry Complaint",
+          "status": "Closed",
+          "latitude": ""
+        },
+        {
+          "unique_key": "56537742",
+          "agency": "DOT",
+          "complaint_type": "Traffic Signal Condition",
+          "status": "Closed",
+          "latitude": ""
+        }
+      ]
+    },
+    {
+      "issue": "missing_resolution_description",
+      "count": 29,
+      "pct": 0.24,
+      "examples": [
+        {
+          "unique_key": "56529351",
+          "agency": "DSNY",
+          "complaint_type": "Graffiti",
+          "status": "Closed",
+          "resolution_description": ""
+        },
+        {
+          "unique_key": "56535643",
+          "agency": "DPR",
+          "complaint_type": "Animal in a Park",
+          "status": "Closed",
+          "resolution_description": ""
+        },
+        {
+          "unique_key": "56533395",
+          "agency": "DPR",
+          "complaint_type": "Animal in a Park",
+          "status": "Closed",
+          "resolution_description": ""
+        }
+      ]
+    },
+    {
+      "issue": "missing_descriptor",
+      "count": 155,
+      "pct": 1.29,
+      "examples": [
+        {
+          "unique_key": "56534534",
+          "agency": "DHS",
+          "complaint_type": "Homeless Person Assistance",
+          "status": "Closed",
+          "descriptor": ""
+        },
+        {
+          "unique_key": "56531633",
+          "agency": "DHS",
+          "complaint_type": "Homeless Person Assistance",
+          "status": "Closed",
+          "descriptor": ""
+        },
+        {
+          "unique_key": "56536607",
+          "agency": "DHS",
+          "complaint_type": "Homeless Person Assistance",
+          "status": "Closed",
+          "descriptor": ""
+        }
+      ]
+    },
+    {
+      "issue": "unspecified_or_invalid_borough",
+      "count": 9,
+      "pct": 0.07,
+      "value_breakdown": {
+        "Unspecified": 9
+      },
+      "examples": [
+        {
+          "unique_key": "56533187",
+          "agency": "DOT",
+          "complaint_type": "Ferry Complaint",
+          "borough": "Unspecified",
+          "incident_zip": ""
+        },
+        {
+          "unique_key": "56535593",
+          "agency": "DSNY",
+          "complaint_type": "Dirty Condition",
+          "borough": "Unspecified",
+          "incident_zip": "11356"
+        },
+        {
+          "unique_key": "56531825",
+          "agency": "TLC",
+          "complaint_type": "Taxi Complaint",
+          "borough": "Unspecified",
+          "incident_zip": ""
+        }
+      ]
+    },
+    {
+      "issue": "closed_before_created",
+      "count": 0,
+      "pct": 0.0,
+      "examples": []
+    },
+    {
+      "issue": "status_vs_closed_date_contradiction",
+      "closed_missing_date_count": 101,
+      "open_with_closed_date_count": 5,
+      "count": 106,
+      "pct": 0.88,
+      "examples": [
+        {
+          "unique_key": "58197600",
+          "agency": "DHS",
+          "status": "Closed",
+          "created_date": "2023-07-15T00:50:50.000",
+          "closed_date": ""
+        },
+        {
+          "unique_key": "58196018",
+          "agency": "DHS",
+          "status": "Closed",
+          "created_date": "2023-07-15T00:55:27.000",
+          "closed_date": ""
+        },
+        {
+          "unique_key": "57322520",
+          "agency": "DOB",
+          "status": "Open",
+          "created_date": "2023-04-15T01:26:40.000",
+          "closed_date": "2023-04-15T01:26:40.000"
+        },
+        {
+          "unique_key": "57328582",
+          "agency": "DOT",
+          "status": "Assigned",
+          "created_date": "2023-04-15T09:40:00.000",
+          "closed_date": "2023-04-15T12:15:00.000"
+        }
+      ]
+    },
+    {
+      "issue": "malformed_or_non_nyc_zip",
+      "count": 0,
+      "pct": 0.0,
+      "examples": []
+    },
+    {
+      "issue": "zip_borough_inconsistency_in_raw",
+      "count": 2,
+      "pct": 0.017,
+      "examples": [
+        {
+          "unique_key": "56533629",
+          "incident_zip": "10463",
+          "borough": "MANHATTAN",
+          "complaint_type": "HEAT/HOT WATER"
+        },
+        {
+          "unique_key": "57323160",
+          "incident_zip": "10463",
+          "borough": "MANHATTAN",
+          "complaint_type": "Noise - Residential"
+        }
+      ]
+    },
+    {
+      "issue": "duplicate_and_burst_records",
+      "exact_unique_key_dupes": 0,
+      "identical_timestamp_location_complaint_dupes": 113,
+      "count": 113,
+      "pct": 0.94,
+      "examples": [
+        {
+          "unique_key": "56533302",
+          "created_date": "2023-01-15T00:00:00.000",
+          "agency": "DOHMH",
+          "complaint_type": "Food Poisoning",
+          "incident_zip": "11101"
+        },
+        {
+          "unique_key": "56532399",
+          "created_date": "2023-01-15T00:00:00.000",
+          "agency": "DOHMH",
+          "complaint_type": "Food Poisoning",
+          "incident_zip": "11101"
+        },
+        {
+          "unique_key": "56531887",
+          "created_date": "2023-01-15T01:04:37.000",
+          "agency": "HPD",
+          "complaint_type": "ELECTRIC",
+          "incident_zip": "10466"
+        },
+        {
+          "unique_key": "56537939",
+          "created_date": "2023-01-15T01:04:37.000",
+          "agency": "HPD",
+          "complaint_type": "ELECTRIC",
+          "incident_zip": "10466"
+        }
+      ]
+    },
+    {
+      "issue": "phone_or_email_in_free_text",
+      "phone_matches": 316,
+      "email_matches": 16,
+      "count": 317,
+      "pct": 2.64,
+      "examples": [
+        {
+          "unique_key": "56535273",
+          "agency": "DOB",
+          "complaint_type": "Plumbing",
+          "resolution_description": "The Department of Buildings attempted to investigate this complaint twice but could not gain access to the location. If the problem still exists, please call 311 and file a new complaint with additional access information. If you are outside of New York City, please call (212) NEW-YORK (212-639-9675)."
+        },
+        {
+          "unique_key": "56535183",
+          "agency": "DEP",
+          "complaint_type": "Noise",
+          "resolution_description": "The Department of Environmental Protection (DEP) didn't observe a violation of the NYC Air or Noise Code at the time of inspection and couldn't issue a summons.  If the problem still exists, please go to nyc.gov/311 or call 311 to file a new Service Request. If you're outside of New York City, please call (212) NEW-YORK (212-639-9675)."
+        },
+        {
+          "unique_key": "56533117",
+          "agency": "DOB",
+          "complaint_type": "Special Projects Inspection Team (SPIT)",
+          "resolution_description": "The Department of Buildings attempted to investigate this complaint twice but could not gain access to the location. If the problem still exists, please call 311 and file a new complaint with additional access information. If you are outside of New York City, please call (212) NEW-YORK (212-639-9675)."
+        }
+      ]
+    },
+    {
+      "issue": "open_status_with_resolved_text",
+      "count": 0,
+      "pct": 0.0,
+      "examples": []
+    }
+  ]
+}

@@ -1,0 +1,972 @@
+{
+  "raw_rows": 12000,
+  "clean_rows": 11417,
+  "zip_to_borough": {
+    "10000": "MANHATTAN",
+    "10001": "MANHATTAN",
+    "10002": "MANHATTAN",
+    "10003": "MANHATTAN",
+    "10004": "MANHATTAN",
+    "10005": "MANHATTAN",
+    "10006": "MANHATTAN",
+    "10007": "MANHATTAN",
+    "10009": "MANHATTAN",
+    "10010": "MANHATTAN",
+    "10011": "MANHATTAN",
+    "10012": "MANHATTAN",
+    "10013": "MANHATTAN",
+    "10014": "MANHATTAN",
+    "10016": "MANHATTAN",
+    "10017": "MANHATTAN",
+    "10018": "MANHATTAN",
+    "10019": "MANHATTAN",
+    "10020": "MANHATTAN",
+    "10021": "MANHATTAN",
+    "10022": "MANHATTAN",
+    "10023": "MANHATTAN",
+    "10024": "MANHATTAN",
+    "10025": "MANHATTAN",
+    "10026": "MANHATTAN",
+    "10027": "MANHATTAN",
+    "10028": "MANHATTAN",
+    "10029": "MANHATTAN",
+    "10030": "MANHATTAN",
+    "10031": "MANHATTAN",
+    "10032": "MANHATTAN",
+    "10033": "MANHATTAN",
+    "10034": "MANHATTAN",
+    "10035": "MANHATTAN",
+    "10036": "MANHATTAN",
+    "10037": "MANHATTAN",
+    "10038": "MANHATTAN",
+    "10039": "MANHATTAN",
+    "10040": "MANHATTAN",
+    "10044": "MANHATTAN",
+    "10065": "MANHATTAN",
+    "10069": "MANHATTAN",
+    "10075": "MANHATTAN",
+    "10103": "MANHATTAN",
+    "10128": "MANHATTAN",
+    "10151": "MANHATTAN",
+    "10153": "MANHATTAN",
+    "10280": "MANHATTAN",
+    "10301": "STATEN ISLAND",
+    "10302": "STATEN ISLAND",
+    "10303": "STATEN ISLAND",
+    "10304": "STATEN ISLAND",
+    "10305": "STATEN ISLAND",
+    "10306": "STATEN ISLAND",
+    "10307": "STATEN ISLAND",
+    "10308": "STATEN ISLAND",
+    "10309": "STATEN ISLAND",
+    "10310": "STATEN ISLAND",
+    "10312": "STATEN ISLAND",
+    "10314": "STATEN ISLAND",
+    "10451": "BRONX",
+    "10452": "BRONX",
+    "10453": "BRONX",
+    "10454": "BRONX",
+    "10455": "BRONX",
+    "10456": "BRONX",
+    "10457": "BRONX",
+    "10458": "BRONX",
+    "10459": "BRONX",
+    "10460": "BRONX",
+    "10461": "BRONX",
+    "10462": "BRONX",
+    "10463": "BRONX",
+    "10464": "BRONX",
+    "10465": "BRONX",
+    "10466": "BRONX",
+    "10467": "BRONX",
+    "10468": "BRONX",
+    "10469": "BRONX",
+    "10470": "BRONX",
+    "10471": "BRONX",
+    "10472": "BRONX",
+    "10473": "BRONX",
+    "10474": "BRONX",
+    "10475": "BRONX",
+    "11004": "QUEENS",
+    "11040": "QUEENS",
+    "11101": "QUEENS",
+    "11102": "QUEENS",
+    "11103": "QUEENS",
+    "11104": "QUEENS",
+    "11105": "QUEENS",
+    "11106": "QUEENS",
+    "11109": "QUEENS",
+    "11201": "BROOKLYN",
+    "11203": "BROOKLYN",
+    "11204": "BROOKLYN",
+    "11205": "BROOKLYN",
+    "11206": "BROOKLYN",
+    "11207": "BROOKLYN",
+    "11208": "BROOKLYN",
+    "11209": "BROOKLYN",
+    "11210": "BROOKLYN",
+    "11211": "BROOKLYN",
+    "11212": "BROOKLYN",
+    "11213": "BROOKLYN",
+    "11214": "BROOKLYN",
+    "11215": "BROOKLYN",
+    "11216": "BROOKLYN",
+    "11217": "BROOKLYN",
+    "11218": "BROOKLYN",
+    "11219": "BROOKLYN",
+    "11220": "BROOKLYN",
+    "11221": "BROOKLYN",
+    "11222": "BROOKLYN",
+    "11223": "BROOKLYN",
+    "11224": "BROOKLYN",
+    "11225": "BROOKLYN",
+    "11226": "BROOKLYN",
+    "11228": "BROOKLYN",
+    "11229": "BROOKLYN",
+    "11230": "BROOKLYN",
+    "11231": "BROOKLYN",
+    "11232": "BROOKLYN",
+    "11233": "BROOKLYN",
+    "11234": "BROOKLYN",
+    "11235": "BROOKLYN",
+    "11236": "BROOKLYN",
+    "11237": "BROOKLYN",
+    "11238": "BROOKLYN",
+    "11239": "BROOKLYN",
+    "11249": "BROOKLYN",
+    "11354": "QUEENS",
+    "11355": "QUEENS",
+    "11356": "QUEENS",
+    "11357": "QUEENS",
+    "11358": "QUEENS",
+    "11360": "QUEENS",
+    "11361": "QUEENS",
+    "11362": "QUEENS",
+    "11363": "QUEENS",
+    "11364": "QUEENS",
+    "11365": "QUEENS",
+    "11366": "QUEENS",
+    "11367": "QUEENS",
+    "11368": "QUEENS",
+    "11369": "QUEENS",
+    "11370": "QUEENS",
+    "11372": "QUEENS",
+    "11373": "QUEENS",
+    "11374": "QUEENS",
+    "11375": "QUEENS",
+    "11377": "QUEENS",
+    "11378": "QUEENS",
+    "11379": "QUEENS",
+    "11385": "QUEENS",
+    "11411": "QUEENS",
+    "11412": "QUEENS",
+    "11413": "QUEENS",
+    "11414": "QUEENS",
+    "11415": "QUEENS",
+    "11416": "QUEENS",
+    "11417": "QUEENS",
+    "11418": "QUEENS",
+    "11419": "QUEENS",
+    "11420": "QUEENS",
+    "11421": "QUEENS",
+    "11422": "QUEENS",
+    "11423": "QUEENS",
+    "11426": "QUEENS",
+    "11427": "QUEENS",
+    "11428": "QUEENS",
+    "11429": "QUEENS",
+    "11430": "QUEENS",
+    "11432": "QUEENS",
+    "11433": "QUEENS",
+    "11434": "QUEENS",
+    "11435": "QUEENS",
+    "11436": "QUEENS",
+    "11691": "QUEENS",
+    "11692": "QUEENS",
+    "11693": "QUEENS",
+    "11694": "QUEENS"
+  },
+  "allowed_descriptors": {
+    "APPLIANCE": [
+      "ELECTRIC/GAS RANGE",
+      "REFRIGERATOR"
+    ],
+    "Abandoned Bike": [
+      "Chained to Public Property"
+    ],
+    "Abandoned Vehicle": [
+      "With License Plate"
+    ],
+    "Air Quality": [
+      "Air: Odor/Fumes, Vehicle Idling (AD3)",
+      "Air: Smoke, Vehicular (AA4)"
+    ],
+    "Animal in a Park": [
+      "Dog Off Leash",
+      "Injured Wildlife"
+    ],
+    "Animal-Abuse": [
+      "Neglected"
+    ],
+    "Bike/Roller/Skate Chronic": [
+      "N/A"
+    ],
+    "Blocked Driveway": [
+      "No Access",
+      "Partial Access"
+    ],
+    "Boilers": [
+      "Boiler - Defective/Inoperative/No Permit"
+    ],
+    "Building/Use": [
+      "Illegal Conversion Of Residential Building/Space",
+      "Illegal. Commercial Use In Resident Zone",
+      "No Certificate Of Occupancy/Illegal/Contrary To CO",
+      "Zoning - Non-Conforming/Illegal Vehicle Storage"
+    ],
+    "Commercial Disposal Complaint": [
+      "No Private Carter",
+      "Private Carter Decal Not Posted"
+    ],
+    "Consumer Complaint": [
+      "Retail Store"
+    ],
+    "Curb Condition": [
+      "Defacement"
+    ],
+    "DOOR/WINDOW": [
+      "DOOR",
+      "DOOR FRAME",
+      "WINDOW FRAME",
+      "WINDOW PANE"
+    ],
+    "Damaged Tree": [
+      "Branch Cracked and Will Fall",
+      "Branch or Limb Has Fallen Down",
+      "Entire Tree Has Fallen Down",
+      "Tree Alive - in Poor Condition",
+      "Tree Leaning/Uprooted"
+    ],
+    "Dead Animal": [
+      "Cat",
+      "Opossum",
+      "Raccoon"
+    ],
+    "Dead/Dying Tree": [
+      "Planted More Than 2 Years Ago"
+    ],
+    "Derelict Vehicles": [
+      "Derelict Vehicles"
+    ],
+    "Dirty Condition": [
+      "Broken Glass",
+      "Debris from Car Accident",
+      "Dog Waste",
+      "Trash"
+    ],
+    "Drinking": [
+      "In Public",
+      "Underage - Licensed Est"
+    ],
+    "Drug Activity": [
+      "Use Indoor",
+      "Use Outside"
+    ],
+    "Dumpster Complaint": [
+      "Overflowing"
+    ],
+    "ELECTRIC": [
+      "LIGHTING",
+      "NO LIGHTING",
+      "OUTLET/SWITCH",
+      "POWER OUTAGE",
+      "WIRING"
+    ],
+    "ELEVATOR": [
+      "MAINTENANCE"
+    ],
+    "Electrical": [
+      "Electrical Wiring Defective/Exposed"
+    ],
+    "Electronics Waste Appointment": [
+      "Ewaste appointment"
+    ],
+    "Elevator": [
+      "Elevator - Multiple Devices On Property",
+      "Elevator - Single Device On Property/No Alternate Service"
+    ],
+    "Emergency Response Team (ERT)": [
+      "After Hours Work - Illegal"
+    ],
+    "Encampment": [
+      "N/A"
+    ],
+    "FLOORING/STAIRS": [
+      "FLOOR"
+    ],
+    "Food Establishment": [
+      "Food Worker Activity",
+      "Rodents/Insects/Garbage"
+    ],
+    "Food Poisoning": [
+      "1 or 2",
+      "3 or More"
+    ],
+    "For Hire Vehicle Complaint": [
+      "Driver Complaint - Non Passenger",
+      "Driver Complaint - Passenger"
+    ],
+    "GENERAL": [
+      "BELL/BUZZER/INTERCOM",
+      "CABINET",
+      "COOKING GAS",
+      "JANITOR/SUPER",
+      "MAILBOX",
+      "SIGNAGE MISSING",
+      "VENTILATION SYSTEM"
+    ],
+    "General Construction/Plumbing": [
+      "Building - Vacant, Open And Unguarded",
+      "Building Permit - None",
+      "Building Shaking/Vibrating/Structural Stability",
+      "Cons - Contrary/Beyond Approved Plans/Permits",
+      "Curb Cut/Driveway/Carport - Illegal",
+      "Debris - Falling Or In Danger Of Falling",
+      "Egress - Doors Locked/Blocked/Improper/No Secondary Means",
+      "Failure To Maintain",
+      "Fence - None/Inadequate",
+      "Sidewalk Shed/Pipe Scafford - Inadequate Defective/None",
+      "Wall/Retaining Wall - Bulging/Cracked",
+      "Working Contrary To Stop Work Order"
+    ],
+    "Graffiti": [
+      "Graffiti",
+      "Police Report Not Requested"
+    ],
+    "HEAT/HOT WATER": [
+      "APARTMENT ONLY",
+      "ENTIRE BUILDING"
+    ],
+    "Illegal Dumping": [
+      "Chronic Dumping",
+      "Removal Request"
+    ],
+    "Illegal Fireworks": [
+      "N/A"
+    ],
+    "Illegal Parking": [
+      "Blocked Bike Lane",
+      "Blocked Crosswalk",
+      "Blocked Hydrant",
+      "Blocked Sidewalk",
+      "Commercial Overnight Parking",
+      "Double Parked Blocking Traffic",
+      "Double Parked Blocking Vehicle",
+      "License Plate Obscured",
+      "Overnight Commercial Storage",
+      "Paper License Plates",
+      "Parking Permit Improper Use",
+      "Posted Parking Sign Violation",
+      "Unauthorized Bus Layover"
+    ],
+    "Illegal Posting": [
+      "Poster or Sign"
+    ],
+    "Illegal Tree Damage": [
+      "Branches Damaged",
+      "Trunk Damaged"
+    ],
+    "Indoor Air Quality": [
+      "Chemical Vapors/Gases/Odors",
+      "Dust from Construction",
+      "Other (Explain Below)",
+      "Sewage Odor",
+      "Ventilation"
+    ],
+    "Lead": [
+      "Lead Kit Request (Residential) (L10)"
+    ],
+    "Litter Basket Complaint": [
+      "Overflowing"
+    ],
+    "Litter Basket Request": [
+      "New Basket",
+      "Replacement Basket"
+    ],
+    "Lost Property": [
+      "Bag/Wallet",
+      "Electronics/Phones"
+    ],
+    "Maintenance or Facility": [
+      "Broken Glass",
+      "Garbage or Litter",
+      "Graffiti or Vandalism",
+      "Grass/Weeds",
+      "Hours of Operation",
+      "Rodent Sighting",
+      "Structure - Outdoors",
+      "Unsecured Facility"
+    ],
+    "Missed Collection": [
+      "Bulky Recycling",
+      "Bulky Trash",
+      "Compost",
+      "Recycling - Metal/Glass/Rigid Plastic",
+      "Recycling - Paper",
+      "Recycling - Paper/Metal/Glass/Rigid Plastic",
+      "Trash",
+      "Trash and Bulky Trash"
+    ],
+    "Mobile Food Vendor": [
+      "Food Worker Activity"
+    ],
+    "New Tree Request": [
+      "For One Address"
+    ],
+    "Noise": [
+      "Noise, Barking Dog (NR5)",
+      "Noise:  lawn care equipment (NCL)",
+      "Noise: Alarms (NR3)",
+      "Noise: Construction Before/After Hours (NM1)",
+      "Noise: Construction Equipment (NC1)",
+      "Noise: Jack Hammering (NC2)",
+      "Noise: air condition/ventilation equipment (NV1)"
+    ],
+    "Noise - Commercial": [
+      "Banging/Pounding",
+      "Car/Truck Horn",
+      "Car/Truck Music",
+      "Loud Music/Party",
+      "Loud Talking"
+    ],
+    "Noise - Helicopter": [
+      "NYPD",
+      "News Gathering",
+      "Other"
+    ],
+    "Noise - Park": [
+      "Loud Music/Party",
+      "Loud Talking"
+    ],
+    "Noise - Residential": [
+      "Banging/Pounding",
+      "Loud Music/Party",
+      "Loud Talking",
+      "Loud Television"
+    ],
+    "Noise - Street/Sidewalk": [
+      "Loud Music/Party",
+      "Loud Talking"
+    ],
+    "Noise - Vehicle": [
+      "Car/Truck Horn",
+      "Car/Truck Music",
+      "Engine Idling"
+    ],
+    "Non-Emergency Police Matter": [
+      "Other (complaint details)",
+      "Trespassing"
+    ],
+    "Obstruction": [
+      "Cone",
+      "Merchandise",
+      "Trash or Recycling"
+    ],
+    "Outdoor Dining": [
+      "Sidewalk Zone Blocked",
+      "Site Setup Condition"
+    ],
+    "Overgrown Tree/Branches": [
+      "Blocking Street",
+      "Dead Branches in Tree",
+      "Hitting Building",
+      "Hitting Phone/Cable Lines",
+      "Hitting Power Lines"
+    ],
+    "PAINT/PLASTER": [
+      "CEILING",
+      "WALL"
+    ],
+    "PLUMBING": [
+      "BASIN/SINK",
+      "BATHTUB/SHOWER",
+      "RADIATOR",
+      "STEAM PIPE/RISER",
+      "TOILET",
+      "WATER SUPPLY"
+    ],
+    "Panhandling": [
+      "N/A"
+    ],
+    "Real Time Enforcement": [
+      "Work Without A Permit - Occupied Multiple Dwelling"
+    ],
+    "Residential Disposal Complaint": [
+      "Trash or Recycling Not Secure",
+      "Waste Left in Front of Other Residence",
+      "Waste Set Out Too Early or Too Late"
+    ],
+    "Rodent": [
+      "Condition Attracting Rodents",
+      "Mouse Sighting",
+      "Rat Sighting",
+      "Signs of Rodents"
+    ],
+    "Root/Sewer/Sidewalk Condition": [
+      "Trees and Sidewalks Program"
+    ],
+    "SAFETY": [
+      "CARBON MONOXIDE DETECTOR",
+      "FIRE ESCAPE",
+      "SMOKE DETECTOR",
+      "WINDOW GUARD BROKEN/MISSING"
+    ],
+    "Sanitation Worker or Vehicle Complaint": [
+      "Inappropriate Behavior",
+      "Noise",
+      "Spilled Garbage"
+    ],
+    "Sewer": [
+      "Catch Basin Clogged/Flooding (Use Comments) (SC)",
+      "Sewer Backup (Use Comments) (SA)",
+      "Street Flooding (SJ)"
+    ],
+    "Sidewalk Condition": [
+      "Blocked - Construction",
+      "Broken Sidewalk",
+      "Sidewalk Violation"
+    ],
+    "Smoking": [
+      "Smoking Violation"
+    ],
+    "Special Projects Inspection Team (SPIT)": [
+      "Illegal Hotel Rooms In Residential Building",
+      "Sign/Awning/Marquee - Illegal/No Permit"
+    ],
+    "Street Condition": [
+      "Blocked - Construction",
+      "Cave-in",
+      "Defective Hardware",
+      "Failed Street Repair",
+      "Line/Marking - Faded",
+      "Plate Condition - Noisy",
+      "Pothole",
+      "Rough, Pitted or Cracked Roads"
+    ],
+    "Street Light Condition": [
+      "Street Light Out"
+    ],
+    "Street Sign - Damaged": [
+      "No Parking, Standing, Stopping",
+      "Other/Unknown",
+      "St Name - Attached to Pole"
+    ],
+    "Street Sign - Dangling": [
+      "Other/Unknown"
+    ],
+    "Street Sign - Missing": [
+      "St Name - Attached to Pole",
+      "Stop"
+    ],
+    "Street Sweeping Complaint": [
+      "Inadequate Sweeping",
+      "Street Not Swept"
+    ],
+    "Taxi Complaint": [
+      "Driver Complaint - Passenger"
+    ],
+    "Traffic": [
+      "Drag Racing"
+    ],
+    "Traffic Signal Condition": [
+      "Controller",
+      "Controller Cabinet",
+      "Ped Flasher",
+      "Pedestrian Signal",
+      "Veh Signal Lamp",
+      "Wireless"
+    ],
+    "UNSANITARY CONDITION": [
+      "GARBAGE/RECYCLING STORAGE",
+      "MOLD",
+      "PESTS",
+      "SEWAGE"
+    ],
+    "Unleashed Dog": [
+      "Unleashed Dog in Public"
+    ],
+    "Unsanitary Animal Pvt Property": [
+      "Dog"
+    ],
+    "Urinating in Public": [
+      "N/A"
+    ],
+    "Vendor Enforcement": [
+      "Food Vendor",
+      "Non-Food Vendor"
+    ],
+    "Violation of Park Rules": [
+      "Obstructing Public Use",
+      "Unlicensed Vendors"
+    ],
+    "WATER LEAK": [
+      "DAMP SPOT",
+      "HEAVY FLOW",
+      "SLOW LEAK"
+    ],
+    "Water Conservation": [
+      "Illegal Use Of A Hydrant (CIN)"
+    ],
+    "Water System": [
+      "Dirty Water (WE)",
+      "Hydrant Defective (WC2)",
+      "Hydrant Leaking (WC1)",
+      "Hydrant Running (WC3)",
+      "Hydrant Running Full (WA4)",
+      "LOW WATER PRESSURE - WLWP",
+      "Leak (Use Comments) (WA2)",
+      "No Water (WNW)",
+      "Possible Water Main Break (Use Comments) (WA1)"
+    ]
+  },
+  "pair_pmi": {
+    "APPLIANCE|||ELECTRIC/GAS RANGE": 8.0866,
+    "APPLIANCE|||REFRIGERATOR": 8.0866,
+    "Abandoned Bike|||Chained to Public Property": 10.157,
+    "Abandoned Vehicle|||With License Plate": 6.1039,
+    "Air Quality|||Air: Odor/Fumes, Vehicle Idling (AD3)": 10.0195,
+    "Air Quality|||Air: Smoke, Vehicular (AA4)": 10.0195,
+    "Animal in a Park|||Dog Off Leash": 9.7785,
+    "Animal in a Park|||Injured Wildlife": 9.7785,
+    "Animal-Abuse|||Neglected": 9.572,
+    "Bike/Roller/Skate Chronic|||N/A": 6.6334,
+    "Blocked Driveway|||No Access": 4.0866,
+    "Blocked Driveway|||Partial Access": 4.0866,
+    "Boilers|||Boiler - Defective/Inoperative/No Permit": 11.4789,
+    "Building/Use|||Illegal Conversion Of Residential Building/Space": 8.0866,
+    "Building/Use|||Illegal. Commercial Use In Resident Zone": 8.0866,
+    "Building/Use|||No Certificate Of Occupancy/Illegal/Contrary To CO": 8.0866,
+    "Building/Use|||Zoning - Non-Conforming/Illegal Vehicle Storage": 8.0866,
+    "Commercial Disposal Complaint|||No Private Carter": 10.6715,
+    "Commercial Disposal Complaint|||Private Carter Decal Not Posted": 10.6715,
+    "Consumer Complaint|||Retail Store": 10.8939,
+    "Curb Condition|||Defacement": 11.8939,
+    "DOOR/WINDOW|||DOOR": 6.9553,
+    "DOOR/WINDOW|||DOOR FRAME": 6.9553,
+    "DOOR/WINDOW|||WINDOW FRAME": 6.9553,
+    "DOOR/WINDOW|||WINDOW PANE": 6.9553,
+    "Damaged Tree|||Branch Cracked and Will Fall": 7.4565,
+    "Damaged Tree|||Branch or Limb Has Fallen Down": 7.4565,
+    "Damaged Tree|||Entire Tree Has Fallen Down": 7.4565,
+    "Damaged Tree|||Tree Alive - in Poor Condition": 7.4565,
+    "Damaged Tree|||Tree Leaning/Uprooted": 7.4565,
+    "Dead Animal|||Cat": 8.572,
+    "Dead Animal|||Opossum": 8.572,
+    "Dead Animal|||Raccoon": 8.572,
+    "Dead/Dying Tree|||Planted More Than 2 Years Ago": 9.3914,
+    "Derelict Vehicles|||Derelict Vehicles": 6.5963,
+    "Dirty Condition|||Broken Glass": 5.3496,
+    "Dirty Condition|||Debris from Car Accident": 6.157,
+    "Dirty Condition|||Dog Waste": 6.157,
+    "Dirty Condition|||Trash": 5.2171,
+    "Drinking|||In Public": 10.0195,
+    "Drinking|||Underage - Licensed Est": 10.0195,
+    "Drug Activity|||Use Indoor": 8.2694,
+    "Drug Activity|||Use Outside": 8.2694,
+    "Dumpster Complaint|||Overflowing": 10.8939,
+    "ELECTRIC|||LIGHTING": 7.572,
+    "ELECTRIC|||NO LIGHTING": 7.572,
+    "ELECTRIC|||OUTLET/SWITCH": 7.572,
+    "ELECTRIC|||POWER OUTAGE": 7.572,
+    "ELECTRIC|||WIRING": 7.572,
+    "ELEVATOR|||MAINTENANCE": 11.4789,
+    "Electrical|||Electrical Wiring Defective/Exposed": 10.4789,
+    "Electronics Waste Appointment|||Ewaste appointment": 8.6209,
+    "Elevator|||Elevator - Multiple Devices On Property": 8.0195,
+    "Elevator|||Elevator - Single Device On Property/No Alternate Service": 8.0195,
+    "Emergency Response Team (ERT)|||After Hours Work - Illegal": 8.724,
+    "Encampment|||N/A": 6.6334,
+    "FLOORING/STAIRS|||FLOOR": 7.9243,
+    "Food Establishment|||Food Worker Activity": 7.904,
+    "Food Establishment|||Rodents/Insects/Garbage": 9.7785,
+    "Food Poisoning|||1 or 2": 8.8939,
+    "Food Poisoning|||3 or More": 8.8939,
+    "For Hire Vehicle Complaint|||Driver Complaint - Non Passenger": 9.157,
+    "For Hire Vehicle Complaint|||Driver Complaint - Passenger": 7.572,
+    "GENERAL|||BELL/BUZZER/INTERCOM": 7.2891,
+    "GENERAL|||CABINET": 7.2891,
+    "GENERAL|||COOKING GAS": 7.2891,
+    "GENERAL|||JANITOR/SUPER": 7.2891,
+    "GENERAL|||MAILBOX": 7.2891,
+    "GENERAL|||SIGNAGE MISSING": 7.2891,
+    "GENERAL|||VENTILATION SYSTEM": 7.2891,
+    "General Construction/Plumbing|||Building - Vacant, Open And Unguarded": 7.3291,
+    "General Construction/Plumbing|||Building Permit - None": 7.3291,
+    "General Construction/Plumbing|||Building Shaking/Vibrating/Structural Stability": 7.3291,
+    "General Construction/Plumbing|||Cons - Contrary/Beyond Approved Plans/Permits": 7.3291,
+    "General Construction/Plumbing|||Curb Cut/Driveway/Carport - Illegal": 7.3291,
+    "General Construction/Plumbing|||Debris - Falling Or In Danger Of Falling": 7.3291,
+    "General Construction/Plumbing|||Egress - Doors Locked/Blocked/Improper/No Secondary Means": 7.3291,
+    "General Construction/Plumbing|||Failure To Maintain": 7.3291,
+    "General Construction/Plumbing|||Fence - None/Inadequate": 7.3291,
+    "General Construction/Plumbing|||Sidewalk Shed/Pipe Scafford - Inadequate Defective/None": 7.3291,
+    "General Construction/Plumbing|||Wall/Retaining Wall - Bulging/Cracked": 7.3291,
+    "General Construction/Plumbing|||Working Contrary To Stop Work Order": 7.3291,
+    "Graffiti|||Graffiti": 9.8939,
+    "Graffiti|||Police Report Not Requested": 9.8939,
+    "HEAT/HOT WATER|||APARTMENT ONLY": 3.0547,
+    "HEAT/HOT WATER|||ENTIRE BUILDING": 3.0547,
+    "Illegal Dumping|||Chronic Dumping": 7.1213,
+    "Illegal Dumping|||Removal Request": 7.1213,
+    "Illegal Fireworks|||N/A": 6.6334,
+    "Illegal Parking|||Blocked Bike Lane": 2.6967,
+    "Illegal Parking|||Blocked Crosswalk": 2.6967,
+    "Illegal Parking|||Blocked Hydrant": 2.6967,
+    "Illegal Parking|||Blocked Sidewalk": 2.6967,
+    "Illegal Parking|||Commercial Overnight Parking": 2.6967,
+    "Illegal Parking|||Double Parked Blocking Traffic": 2.6967,
+    "Illegal Parking|||Double Parked Blocking Vehicle": 2.6967,
+    "Illegal Parking|||License Plate Obscured": 2.6967,
+    "Illegal Parking|||Overnight Commercial Storage": 2.6967,
+    "Illegal Parking|||Paper License Plates": 2.6967,
+    "Illegal Parking|||Parking Permit Improper Use": 2.6967,
+    "Illegal Parking|||Posted Parking Sign Violation": 2.6967,
+    "Illegal Parking|||Unauthorized Bus Layover": 2.6967,
+    "Illegal Posting|||Poster or Sign": 10.0195,
+    "Illegal Tree Damage|||Branches Damaged": 10.4789,
+    "Illegal Tree Damage|||Trunk Damaged": 10.4789,
+    "Indoor Air Quality|||Chemical Vapors/Gases/Odors": 9.0195,
+    "Indoor Air Quality|||Dust from Construction": 9.0195,
+    "Indoor Air Quality|||Other (Explain Below)": 9.0195,
+    "Indoor Air Quality|||Sewage Odor": 9.0195,
+    "Indoor Air Quality|||Ventilation": 9.0195,
+    "Lead|||Lead Kit Request (Residential) (L10)": 8.6715,
+    "Litter Basket Complaint|||Overflowing": 10.8939,
+    "Litter Basket Request|||New Basket": 10.309,
+    "Litter Basket Request|||Replacement Basket": 10.309,
+    "Lost Property|||Bag/Wallet": 9.572,
+    "Lost Property|||Electronics/Phones": 9.572,
+    "Maintenance or Facility|||Broken Glass": 5.9711,
+    "Maintenance or Facility|||Garbage or Litter": 7.1935,
+    "Maintenance or Facility|||Graffiti or Vandalism": 7.1935,
+    "Maintenance or Facility|||Grass/Weeds": 7.1935,
+    "Maintenance or Facility|||Hours of Operation": 7.1935,
+    "Maintenance or Facility|||Rodent Sighting": 7.1935,
+    "Maintenance or Facility|||Structure - Outdoors": 7.1935,
+    "Maintenance or Facility|||Unsecured Facility": 7.1935,
+    "Missed Collection|||Bulky Recycling": 5.061,
+    "Missed Collection|||Bulky Trash": 5.061,
+    "Missed Collection|||Compost": 5.061,
+    "Missed Collection|||Recycling - Metal/Glass/Rigid Plastic": 5.061,
+    "Missed Collection|||Recycling - Paper": 5.061,
+    "Missed Collection|||Recycling - Paper/Metal/Glass/Rigid Plastic": 5.061,
+    "Missed Collection|||Trash": 3.9983,
+    "Missed Collection|||Trash and Bulky Trash": 5.061,
+    "Mobile Food Vendor|||Food Worker Activity": 10.0195,
+    "New Tree Request|||For One Address": 7.835,
+    "Noise|||Noise, Barking Dog (NR5)": 5.4845,
+    "Noise|||Noise:  lawn care equipment (NCL)": 5.4845,
+    "Noise|||Noise: Alarms (NR3)": 5.4845,
+    "Noise|||Noise: Construction Before/After Hours (NM1)": 5.4845,
+    "Noise|||Noise: Construction Equipment (NC1)": 5.4845,
+    "Noise|||Noise: Jack Hammering (NC2)": 5.4845,
+    "Noise|||Noise: air condition/ventilation equipment (NV1)": 5.4845,
+    "Noise - Commercial|||Banging/Pounding": 0.1419,
+    "Noise - Commercial|||Car/Truck Horn": 2.1861,
+    "Noise - Commercial|||Car/Truck Music": -0.2867,
+    "Noise - Commercial|||Loud Music/Party": 2.0159,
+    "Noise - Commercial|||Loud Talking": 0.8637,
+    "Noise - Helicopter|||NYPD": 6.3704,
+    "Noise - Helicopter|||News Gathering": 6.3704,
+    "Noise - Helicopter|||Other": 6.3704,
+    "Noise - Park|||Loud Music/Party": 2.0218,
+    "Noise - Park|||Loud Talking": 2.0401,
+    "Noise - Residential|||Banging/Pounding": 2.6326,
+    "Noise - Residential|||Loud Music/Party": 1.6092,
+    "Noise - Residential|||Loud Talking": 1.4092,
+    "Noise - Residential|||Loud Television": 2.729,
+    "Noise - Street/Sidewalk|||Loud Music/Party": 1.9134,
+    "Noise - Street/Sidewalk|||Loud Talking": 2.6315,
+    "Noise - Vehicle|||Car/Truck Horn": 4.944,
+    "Noise - Vehicle|||Car/Truck Music": 5.3204,
+    "Noise - Vehicle|||Engine Idling": 5.3914,
+    "Non-Emergency Police Matter|||Other (complaint details)": 7.6209,
+    "Non-Emergency Police Matter|||Trespassing": 7.6209,
+    "Obstruction|||Cone": 8.5247,
+    "Obstruction|||Merchandise": 8.5247,
+    "Obstruction|||Trash or Recycling": 8.5247,
+    "Outdoor Dining|||Sidewalk Zone Blocked": 9.4789,
+    "Outdoor Dining|||Site Setup Condition": 9.4789,
+    "Overgrown Tree/Branches|||Blocking Street": 8.309,
+    "Overgrown Tree/Branches|||Dead Branches in Tree": 8.309,
+    "Overgrown Tree/Branches|||Hitting Building": 8.309,
+    "Overgrown Tree/Branches|||Hitting Phone/Cable Lines": 8.309,
+    "Overgrown Tree/Branches|||Hitting Power Lines": 8.309,
+    "PAINT/PLASTER|||CEILING": 6.751,
+    "PAINT/PLASTER|||WALL": 6.751,
+    "PLUMBING|||BASIN/SINK": 6.0277,
+    "PLUMBING|||BATHTUB/SHOWER": 6.0277,
+    "PLUMBING|||RADIATOR": 6.0277,
+    "PLUMBING|||STEAM PIPE/RISER": 6.0277,
+    "PLUMBING|||TOILET": 6.0277,
+    "PLUMBING|||WATER SUPPLY": 6.0277,
+    "Panhandling|||N/A": 6.6334,
+    "Real Time Enforcement|||Work Without A Permit - Occupied Multiple Dwelling": 9.8939,
+    "Residential Disposal Complaint|||Trash or Recycling Not Secure": 8.5247,
+    "Residential Disposal Complaint|||Waste Left in Front of Other Residence": 8.5247,
+    "Residential Disposal Complaint|||Waste Set Out Too Early or Too Late": 8.5247,
+    "Rodent|||Condition Attracting Rodents": 6.6209,
+    "Rodent|||Mouse Sighting": 6.6209,
+    "Rodent|||Rat Sighting": 6.6209,
+    "Rodent|||Signs of Rodents": 6.6209,
+    "Root/Sewer/Sidewalk Condition|||Trees and Sidewalks Program": 10.157,
+    "SAFETY|||CARBON MONOXIDE DETECTOR": 8.5247,
+    "SAFETY|||FIRE ESCAPE": 8.5247,
+    "SAFETY|||SMOKE DETECTOR": 8.5247,
+    "SAFETY|||WINDOW GUARD BROKEN/MISSING": 8.5247,
+    "Sanitation Worker or Vehicle Complaint|||Inappropriate Behavior": 9.309,
+    "Sanitation Worker or Vehicle Complaint|||Noise": 9.309,
+    "Sanitation Worker or Vehicle Complaint|||Spilled Garbage": 9.309,
+    "Sewer|||Catch Basin Clogged/Flooding (Use Comments) (SC)": 8.3914,
+    "Sewer|||Sewer Backup (Use Comments) (SA)": 8.3914,
+    "Sewer|||Street Flooding (SJ)": 8.3914,
+    "Sidewalk Condition|||Blocked - Construction": 7.3704,
+    "Sidewalk Condition|||Broken Sidewalk": 8.9553,
+    "Sidewalk Condition|||Sidewalk Violation": 8.9553,
+    "Smoking|||Smoking Violation": 9.309,
+    "Special Projects Inspection Team (SPIT)|||Illegal Hotel Rooms In Residential Building": 9.6715,
+    "Special Projects Inspection Team (SPIT)|||Sign/Awning/Marquee - Illegal/No Permit": 9.6715,
+    "Street Condition|||Blocked - Construction": 6.5364,
+    "Street Condition|||Cave-in": 7.1213,
+    "Street Condition|||Defective Hardware": 7.1213,
+    "Street Condition|||Failed Street Repair": 7.1213,
+    "Street Condition|||Line/Marking - Faded": 7.1213,
+    "Street Condition|||Plate Condition - Noisy": 7.1213,
+    "Street Condition|||Pothole": 7.1213,
+    "Street Condition|||Rough, Pitted or Cracked Roads": 7.1213,
+    "Street Light Condition|||Street Light Out": 9.4789,
+    "Street Sign - Damaged|||No Parking, Standing, Stopping": 9.6715,
+    "Street Sign - Damaged|||Other/Unknown": 8.6715,
+    "Street Sign - Damaged|||St Name - Attached to Pole": 9.0866,
+    "Street Sign - Dangling|||Other/Unknown": 10.157,
+    "Street Sign - Missing|||St Name - Attached to Pole": 9.309,
+    "Street Sign - Missing|||Stop": 10.8939,
+    "Street Sweeping Complaint|||Inadequate Sweeping": 10.157,
+    "Street Sweeping Complaint|||Street Not Swept": 10.157,
+    "Taxi Complaint|||Driver Complaint - Passenger": 9.0866,
+    "Traffic|||Drag Racing": 11.8939,
+    "Traffic Signal Condition|||Controller": 7.0195,
+    "Traffic Signal Condition|||Controller Cabinet": 7.0195,
+    "Traffic Signal Condition|||Ped Flasher": 7.0195,
+    "Traffic Signal Condition|||Pedestrian Signal": 7.0195,
+    "Traffic Signal Condition|||Veh Signal Lamp": 7.0195,
+    "Traffic Signal Condition|||Wireless": 7.0195,
+    "UNSANITARY CONDITION|||GARBAGE/RECYCLING STORAGE": 5.1706,
+    "UNSANITARY CONDITION|||MOLD": 5.1706,
+    "UNSANITARY CONDITION|||PESTS": 5.1706,
+    "UNSANITARY CONDITION|||SEWAGE": 5.1706,
+    "Unleashed Dog|||Unleashed Dog in Public": 10.8939,
+    "Unsanitary Animal Pvt Property|||Dog": 11.4789,
+    "Urinating in Public|||N/A": 6.6334,
+    "Vendor Enforcement|||Food Vendor": 8.309,
+    "Vendor Enforcement|||Non-Food Vendor": 8.309,
+    "Violation of Park Rules|||Obstructing Public Use": 10.6715,
+    "Violation of Park Rules|||Unlicensed Vendors": 10.6715,
+    "WATER LEAK|||DAMP SPOT": 6.987,
+    "WATER LEAK|||HEAVY FLOW": 6.987,
+    "WATER LEAK|||SLOW LEAK": 6.987,
+    "Water Conservation|||Illegal Use Of A Hydrant (CIN)": 11.157,
+    "Water System|||Dirty Water (WE)": 6.2405,
+    "Water System|||Hydrant Defective (WC2)": 6.2405,
+    "Water System|||Hydrant Leaking (WC1)": 6.2405,
+    "Water System|||Hydrant Running (WC3)": 6.2405,
+    "Water System|||Hydrant Running Full (WA4)": 6.2405,
+    "Water System|||LOW WATER PRESSURE - WLWP": 6.2405,
+    "Water System|||Leak (Use Comments) (WA2)": 6.2405,
+    "Water System|||No Water (WNW)": 6.2405,
+    "Water System|||Possible Water Main Break (Use Comments) (WA1)": 6.2405
+  },
+  "agency_null_rates": {
+    "DEP": {
+      "descriptor": 0.0,
+      "incident_zip": 0.0,
+      "resolution_description": 0.0,
+      "latitude": 0.0,
+      "closed_date": 0.0
+    },
+    "DHS": {
+      "descriptor": 0.0,
+      "incident_zip": 0.0,
+      "resolution_description": 0.0,
+      "latitude": 0.0,
+      "closed_date": 0.0
+    },
+    "DOB": {
+      "descriptor": 0.0,
+      "incident_zip": 0.0,
+      "resolution_description": 0.0,
+      "latitude": 0.0,
+      "closed_date": 0.0
+    },
+    "DOHMH": {
+      "descriptor": 0.0,
+      "incident_zip": 0.0,
+      "resolution_description": 0.0,
+      "latitude": 0.0,
+      "closed_date": 0.0
+    },
+    "DOT": {
+      "descriptor": 0.0,
+      "incident_zip": 0.0,
+      "resolution_description": 0.0,
+      "latitude": 0.0,
+      "closed_date": 0.0
+    },
+    "DPR": {
+      "descriptor": 0.0,
+      "incident_zip": 0.0,
+      "resolution_description": 0.0,
+      "latitude": 0.0,
+      "closed_date": 0.0
+    },
+    "DSNY": {
+      "descriptor": 0.0,
+      "incident_zip": 0.0,
+      "resolution_description": 0.0,
+      "latitude": 0.0,
+      "closed_date": 0.0
+    },
+    "EDC": {
+      "descriptor": 0.0,
+      "incident_zip": 0.0,
+      "resolution_description": 0.0,
+      "latitude": 0.0,
+      "closed_date": 0.0
+    },
+    "HPD": {
+      "descriptor": 0.0,
+      "incident_zip": 0.0,
+      "resolution_description": 0.0,
+      "latitude": 0.0,
+      "closed_date": 0.0
+    },
+    "NYPD": {
+      "descriptor": 0.0,
+      "incident_zip": 0.0,
+      "resolution_description": 0.0,
+      "latitude": 0.0,
+      "closed_date": 0.0
+    },
+    "TLC": {
+      "descriptor": 0.0,
+      "incident_zip": 0.0,
+      "resolution_description": 0.0,
+      "latitude": 0.0,
+      "closed_date": 0.0
+    }
+  },
+  "lat_mean": 40.742276,
+  "lat_std": 0.088242,
+  "lon_mean": -73.921827,
+  "lon_std": 0.071827
+}

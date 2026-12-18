@@ -1,0 +1,85 @@
+{
+  "financial_year": "2024-25",
+  "assessment_year": "2025-26",
+  "statute": "Income-tax Act, 1961 as amended by Finance (No. 2) Act, 2024",
+  "cess_rate": 0.04,
+  "cess_clause": "Finance (No. 2) Act, 2024 — Health & Education Cess (4%)",
+  "rounding_multiple": 10,
+  "old_regime": {
+    "standard_deduction": 50000,
+    "hra_allowed": true,
+    "hra_metro_pct": 0.50,
+    "hra_non_metro_pct": 0.40,
+    "hra_basic_threshold_pct": 0.10,
+    "home_loan_interest_limit": 200000,
+    "section_80c_limit": 150000,
+    "section_80ccd_1b_limit": 50000,
+    "section_80d_self_limit": 25000,
+    "section_80d_self_senior_limit": 50000,
+    "section_80d_parents_limit": 25000,
+    "section_80d_parents_senior_limit": 50000,
+    "slabs_by_age": {
+      "general": [
+        {"upper": 250000, "rate": 0.0},
+        {"upper": 500000, "rate": 0.05},
+        {"upper": 1000000, "rate": 0.20},
+        {"upper": null, "rate": 0.30}
+      ],
+      "senior": [
+        {"upper": 300000, "rate": 0.0},
+        {"upper": 500000, "rate": 0.05},
+        {"upper": 1000000, "rate": 0.20},
+        {"upper": null, "rate": 0.30}
+      ],
+      "super_senior": [
+        {"upper": 500000, "rate": 0.0},
+        {"upper": 1000000, "rate": 0.20},
+        {"upper": null, "rate": 0.30}
+      ]
+    },
+    "rebate_87a": {
+      "income_limit": 500000,
+      "max_rebate": 12500,
+      "marginal_relief": false,
+      "clause": "Section 87A (Old Regime)"
+    },
+    "surcharge_tiers": [
+      {"threshold": 5000000, "rate": 0.10},
+      {"threshold": 10000000, "rate": 0.15},
+      {"threshold": 20000000, "rate": 0.25},
+      {"threshold": 50000000, "rate": 0.37}
+    ],
+    "surcharge_clause": "First Schedule, Finance (No. 2) Act, 2024 (Old Regime Surcharge)"
+  },
+  "new_regime": {
+    "standard_deduction": 75000,
+    "hra_allowed": false,
+    "home_loan_interest_limit": 0,
+    "section_80c_limit": 0,
+    "section_80ccd_1b_limit": 0,
+    "section_80d_self_limit": 0,
+    "section_80d_self_senior_limit": 0,
+    "section_80d_parents_limit": 0,
+    "section_80d_parents_senior_limit": 0,
+    "slabs": [
+      {"upper": 300000, "rate": 0.0},
+      {"upper": 700000, "rate": 0.05},
+      {"upper": 1000000, "rate": 0.10},
+      {"upper": 1200000, "rate": 0.15},
+      {"upper": 1500000, "rate": 0.20},
+      {"upper": null, "rate": 0.30}
+    ],
+    "rebate_87a": {
+      "income_limit": 700000,
+      "max_rebate": 25000,
+      "marginal_relief": true,
+      "clause": "Section 87A Proviso (Sec 115BAC(1A), Finance (No. 2) Act, 2024)"
+    },
+    "surcharge_tiers": [
+      {"threshold": 5000000, "rate": 0.10},
+      {"threshold": 10000000, "rate": 0.15},
+      {"threshold": 20000000, "rate": 0.25}
+    ],
+    "surcharge_clause": "First Schedule, Finance (No. 2) Act, 2024 (Sec 115BAC Surcharge capped at 25%)"
+  }
+}

@@ -1,0 +1,689 @@
+{
+  "total_cases": 50,
+  "status_accuracy_pct": 96.0,
+  "complete_cases": 30,
+  "complete_fields_exact": 29,
+  "complete_fields_exact_pct": 96.7,
+  "false_clarifications": 1,
+  "clarification_cases": 20,
+  "clarification_caught": 19,
+  "clarification_recall_pct": 95.0,
+  "p50_latency_ms": 2138.7,
+  "p95_latency_ms": 2871.4,
+  "cost_per_1k_usd": 0.2013,
+  "records": [
+    {
+      "id": "NL_001",
+      "style": "english_clean",
+      "expected_status": "complete",
+      "got_status": "complete",
+      "status_ok": true,
+      "field_mismatches": {},
+      "clarifying_questions": [],
+      "latency_ms": 1776.31,
+      "cost_usd": 0.0002021,
+      "error": null
+    },
+    {
+      "id": "NL_002",
+      "style": "english_clean",
+      "expected_status": "complete",
+      "got_status": "complete",
+      "status_ok": true,
+      "field_mismatches": {},
+      "clarifying_questions": [],
+      "latency_ms": 2163.92,
+      "cost_usd": 0.00021520000000000003,
+      "error": null
+    },
+    {
+      "id": "NL_003",
+      "style": "english_clean",
+      "expected_status": "complete",
+      "got_status": "needs_clarification",
+      "status_ok": false,
+      "field_mismatches": {},
+      "clarifying_questions": [
+        "You mentioned living in your own house, but also claimed home loan interest. Is this home loan for the same self-occupied house or a different property?"
+      ],
+      "latency_ms": 1691.18,
+      "cost_usd": 0.0002382,
+      "error": null
+    },
+    {
+      "id": "NL_004",
+      "style": "english_clean",
+      "expected_status": "complete",
+      "got_status": "complete",
+      "status_ok": true,
+      "field_mismatches": {},
+      "clarifying_questions": [],
+      "latency_ms": 1729.57,
+      "cost_usd": 0.00020680000000000004,
+      "error": null
+    },
+    {
+      "id": "NL_005",
+      "style": "english_clean",
+      "expected_status": "complete",
+      "got_status": "complete",
+      "status_ok": true,
+      "field_mismatches": {},
+      "clarifying_questions": [],
+      "latency_ms": 1736.21,
+      "cost_usd": 0.0002007,
+      "error": null
+    },
+    {
+      "id": "NL_006",
+      "style": "english_clean",
+      "expected_status": "complete",
+      "got_status": "complete",
+      "status_ok": true,
+      "field_mismatches": {},
+      "clarifying_questions": [],
+      "latency_ms": 1408.23,
+      "cost_usd": 0.0002142,
+      "error": null
+    },
+    {
+      "id": "NL_007",
+      "style": "english_clean",
+      "expected_status": "complete",
+      "got_status": "complete",
+      "status_ok": true,
+      "field_mismatches": {},
+      "clarifying_questions": [],
+      "latency_ms": 1556.21,
+      "cost_usd": 0.0001999,
+      "error": null
+    },
+    {
+      "id": "NL_008",
+      "style": "english_clean",
+      "expected_status": "complete",
+      "got_status": "complete",
+      "status_ok": true,
+      "field_mismatches": {},
+      "clarifying_questions": [],
+      "latency_ms": 1848.07,
+      "cost_usd": 0.0002053,
+      "error": null
+    },
+    {
+      "id": "NL_009",
+      "style": "english_clean",
+      "expected_status": "complete",
+      "got_status": "complete",
+      "status_ok": true,
+      "field_mismatches": {},
+      "clarifying_questions": [],
+      "latency_ms": 1349.18,
+      "cost_usd": 0.000209,
+      "error": null
+    },
+    {
+      "id": "NL_010",
+      "style": "english_clean",
+      "expected_status": "complete",
+      "got_status": "complete",
+      "status_ok": true,
+      "field_mismatches": {},
+      "clarifying_questions": [],
+      "latency_ms": 2241.93,
+      "cost_usd": 0.00021180000000000003,
+      "error": null
+    },
+    {
+      "id": "NL_011",
+      "style": "english_clean",
+      "expected_status": "complete",
+      "got_status": "complete",
+      "status_ok": true,
+      "field_mismatches": {},
+      "clarifying_questions": [],
+      "latency_ms": 1594.43,
+      "cost_usd": 0.00020060000000000002,
+      "error": null
+    },
+    {
+      "id": "NL_012",
+      "style": "english_clean",
+      "expected_status": "complete",
+      "got_status": "complete",
+      "status_ok": true,
+      "field_mismatches": {},
+      "clarifying_questions": [],
+      "latency_ms": 2052.69,
+      "cost_usd": 0.0002201,
+      "error": null
+    },
+    {
+      "id": "NL_013",
+      "style": "english_clean",
+      "expected_status": "complete",
+      "got_status": "complete",
+      "status_ok": true,
+      "field_mismatches": {},
+      "clarifying_questions": [],
+      "latency_ms": 1732.55,
+      "cost_usd": 0.00020160000000000002,
+      "error": null
+    },
+    {
+      "id": "NL_014",
+      "style": "english_clean",
+      "expected_status": "complete",
+      "got_status": "complete",
+      "status_ok": true,
+      "field_mismatches": {},
+      "clarifying_questions": [],
+      "latency_ms": 1552.27,
+      "cost_usd": 0.0002191,
+      "error": null
+    },
+    {
+      "id": "NL_015",
+      "style": "english_clean",
+      "expected_status": "complete",
+      "got_status": "complete",
+      "status_ok": true,
+      "field_mismatches": {},
+      "clarifying_questions": [],
+      "latency_ms": 1887.27,
+      "cost_usd": 0.00021020000000000001,
+      "error": null
+    },
+    {
+      "id": "NL_016",
+      "style": "english_clean",
+      "expected_status": "complete",
+      "got_status": "complete",
+      "status_ok": true,
+      "field_mismatches": {},
+      "clarifying_questions": [],
+      "latency_ms": 2060.02,
+      "cost_usd": 0.00020030000000000002,
+      "error": null
+    },
+    {
+      "id": "NL_017",
+      "style": "english_clean",
+      "expected_status": "complete",
+      "got_status": "complete",
+      "status_ok": true,
+      "field_mismatches": {},
+      "clarifying_questions": [],
+      "latency_ms": 1960.3,
+      "cost_usd": 0.0002007,
+      "error": null
+    },
+    {
+      "id": "NL_018",
+      "style": "english_clean",
+      "expected_status": "complete",
+      "got_status": "complete",
+      "status_ok": true,
+      "field_mismatches": {},
+      "clarifying_questions": [],
+      "latency_ms": 1560.1,
+      "cost_usd": 0.00021690000000000001,
+      "error": null
+    },
+    {
+      "id": "NL_019",
+      "style": "english_clean",
+      "expected_status": "complete",
+      "got_status": "complete",
+      "status_ok": true,
+      "field_mismatches": {},
+      "clarifying_questions": [],
+      "latency_ms": 1957.62,
+      "cost_usd": 0.0002057,
+      "error": null
+    },
+    {
+      "id": "NL_020",
+      "style": "english_clean",
+      "expected_status": "complete",
+      "got_status": "complete",
+      "status_ok": true,
+      "field_mismatches": {},
+      "clarifying_questions": [],
+      "latency_ms": 1810.09,
+      "cost_usd": 0.000209,
+      "error": null
+    },
+    {
+      "id": "NL_021",
+      "style": "hinglish",
+      "expected_status": "complete",
+      "got_status": "complete",
+      "status_ok": true,
+      "field_mismatches": {},
+      "clarifying_questions": [],
+      "latency_ms": 2235.06,
+      "cost_usd": 0.0002032,
+      "error": null
+    },
+    {
+      "id": "NL_022",
+      "style": "hinglish",
+      "expected_status": "complete",
+      "got_status": "complete",
+      "status_ok": true,
+      "field_mismatches": {},
+      "clarifying_questions": [],
+      "latency_ms": 2185.71,
+      "cost_usd": 0.00021410000000000003,
+      "error": null
+    },
+    {
+      "id": "NL_023",
+      "style": "hinglish",
+      "expected_status": "complete",
+      "got_status": "complete",
+      "status_ok": true,
+      "field_mismatches": {},
+      "clarifying_questions": [],
+      "latency_ms": 2286.0,
+      "cost_usd": 0.00021110000000000004,
+      "error": null
+    },
+    {
+      "id": "NL_024",
+      "style": "hinglish",
+      "expected_status": "complete",
+      "got_status": "complete",
+      "status_ok": true,
+      "field_mismatches": {},
+      "clarifying_questions": [],
+      "latency_ms": 2756.55,
+      "cost_usd": 0.0002008,
+      "error": null
+    },
+    {
+      "id": "NL_025",
+      "style": "hinglish",
+      "expected_status": "complete",
+      "got_status": "complete",
+      "status_ok": true,
+      "field_mismatches": {},
+      "clarifying_questions": [],
+      "latency_ms": 1816.58,
+      "cost_usd": 0.0002101,
+      "error": null
+    },
+    {
+      "id": "NL_026",
+      "style": "hinglish",
+      "expected_status": "complete",
+      "got_status": "complete",
+      "status_ok": true,
+      "field_mismatches": {},
+      "clarifying_questions": [],
+      "latency_ms": 2017.93,
+      "cost_usd": 0.00020560000000000004,
+      "error": null
+    },
+    {
+      "id": "NL_027",
+      "style": "hinglish",
+      "expected_status": "complete",
+      "got_status": "complete",
+      "status_ok": true,
+      "field_mismatches": {},
+      "clarifying_questions": [],
+      "latency_ms": 2175.53,
+      "cost_usd": 0.00021070000000000003,
+      "error": null
+    },
+    {
+      "id": "NL_028",
+      "style": "hinglish",
+      "expected_status": "complete",
+      "got_status": "complete",
+      "status_ok": true,
+      "field_mismatches": {},
+      "clarifying_questions": [],
+      "latency_ms": 2825.06,
+      "cost_usd": 0.0002011,
+      "error": null
+    },
+    {
+      "id": "NL_029",
+      "style": "hinglish",
+      "expected_status": "complete",
+      "got_status": "complete",
+      "status_ok": true,
+      "field_mismatches": {},
+      "clarifying_questions": [],
+      "latency_ms": 4454.05,
+      "cost_usd": 0.0002053,
+      "error": null
+    },
+    {
+      "id": "NL_030",
+      "style": "hinglish",
+      "expected_status": "complete",
+      "got_status": "complete",
+      "status_ok": true,
+      "field_mismatches": {},
+      "clarifying_questions": [],
+      "latency_ms": 2449.2,
+      "cost_usd": 0.00021040000000000002,
+      "error": null
+    },
+    {
+      "id": "NL_031",
+      "style": "incomplete",
+      "expected_status": "needs_clarification",
+      "got_status": "needs_clarification",
+      "status_ok": true,
+      "field_mismatches": {},
+      "clarifying_questions": [
+        "What is your annual gross salary?",
+        "What is your Basic salary plus Dearness Allowance?",
+        "How much HRA do you receive from your employer?",
+        "What is your annual gross salary in INR?",
+        "Which Financial Year should we calculate for: FY 2024-25 or FY 2025-26?",
+        "What is your exact age (needed for <60, 60-79, and 80+ tax slabs)?",
+        "What is your annual Basic Salary + Dearness Allowance (required for HRA)?",
+        "How much annual HRA do you receive from your employer?"
+      ],
+      "latency_ms": 2871.39,
+      "cost_usd": 0.0002234,
+      "error": null
+    },
+    {
+      "id": "NL_032",
+      "style": "incomplete",
+      "expected_status": "needs_clarification",
+      "got_status": "needs_clarification",
+      "status_ok": true,
+      "field_mismatches": {},
+      "clarifying_questions": [
+        "What is your Basic + DA salary?",
+        "How much HRA do you receive from your employer?",
+        "What is your exact age (needed for <60, 60-79, and 80+ tax slabs)?",
+        "What is your annual Basic Salary + Dearness Allowance (required for HRA)?",
+        "How much annual HRA do you receive from your employer?"
+      ],
+      "latency_ms": 2589.04,
+      "cost_usd": 0.00021960000000000003,
+      "error": null
+    },
+    {
+      "id": "NL_033",
+      "style": "incomplete",
+      "expected_status": "needs_clarification",
+      "got_status": "needs_clarification",
+      "status_ok": true,
+      "field_mismatches": {},
+      "clarifying_questions": [
+        "Are your parents aged 60 or above (senior citizens)? This changes your Section 80D cap from Rs 25,000 to Rs 50,000."
+      ],
+      "latency_ms": 2283.88,
+      "cost_usd": 0.00020140000000000002,
+      "error": null
+    },
+    {
+      "id": "NL_034",
+      "style": "incomplete",
+      "expected_status": "needs_clarification",
+      "got_status": "needs_clarification",
+      "status_ok": true,
+      "field_mismatches": {},
+      "clarifying_questions": [
+        "Which city do you live in for HRA calculation?",
+        "Which city is your rented house in (metro: Mumbai/Delhi/Kolkata/Chennai vs non-metro)?"
+      ],
+      "latency_ms": 2208.11,
+      "cost_usd": 0.00021830000000000002,
+      "error": null
+    },
+    {
+      "id": "NL_035",
+      "style": "incomplete",
+      "expected_status": "needs_clarification",
+      "got_status": "needs_clarification",
+      "status_ok": true,
+      "field_mismatches": {},
+      "clarifying_questions": [
+        "Aapka financial year kaun sa hai (2024-25 ya 2025-26)?",
+        "Aapki age kitni hai?",
+        "Aap kitna annual rent pay karte hain aur kis city mein rehte hain?",
+        "Aapne LIC aur PPF mein kitna invest kiya hai?",
+        "Which Financial Year should we calculate for: FY 2024-25 or FY 2025-26?",
+        "What is your exact age (needed for <60, 60-79, and 80+ tax slabs)?",
+        "What is your annual Basic Salary + Dearness Allowance (required for HRA)?",
+        "How much annual HRA do you receive from your employer?",
+        "How much total rent do you pay per year (or per month)?",
+        "Which city is your rented house in (metro: Mumbai/Delhi/Kolkata/Chennai vs non-metro)?",
+        "You mentioned deductions/investments without exact amounts. Could you share the exact INR amounts?"
+      ],
+      "latency_ms": 2113.44,
+      "cost_usd": 0.00024230000000000003,
+      "error": null
+    },
+    {
+      "id": "NL_036",
+      "style": "incomplete",
+      "expected_status": "needs_clarification",
+      "got_status": "needs_clarification",
+      "status_ok": true,
+      "field_mismatches": {},
+      "clarifying_questions": [
+        "Could you rephrase your salary and deduction details?"
+      ],
+      "latency_ms": 2197.17,
+      "cost_usd": 0.0,
+      "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+    },
+    {
+      "id": "NL_037",
+      "style": "incomplete",
+      "expected_status": "needs_clarification",
+      "got_status": "needs_clarification",
+      "status_ok": true,
+      "field_mismatches": {},
+      "clarifying_questions": [
+        "What is the split between the principal and interest components of your home loan EMI?",
+        "You gave your total home-loan EMI. How much of it is the annual interest component (Section 24(b)) vs principal (Section 80C)?"
+      ],
+      "latency_ms": 2406.08,
+      "cost_usd": 0.00021480000000000002,
+      "error": null
+    },
+    {
+      "id": "NL_038",
+      "style": "incomplete",
+      "expected_status": "needs_clarification",
+      "got_status": "needs_clarification",
+      "status_ok": true,
+      "field_mismatches": {},
+      "clarifying_questions": [
+        "Could you please provide your annual or monthly gross salary before tax and PF deductions, rather than your in-hand salary?",
+        "You shared your in-hand salary; please provide your annual gross salary (before tax and PF)."
+      ],
+      "latency_ms": 3446.15,
+      "cost_usd": 0.00021180000000000003,
+      "error": null
+    },
+    {
+      "id": "NL_039",
+      "style": "incomplete",
+      "expected_status": "needs_clarification",
+      "got_status": "needs_clarification",
+      "status_ok": true,
+      "field_mismatches": {},
+      "clarifying_questions": [
+        "Which financial year would you like to calculate the tax for (2024-25 or 2025-26)?",
+        "Which Financial Year should we calculate for: FY 2024-25 or FY 2025-26?"
+      ],
+      "latency_ms": 2328.27,
+      "cost_usd": 0.0002143,
+      "error": null
+    },
+    {
+      "id": "NL_040",
+      "style": "incomplete",
+      "expected_status": "needs_clarification",
+      "got_status": "needs_clarification",
+      "status_ok": true,
+      "field_mismatches": {},
+      "clarifying_questions": [
+        "What is the exact HRA component received from your employer?",
+        "How much annual HRA do you receive from your employer?"
+      ],
+      "latency_ms": 3281.47,
+      "cost_usd": 0.00021600000000000002,
+      "error": null
+    },
+    {
+      "id": "NL_041",
+      "style": "contradictory",
+      "expected_status": "needs_clarification",
+      "got_status": "needs_clarification",
+      "status_ok": true,
+      "field_mismatches": {},
+      "clarifying_questions": [
+        "Do you live in your own house or are you living in a rented house in Mumbai for which you are paying rent?",
+        "You mentioned living in your own house with zero rent, yet also claiming rent/HRA. Could you clarify whether you actually pay rent?"
+      ],
+      "latency_ms": 1858.88,
+      "cost_usd": 0.0002335,
+      "error": null
+    },
+    {
+      "id": "NL_042",
+      "style": "contradictory",
+      "expected_status": "needs_clarification",
+      "got_status": "needs_clarification",
+      "status_ok": true,
+      "field_mismatches": {},
+      "clarifying_questions": [
+        "You mentioned you are 28 years old, but you asked for the senior citizen 80D limit of Rs 50,000 for your own health insurance. Are you sure you qualify as a senior citizen?",
+        "You stated your age is 28 (below 60), so the Rs 50,000 senior-citizen 80D self limit does not apply unless your spouse is 60+. Could you clarify?"
+      ],
+      "latency_ms": 1944.76,
+      "cost_usd": 0.0002369,
+      "error": null
+    },
+    {
+      "id": "NL_043",
+      "style": "contradictory",
+      "expected_status": "needs_clarification",
+      "got_status": "needs_clarification",
+      "status_ok": true,
+      "field_mismatches": {},
+      "clarifying_questions": [
+        "Your basic salary is stated as 14 lakhs while your gross salary is 10 lakhs, which is a contradiction. Could you please clarify the correct gross and basic salary amounts?",
+        "Your Basic+DA (Rs 1,400,000) exceeds your gross salary (Rs 1,000,000). Could you check these figures?"
+      ],
+      "latency_ms": 2266.07,
+      "cost_usd": 0.00023420000000000003,
+      "error": null
+    },
+    {
+      "id": "NL_044",
+      "style": "contradictory",
+      "expected_status": "needs_clarification",
+      "got_status": "needs_clarification",
+      "status_ok": true,
+      "field_mismatches": {},
+      "clarifying_questions": [
+        "You mentioned that you don't have any home loan at all, but you also claimed a home loan interest deduction under Section 24(b) of Rs 2,00,000. Do you have an active home loan or not?",
+        "You mentioned having no home loan yet also stated home-loan interest under Section 24(b). Could you clarify?"
+      ],
+      "latency_ms": 1875.25,
+      "cost_usd": 0.00024419999999999997,
+      "error": null
+    },
+    {
+      "id": "NL_045",
+      "style": "contradictory",
+      "expected_status": "needs_clarification",
+      "got_status": "needs_clarification",
+      "status_ok": true,
+      "field_mismatches": {},
+      "clarifying_questions": [
+        "Do you live in Mumbai or Pune for work to calculate HRA correctly?",
+        "You mentioned two different cities (metro and non-metro) for the same residence. Which city is the rented house in?"
+      ],
+      "latency_ms": 2690.33,
+      "cost_usd": 0.00022610000000000002,
+      "error": null
+    },
+    {
+      "id": "NL_046",
+      "style": "contradictory",
+      "expected_status": "needs_clarification",
+      "got_status": "needs_clarification",
+      "status_ok": true,
+      "field_mismatches": {},
+      "clarifying_questions": [
+        "Could you rephrase your salary and deduction details?"
+      ],
+      "latency_ms": 1880.55,
+      "cost_usd": 0.0,
+      "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+    },
+    {
+      "id": "NL_047",
+      "style": "contradictory",
+      "expected_status": "needs_clarification",
+      "got_status": "complete",
+      "status_ok": false,
+      "field_mismatches": {},
+      "clarifying_questions": [],
+      "latency_ms": 2456.63,
+      "cost_usd": 0.00020630000000000003,
+      "error": null
+    },
+    {
+      "id": "NL_048",
+      "style": "contradictory",
+      "expected_status": "needs_clarification",
+      "got_status": "needs_clarification",
+      "status_ok": true,
+      "field_mismatches": {},
+      "clarifying_questions": [
+        "Could you rephrase your salary and deduction details?"
+      ],
+      "latency_ms": 2182.13,
+      "cost_usd": 0.0,
+      "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+    },
+    {
+      "id": "NL_049",
+      "style": "contradictory",
+      "expected_status": "needs_clarification",
+      "got_status": "needs_clarification",
+      "status_ok": true,
+      "field_mismatches": {},
+      "clarifying_questions": [
+        "You mentioned your age is 65, but also stated you are in the below-60 general category. Could you please clarify your correct age group?",
+        "You stated your age is 65 yet requested the below-60 general slab. Could you confirm your age?"
+      ],
+      "latency_ms": 2782.63,
+      "cost_usd": 0.00022590000000000002,
+      "error": null
+    },
+    {
+      "id": "NL_050",
+      "style": "contradictory",
+      "expected_status": "needs_clarification",
+      "got_status": "needs_clarification",
+      "status_ok": true,
+      "field_mismatches": {},
+      "clarifying_questions": [
+        "Your basic salary and HRA received total 18 lakhs, which is more than your stated gross salary of 15 lakhs. Could you please verify these salary components?",
+        "Your Basic+DA (Rs 800,000) + HRA (Rs 1,000,000) exceeds your gross salary (Rs 1,500,000). Could you confirm?"
+      ],
+      "latency_ms": 2671.1,
+      "cost_usd": 0.00023620000000000002,
+      "error": null
+    }
+  ]
+}

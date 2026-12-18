@@ -1,0 +1,6602 @@
+[
+  {
+    "id": "FY24_001",
+    "category": "low_income",
+    "description": "Low salary Rs 0",
+    "verified_itd": true,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 0,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 0,
+      "old_tax": 0,
+      "new_taxable_income": 0,
+      "new_tax": 0,
+      "recommended_regime": "tie",
+      "savings": 0
+    }
+  },
+  {
+    "id": "FY24_002",
+    "category": "low_income",
+    "description": "Low salary Rs 25000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 25000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 0,
+      "old_tax": 0,
+      "new_taxable_income": 0,
+      "new_tax": 0,
+      "recommended_regime": "tie",
+      "savings": 0
+    }
+  },
+  {
+    "id": "FY24_003",
+    "category": "low_income",
+    "description": "Low salary Rs 50000",
+    "verified_itd": true,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 50000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 0,
+      "old_tax": 0,
+      "new_taxable_income": 0,
+      "new_tax": 0,
+      "recommended_regime": "tie",
+      "savings": 0
+    }
+  },
+  {
+    "id": "FY24_004",
+    "category": "low_income",
+    "description": "Low salary Rs 50001",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 50001,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 0,
+      "old_tax": 0,
+      "new_taxable_income": 0,
+      "new_tax": 0,
+      "recommended_regime": "tie",
+      "savings": 0
+    }
+  },
+  {
+    "id": "FY24_005",
+    "category": "low_income",
+    "description": "Low salary Rs 75000",
+    "verified_itd": true,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 75000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 25000,
+      "old_tax": 0,
+      "new_taxable_income": 0,
+      "new_tax": 0,
+      "recommended_regime": "tie",
+      "savings": 0
+    }
+  },
+  {
+    "id": "FY24_006",
+    "category": "low_income",
+    "description": "Low salary Rs 75001",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 75001,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 25000,
+      "old_tax": 0,
+      "new_taxable_income": 0,
+      "new_tax": 0,
+      "recommended_regime": "tie",
+      "savings": 0
+    }
+  },
+  {
+    "id": "FY24_007",
+    "category": "low_income",
+    "description": "Low salary Rs 100000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 100000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 50000,
+      "old_tax": 0,
+      "new_taxable_income": 25000,
+      "new_tax": 0,
+      "recommended_regime": "tie",
+      "savings": 0
+    }
+  },
+  {
+    "id": "FY24_008",
+    "category": "low_income",
+    "description": "Low salary Rs 250000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 250000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 200000,
+      "old_tax": 0,
+      "new_taxable_income": 175000,
+      "new_tax": 0,
+      "recommended_regime": "tie",
+      "savings": 0
+    }
+  },
+  {
+    "id": "FY24_009",
+    "category": "low_income",
+    "description": "Low salary Rs 299990",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 299990,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 249990,
+      "old_tax": 0,
+      "new_taxable_income": 224990,
+      "new_tax": 0,
+      "recommended_regime": "tie",
+      "savings": 0
+    }
+  },
+  {
+    "id": "FY24_010",
+    "category": "low_income",
+    "description": "Low salary Rs 300000",
+    "verified_itd": true,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 300000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 250000,
+      "old_tax": 0,
+      "new_taxable_income": 225000,
+      "new_tax": 0,
+      "recommended_regime": "tie",
+      "savings": 0
+    }
+  },
+  {
+    "id": "FY24_011",
+    "category": "old_87a_cliff",
+    "description": "Old regime 87A / slab boundary salary Rs 300004",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 300004,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 250000,
+      "old_tax": 0,
+      "new_taxable_income": 225000,
+      "new_tax": 0,
+      "recommended_regime": "tie",
+      "savings": 0
+    }
+  },
+  {
+    "id": "FY24_012",
+    "category": "old_87a_cliff",
+    "description": "Old regime 87A / slab boundary salary Rs 300005",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 300005,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 250010,
+      "old_tax": 0,
+      "new_taxable_income": 225010,
+      "new_tax": 0,
+      "recommended_regime": "tie",
+      "savings": 0
+    }
+  },
+  {
+    "id": "FY24_013",
+    "category": "old_87a_cliff",
+    "description": "Old regime 87A / slab boundary salary Rs 300010",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 300010,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 250010,
+      "old_tax": 0,
+      "new_taxable_income": 225010,
+      "new_tax": 0,
+      "recommended_regime": "tie",
+      "savings": 0
+    }
+  },
+  {
+    "id": "FY24_014",
+    "category": "old_87a_cliff",
+    "description": "Old regime 87A / slab boundary salary Rs 375000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 375000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 325000,
+      "old_tax": 0,
+      "new_taxable_income": 300000,
+      "new_tax": 0,
+      "recommended_regime": "tie",
+      "savings": 0
+    }
+  },
+  {
+    "id": "FY24_015",
+    "category": "old_87a_cliff",
+    "description": "Old regime 87A / slab boundary salary Rs 375010",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 375010,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 325010,
+      "old_tax": 0,
+      "new_taxable_income": 300010,
+      "new_tax": 0,
+      "recommended_regime": "tie",
+      "savings": 0
+    }
+  },
+  {
+    "id": "FY24_016",
+    "category": "old_87a_cliff",
+    "description": "Old regime 87A / slab boundary salary Rs 549990",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 549990,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 499990,
+      "old_tax": 0,
+      "new_taxable_income": 474990,
+      "new_tax": 0,
+      "recommended_regime": "tie",
+      "savings": 0
+    }
+  },
+  {
+    "id": "FY24_017",
+    "category": "old_87a_cliff",
+    "description": "Old regime 87A / slab boundary salary Rs 550000",
+    "verified_itd": true,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 550000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 500000,
+      "old_tax": 0,
+      "new_taxable_income": 475000,
+      "new_tax": 0,
+      "recommended_regime": "tie",
+      "savings": 0
+    }
+  },
+  {
+    "id": "FY24_018",
+    "category": "old_87a_cliff",
+    "description": "Old regime 87A / slab boundary salary Rs 550004",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 550004,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 500000,
+      "old_tax": 0,
+      "new_taxable_income": 475000,
+      "new_tax": 0,
+      "recommended_regime": "tie",
+      "savings": 0
+    }
+  },
+  {
+    "id": "FY24_019",
+    "category": "old_87a_cliff",
+    "description": "Old regime 87A / slab boundary salary Rs 550005",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 550005,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 500010,
+      "old_tax": 13000,
+      "new_taxable_income": 475010,
+      "new_tax": 0,
+      "recommended_regime": "new",
+      "savings": 13000
+    }
+  },
+  {
+    "id": "FY24_020",
+    "category": "old_87a_cliff",
+    "description": "Old regime 87A / slab boundary salary Rs 550010",
+    "verified_itd": true,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 550010,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 500010,
+      "old_tax": 13000,
+      "new_taxable_income": 475010,
+      "new_tax": 0,
+      "recommended_regime": "new",
+      "savings": 13000
+    }
+  },
+  {
+    "id": "FY24_021",
+    "category": "old_87a_cliff",
+    "description": "Old regime 87A / slab boundary salary Rs 550100",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 550100,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 500100,
+      "old_tax": 13020,
+      "new_taxable_income": 475100,
+      "new_tax": 0,
+      "recommended_regime": "new",
+      "savings": 13020
+    }
+  },
+  {
+    "id": "FY24_022",
+    "category": "old_87a_cliff",
+    "description": "Old regime 87A / slab boundary salary Rs 551000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 551000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 501000,
+      "old_tax": 13210,
+      "new_taxable_income": 476000,
+      "new_tax": 0,
+      "recommended_regime": "new",
+      "savings": 13210
+    }
+  },
+  {
+    "id": "FY24_023",
+    "category": "old_87a_cliff",
+    "description": "Old regime 87A / slab boundary salary Rs 560000",
+    "verified_itd": true,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 560000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 510000,
+      "old_tax": 15080,
+      "new_taxable_income": 485000,
+      "new_tax": 0,
+      "recommended_regime": "new",
+      "savings": 15080
+    }
+  },
+  {
+    "id": "FY24_024",
+    "category": "age_brackets",
+    "description": "Age 60 salary Rs 350000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 60,
+      "gross_salary": 350000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 300000,
+      "old_tax": 0,
+      "new_taxable_income": 275000,
+      "new_tax": 0,
+      "recommended_regime": "tie",
+      "savings": 0
+    }
+  },
+  {
+    "id": "FY24_025",
+    "category": "age_brackets",
+    "description": "Age 60 salary Rs 550000",
+    "verified_itd": true,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 60,
+      "gross_salary": 550000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 500000,
+      "old_tax": 0,
+      "new_taxable_income": 475000,
+      "new_tax": 0,
+      "recommended_regime": "tie",
+      "savings": 0
+    }
+  },
+  {
+    "id": "FY24_026",
+    "category": "age_brackets",
+    "description": "Age 60 salary Rs 550010",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 60,
+      "gross_salary": 550010,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 500010,
+      "old_tax": 10400,
+      "new_taxable_income": 475010,
+      "new_tax": 0,
+      "recommended_regime": "new",
+      "savings": 10400
+    }
+  },
+  {
+    "id": "FY24_027",
+    "category": "age_brackets",
+    "description": "Age 79 salary Rs 800000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 79,
+      "gross_salary": 800000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 750000,
+      "old_tax": 62400,
+      "new_taxable_income": 725000,
+      "new_tax": 23400,
+      "recommended_regime": "new",
+      "savings": 39000
+    }
+  },
+  {
+    "id": "FY24_028",
+    "category": "age_brackets",
+    "description": "Age 80 salary Rs 550000",
+    "verified_itd": true,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 80,
+      "gross_salary": 550000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 500000,
+      "old_tax": 0,
+      "new_taxable_income": 475000,
+      "new_tax": 0,
+      "recommended_regime": "tie",
+      "savings": 0
+    }
+  },
+  {
+    "id": "FY24_029",
+    "category": "age_brackets",
+    "description": "Age 80 salary Rs 550010",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 80,
+      "gross_salary": 550010,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 500010,
+      "old_tax": 0,
+      "new_taxable_income": 475010,
+      "new_tax": 0,
+      "recommended_regime": "tie",
+      "savings": 0
+    }
+  },
+  {
+    "id": "FY24_030",
+    "category": "age_brackets",
+    "description": "Age 80 salary Rs 1050000",
+    "verified_itd": true,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 80,
+      "gross_salary": 1050000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1000000,
+      "old_tax": 104000,
+      "new_taxable_income": 975000,
+      "new_tax": 49400,
+      "recommended_regime": "new",
+      "savings": 54600
+    }
+  },
+  {
+    "id": "FY24_031",
+    "category": "age_brackets",
+    "description": "Age 85 salary Rs 1550000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 85,
+      "gross_salary": 1550000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1500000,
+      "old_tax": 260000,
+      "new_taxable_income": 1475000,
+      "new_tax": 140400,
+      "recommended_regime": "new",
+      "savings": 119600
+    }
+  },
+  {
+    "id": "FY24_032",
+    "category": "age_brackets",
+    "description": "Age 59 salary Rs 550000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 59,
+      "gross_salary": 550000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 500000,
+      "old_tax": 0,
+      "new_taxable_income": 475000,
+      "new_tax": 0,
+      "recommended_regime": "tie",
+      "savings": 0
+    }
+  },
+  {
+    "id": "FY24_033",
+    "category": "new_87a_marginal_relief",
+    "description": "New regime 87A & marginal relief salary Rs 774990",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 774990,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 724990,
+      "old_tax": 59800,
+      "new_taxable_income": 699990,
+      "new_tax": 0,
+      "recommended_regime": "new",
+      "savings": 59800
+    }
+  },
+  {
+    "id": "FY24_034",
+    "category": "new_87a_marginal_relief",
+    "description": "New regime 87A & marginal relief salary Rs 775000",
+    "verified_itd": true,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 775000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 725000,
+      "old_tax": 59800,
+      "new_taxable_income": 700000,
+      "new_tax": 0,
+      "recommended_regime": "new",
+      "savings": 59800
+    }
+  },
+  {
+    "id": "FY24_035",
+    "category": "new_87a_marginal_relief",
+    "description": "New regime 87A & marginal relief salary Rs 775004",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 775004,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 725000,
+      "old_tax": 59800,
+      "new_taxable_income": 700000,
+      "new_tax": 0,
+      "recommended_regime": "new",
+      "savings": 59800
+    }
+  },
+  {
+    "id": "FY24_036",
+    "category": "new_87a_marginal_relief",
+    "description": "New regime 87A & marginal relief salary Rs 775005",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 775005,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 725010,
+      "old_tax": 59800,
+      "new_taxable_income": 700010,
+      "new_tax": 10,
+      "recommended_regime": "new",
+      "savings": 59790
+    }
+  },
+  {
+    "id": "FY24_037",
+    "category": "new_87a_marginal_relief",
+    "description": "New regime 87A & marginal relief salary Rs 775010",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 775010,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 725010,
+      "old_tax": 59800,
+      "new_taxable_income": 700010,
+      "new_tax": 10,
+      "recommended_regime": "new",
+      "savings": 59790
+    }
+  },
+  {
+    "id": "FY24_038",
+    "category": "new_87a_marginal_relief",
+    "description": "New regime 87A & marginal relief salary Rs 775100",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 775100,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 725100,
+      "old_tax": 59820,
+      "new_taxable_income": 700100,
+      "new_tax": 100,
+      "recommended_regime": "new",
+      "savings": 59720
+    }
+  },
+  {
+    "id": "FY24_039",
+    "category": "new_87a_marginal_relief",
+    "description": "New regime 87A & marginal relief salary Rs 776000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 776000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 726000,
+      "old_tax": 60010,
+      "new_taxable_income": 701000,
+      "new_tax": 1040,
+      "recommended_regime": "new",
+      "savings": 58970
+    }
+  },
+  {
+    "id": "FY24_040",
+    "category": "new_87a_marginal_relief",
+    "description": "New regime 87A & marginal relief salary Rs 780000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 780000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 730000,
+      "old_tax": 60840,
+      "new_taxable_income": 705000,
+      "new_tax": 5200,
+      "recommended_regime": "new",
+      "savings": 55640
+    }
+  },
+  {
+    "id": "FY24_041",
+    "category": "new_87a_marginal_relief",
+    "description": "New regime 87A & marginal relief salary Rs 785000",
+    "verified_itd": true,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 785000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 735000,
+      "old_tax": 61880,
+      "new_taxable_income": 710000,
+      "new_tax": 10400,
+      "recommended_regime": "new",
+      "savings": 51480
+    }
+  },
+  {
+    "id": "FY24_042",
+    "category": "new_87a_marginal_relief",
+    "description": "New regime 87A & marginal relief salary Rs 790000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 790000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 740000,
+      "old_tax": 62920,
+      "new_taxable_income": 715000,
+      "new_tax": 15600,
+      "recommended_regime": "new",
+      "savings": 47320
+    }
+  },
+  {
+    "id": "FY24_043",
+    "category": "new_87a_marginal_relief",
+    "description": "New regime 87A & marginal relief salary Rs 795000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 795000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 745000,
+      "old_tax": 63960,
+      "new_taxable_income": 720000,
+      "new_tax": 20800,
+      "recommended_regime": "new",
+      "savings": 43160
+    }
+  },
+  {
+    "id": "FY24_044",
+    "category": "new_87a_marginal_relief",
+    "description": "New regime 87A & marginal relief salary Rs 797000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 797000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 747000,
+      "old_tax": 64380,
+      "new_taxable_income": 722000,
+      "new_tax": 22880,
+      "recommended_regime": "new",
+      "savings": 41500
+    }
+  },
+  {
+    "id": "FY24_045",
+    "category": "new_87a_marginal_relief",
+    "description": "New regime 87A & marginal relief salary Rs 797200",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 797200,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 747200,
+      "old_tax": 64420,
+      "new_taxable_income": 722200,
+      "new_tax": 23090,
+      "recommended_regime": "new",
+      "savings": 41330
+    }
+  },
+  {
+    "id": "FY24_046",
+    "category": "new_87a_marginal_relief",
+    "description": "New regime 87A & marginal relief salary Rs 797210",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 797210,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 747210,
+      "old_tax": 64420,
+      "new_taxable_income": 722210,
+      "new_tax": 23100,
+      "recommended_regime": "new",
+      "savings": 41320
+    }
+  },
+  {
+    "id": "FY24_047",
+    "category": "new_87a_marginal_relief",
+    "description": "New regime 87A & marginal relief salary Rs 797220",
+    "verified_itd": true,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 797220,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 747220,
+      "old_tax": 64420,
+      "new_taxable_income": 722220,
+      "new_tax": 23110,
+      "recommended_regime": "new",
+      "savings": 41310
+    }
+  },
+  {
+    "id": "FY24_048",
+    "category": "new_87a_marginal_relief",
+    "description": "New regime 87A & marginal relief salary Rs 797224",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 797224,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 747220,
+      "old_tax": 64420,
+      "new_taxable_income": 722220,
+      "new_tax": 23110,
+      "recommended_regime": "new",
+      "savings": 41310
+    }
+  },
+  {
+    "id": "FY24_049",
+    "category": "new_87a_marginal_relief",
+    "description": "New regime 87A & marginal relief salary Rs 797225",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 797225,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 747230,
+      "old_tax": 64420,
+      "new_taxable_income": 722230,
+      "new_tax": 23110,
+      "recommended_regime": "new",
+      "savings": 41310
+    }
+  },
+  {
+    "id": "FY24_050",
+    "category": "new_87a_marginal_relief",
+    "description": "New regime 87A & marginal relief salary Rs 797230",
+    "verified_itd": true,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 797230,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 747230,
+      "old_tax": 64420,
+      "new_taxable_income": 722230,
+      "new_tax": 23110,
+      "recommended_regime": "new",
+      "savings": 41310
+    }
+  },
+  {
+    "id": "FY24_051",
+    "category": "new_87a_marginal_relief",
+    "description": "New regime 87A & marginal relief salary Rs 797300",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 797300,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 747300,
+      "old_tax": 64440,
+      "new_taxable_income": 722300,
+      "new_tax": 23120,
+      "recommended_regime": "new",
+      "savings": 41320
+    }
+  },
+  {
+    "id": "FY24_052",
+    "category": "new_87a_marginal_relief",
+    "description": "New regime 87A & marginal relief salary Rs 798000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 798000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 748000,
+      "old_tax": 64580,
+      "new_taxable_income": 723000,
+      "new_tax": 23190,
+      "recommended_regime": "new",
+      "savings": 41390
+    }
+  },
+  {
+    "id": "FY24_053",
+    "category": "new_87a_marginal_relief",
+    "description": "New regime 87A & marginal relief salary Rs 800000",
+    "verified_itd": true,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 800000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 750000,
+      "old_tax": 65000,
+      "new_taxable_income": 725000,
+      "new_tax": 23400,
+      "recommended_regime": "new",
+      "savings": 41600
+    }
+  },
+  {
+    "id": "FY24_054",
+    "category": "new_87a_marginal_relief",
+    "description": "New regime 87A & marginal relief salary Rs 825000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 825000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 775000,
+      "old_tax": 70200,
+      "new_taxable_income": 750000,
+      "new_tax": 26000,
+      "recommended_regime": "new",
+      "savings": 44200
+    }
+  },
+  {
+    "id": "FY24_055",
+    "category": "new_87a_marginal_relief",
+    "description": "New regime 87A & marginal relief salary Rs 850000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 850000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 800000,
+      "old_tax": 75400,
+      "new_taxable_income": 775000,
+      "new_tax": 28600,
+      "recommended_regime": "new",
+      "savings": 46800
+    }
+  },
+  {
+    "id": "FY24_056",
+    "category": "new_87a_marginal_relief",
+    "description": "New regime 87A & marginal relief salary Rs 900000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 900000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 850000,
+      "old_tax": 85800,
+      "new_taxable_income": 825000,
+      "new_tax": 33800,
+      "recommended_regime": "new",
+      "savings": 52000
+    }
+  },
+  {
+    "id": "FY24_057",
+    "category": "new_87a_marginal_relief",
+    "description": "New regime 87A & marginal relief salary Rs 999990",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 999990,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 949990,
+      "old_tax": 106600,
+      "new_taxable_income": 924990,
+      "new_tax": 44200,
+      "recommended_regime": "new",
+      "savings": 62400
+    }
+  },
+  {
+    "id": "FY24_058",
+    "category": "slab_boundaries",
+    "description": "Slab boundary salary Rs 1050000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 1050000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1000000,
+      "old_tax": 117000,
+      "new_taxable_income": 975000,
+      "new_tax": 49400,
+      "recommended_regime": "new",
+      "savings": 67600
+    }
+  },
+  {
+    "id": "FY24_059",
+    "category": "slab_boundaries",
+    "description": "Slab boundary salary Rs 1050010",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 1050010,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1000010,
+      "old_tax": 117000,
+      "new_taxable_income": 975010,
+      "new_tax": 49400,
+      "recommended_regime": "new",
+      "savings": 67600
+    }
+  },
+  {
+    "id": "FY24_060",
+    "category": "slab_boundaries",
+    "description": "Slab boundary salary Rs 1074990",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 1074990,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1024990,
+      "old_tax": 124800,
+      "new_taxable_income": 999990,
+      "new_tax": 52000,
+      "recommended_regime": "new",
+      "savings": 72800
+    }
+  },
+  {
+    "id": "FY24_061",
+    "category": "slab_boundaries",
+    "description": "Slab boundary salary Rs 1075000",
+    "verified_itd": true,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 1075000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1025000,
+      "old_tax": 124800,
+      "new_taxable_income": 1000000,
+      "new_tax": 52000,
+      "recommended_regime": "new",
+      "savings": 72800
+    }
+  },
+  {
+    "id": "FY24_062",
+    "category": "slab_boundaries",
+    "description": "Slab boundary salary Rs 1075010",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 1075010,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1025010,
+      "old_tax": 124800,
+      "new_taxable_income": 1000010,
+      "new_tax": 52000,
+      "recommended_regime": "new",
+      "savings": 72800
+    }
+  },
+  {
+    "id": "FY24_063",
+    "category": "slab_boundaries",
+    "description": "Slab boundary salary Rs 1200000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 1200000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1150000,
+      "old_tax": 163800,
+      "new_taxable_income": 1125000,
+      "new_tax": 71500,
+      "recommended_regime": "new",
+      "savings": 92300
+    }
+  },
+  {
+    "id": "FY24_064",
+    "category": "slab_boundaries",
+    "description": "Slab boundary salary Rs 1274990",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 1274990,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1224990,
+      "old_tax": 187200,
+      "new_taxable_income": 1199990,
+      "new_tax": 83200,
+      "recommended_regime": "new",
+      "savings": 104000
+    }
+  },
+  {
+    "id": "FY24_065",
+    "category": "slab_boundaries",
+    "description": "Slab boundary salary Rs 1275000",
+    "verified_itd": true,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 1275000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1225000,
+      "old_tax": 187200,
+      "new_taxable_income": 1200000,
+      "new_tax": 83200,
+      "recommended_regime": "new",
+      "savings": 104000
+    }
+  },
+  {
+    "id": "FY24_066",
+    "category": "slab_boundaries",
+    "description": "Slab boundary salary Rs 1275010",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 1275010,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1225010,
+      "old_tax": 187200,
+      "new_taxable_income": 1200010,
+      "new_tax": 83200,
+      "recommended_regime": "new",
+      "savings": 104000
+    }
+  },
+  {
+    "id": "FY24_067",
+    "category": "slab_boundaries",
+    "description": "Slab boundary salary Rs 1400000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 1400000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1350000,
+      "old_tax": 226200,
+      "new_taxable_income": 1325000,
+      "new_tax": 109200,
+      "recommended_regime": "new",
+      "savings": 117000
+    }
+  },
+  {
+    "id": "FY24_068",
+    "category": "slab_boundaries",
+    "description": "Slab boundary salary Rs 1500000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 1500000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1450000,
+      "old_tax": 257400,
+      "new_taxable_income": 1425000,
+      "new_tax": 130000,
+      "recommended_regime": "new",
+      "savings": 127400
+    }
+  },
+  {
+    "id": "FY24_069",
+    "category": "slab_boundaries",
+    "description": "Slab boundary salary Rs 1574990",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 1574990,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1524990,
+      "old_tax": 280800,
+      "new_taxable_income": 1499990,
+      "new_tax": 145600,
+      "recommended_regime": "new",
+      "savings": 135200
+    }
+  },
+  {
+    "id": "FY24_070",
+    "category": "slab_boundaries",
+    "description": "Slab boundary salary Rs 1575000",
+    "verified_itd": true,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 1575000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1525000,
+      "old_tax": 280800,
+      "new_taxable_income": 1500000,
+      "new_tax": 145600,
+      "recommended_regime": "new",
+      "savings": 135200
+    }
+  },
+  {
+    "id": "FY24_071",
+    "category": "slab_boundaries",
+    "description": "Slab boundary salary Rs 1575010",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 1575010,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1525010,
+      "old_tax": 280800,
+      "new_taxable_income": 1500010,
+      "new_tax": 145600,
+      "recommended_regime": "new",
+      "savings": 135200
+    }
+  },
+  {
+    "id": "FY24_072",
+    "category": "slab_boundaries",
+    "description": "Slab boundary salary Rs 1750000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 1750000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1700000,
+      "old_tax": 335400,
+      "new_taxable_income": 1675000,
+      "new_tax": 200200,
+      "recommended_regime": "new",
+      "savings": 135200
+    }
+  },
+  {
+    "id": "FY24_073",
+    "category": "slab_boundaries",
+    "description": "Slab boundary salary Rs 2000000",
+    "verified_itd": true,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 2000000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1950000,
+      "old_tax": 413400,
+      "new_taxable_income": 1925000,
+      "new_tax": 278200,
+      "recommended_regime": "new",
+      "savings": 135200
+    }
+  },
+  {
+    "id": "FY24_074",
+    "category": "slab_boundaries",
+    "description": "Slab boundary salary Rs 2500000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 2500000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 2450000,
+      "old_tax": 569400,
+      "new_taxable_income": 2425000,
+      "new_tax": 434200,
+      "recommended_regime": "new",
+      "savings": 135200
+    }
+  },
+  {
+    "id": "FY24_075",
+    "category": "slab_boundaries",
+    "description": "Slab boundary salary Rs 3000000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 3000000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 2950000,
+      "old_tax": 725400,
+      "new_taxable_income": 2925000,
+      "new_tax": 590200,
+      "recommended_regime": "new",
+      "savings": 135200
+    }
+  },
+  {
+    "id": "FY24_076",
+    "category": "slab_boundaries",
+    "description": "Slab boundary salary Rs 3500000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 3500000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 3450000,
+      "old_tax": 881400,
+      "new_taxable_income": 3425000,
+      "new_tax": 746200,
+      "recommended_regime": "new",
+      "savings": 135200
+    }
+  },
+  {
+    "id": "FY24_077",
+    "category": "slab_boundaries",
+    "description": "Slab boundary salary Rs 4000000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 4000000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 3950000,
+      "old_tax": 1037400,
+      "new_taxable_income": 3925000,
+      "new_tax": 902200,
+      "recommended_regime": "new",
+      "savings": 135200
+    }
+  },
+  {
+    "id": "FY24_078",
+    "category": "slab_boundaries",
+    "description": "Slab boundary salary Rs 4500000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 4500000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 4450000,
+      "old_tax": 1193400,
+      "new_taxable_income": 4425000,
+      "new_tax": 1058200,
+      "recommended_regime": "new",
+      "savings": 135200
+    }
+  },
+  {
+    "id": "FY24_079",
+    "category": "slab_boundaries",
+    "description": "Slab boundary salary Rs 4999990",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 4999990,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 4949990,
+      "old_tax": 1349400,
+      "new_taxable_income": 4924990,
+      "new_tax": 1214200,
+      "recommended_regime": "new",
+      "savings": 135200
+    }
+  },
+  {
+    "id": "FY24_080",
+    "category": "slab_boundaries",
+    "description": "Slab boundary salary Rs 5000000",
+    "verified_itd": true,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 5000000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 4950000,
+      "old_tax": 1349400,
+      "new_taxable_income": 4925000,
+      "new_tax": 1214200,
+      "recommended_regime": "new",
+      "savings": 135200
+    }
+  },
+  {
+    "id": "FY24_081",
+    "category": "slab_boundaries",
+    "description": "Slab boundary salary Rs 5049990",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 5049990,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 4999990,
+      "old_tax": 1365000,
+      "new_taxable_income": 4974990,
+      "new_tax": 1229800,
+      "recommended_regime": "new",
+      "savings": 135200
+    }
+  },
+  {
+    "id": "FY24_082",
+    "category": "slab_boundaries",
+    "description": "Slab boundary salary Rs 5050000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 5050000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 5000000,
+      "old_tax": 1365000,
+      "new_taxable_income": 4975000,
+      "new_tax": 1229800,
+      "recommended_regime": "new",
+      "savings": 135200
+    }
+  },
+  {
+    "id": "FY24_083",
+    "category": "hra_exemption",
+    "description": "Metro: rent-10% binds",
+    "verified_itd": true,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 1200000,
+      "basic_plus_da": 600000,
+      "hra_received": 240000,
+      "annual_rent_paid": 240000,
+      "is_metro_city": true,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 970000,
+      "old_tax": 110760,
+      "new_taxable_income": 1125000,
+      "new_tax": 71500,
+      "recommended_regime": "new",
+      "savings": 39260
+    }
+  },
+  {
+    "id": "FY24_084",
+    "category": "hra_exemption",
+    "description": "Non-metro: rent-10% binds",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 1200000,
+      "basic_plus_da": 600000,
+      "hra_received": 240000,
+      "annual_rent_paid": 240000,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 970000,
+      "old_tax": 110760,
+      "new_taxable_income": 1125000,
+      "new_tax": 71500,
+      "recommended_regime": "new",
+      "savings": 39260
+    }
+  },
+  {
+    "id": "FY24_085",
+    "category": "hra_exemption",
+    "description": "Metro: actual HRA binds",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 1200000,
+      "basic_plus_da": 600000,
+      "hra_received": 180000,
+      "annual_rent_paid": 360000,
+      "is_metro_city": true,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 970000,
+      "old_tax": 110760,
+      "new_taxable_income": 1125000,
+      "new_tax": 71500,
+      "recommended_regime": "new",
+      "savings": 39260
+    }
+  },
+  {
+    "id": "FY24_086",
+    "category": "hra_exemption",
+    "description": "Metro: 50% basic binds",
+    "verified_itd": true,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 1200000,
+      "basic_plus_da": 600000,
+      "hra_received": 350000,
+      "annual_rent_paid": 420000,
+      "is_metro_city": true,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 850000,
+      "old_tax": 85800,
+      "new_taxable_income": 1125000,
+      "new_tax": 71500,
+      "recommended_regime": "new",
+      "savings": 14300
+    }
+  },
+  {
+    "id": "FY24_087",
+    "category": "hra_exemption",
+    "description": "Non-metro: 40% basic binds",
+    "verified_itd": true,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 1200000,
+      "basic_plus_da": 600000,
+      "hra_received": 350000,
+      "annual_rent_paid": 420000,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 910000,
+      "old_tax": 98280,
+      "new_taxable_income": 1125000,
+      "new_tax": 71500,
+      "recommended_regime": "new",
+      "savings": 26780
+    }
+  },
+  {
+    "id": "FY24_088",
+    "category": "hra_exemption",
+    "description": "Rent < 10% basic -> HRA 0",
+    "verified_itd": true,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 1200000,
+      "basic_plus_da": 600000,
+      "hra_received": 240000,
+      "annual_rent_paid": 50000,
+      "is_metro_city": true,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1150000,
+      "old_tax": 163800,
+      "new_taxable_income": 1125000,
+      "new_tax": 71500,
+      "recommended_regime": "new",
+      "savings": 92300
+    }
+  },
+  {
+    "id": "FY24_089",
+    "category": "hra_exemption",
+    "description": "Rent == 10% basic -> HRA 0",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 1200000,
+      "basic_plus_da": 600000,
+      "hra_received": 240000,
+      "annual_rent_paid": 60000,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1150000,
+      "old_tax": 163800,
+      "new_taxable_income": 1125000,
+      "new_tax": 71500,
+      "recommended_regime": "new",
+      "savings": 92300
+    }
+  },
+  {
+    "id": "FY24_090",
+    "category": "hra_exemption",
+    "description": "Zero HRA received -> 0",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 1200000,
+      "basic_plus_da": 600000,
+      "hra_received": 0,
+      "annual_rent_paid": 240000,
+      "is_metro_city": true,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1150000,
+      "old_tax": 163800,
+      "new_taxable_income": 1125000,
+      "new_tax": 71500,
+      "recommended_regime": "new",
+      "savings": 92300
+    }
+  },
+  {
+    "id": "FY24_091",
+    "category": "hra_exemption",
+    "description": "Zero rent paid -> 0",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 1200000,
+      "basic_plus_da": 600000,
+      "hra_received": 240000,
+      "annual_rent_paid": 0,
+      "is_metro_city": true,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1150000,
+      "old_tax": 163800,
+      "new_taxable_income": 1125000,
+      "new_tax": 71500,
+      "recommended_regime": "new",
+      "savings": 92300
+    }
+  },
+  {
+    "id": "FY24_092",
+    "category": "hra_exemption",
+    "description": "High metro HRA",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 1800000,
+      "basic_plus_da": 900000,
+      "hra_received": 450000,
+      "annual_rent_paid": 480000,
+      "is_metro_city": true,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1360000,
+      "old_tax": 229320,
+      "new_taxable_income": 1725000,
+      "new_tax": 215800,
+      "recommended_regime": "new",
+      "savings": 13520
+    }
+  },
+  {
+    "id": "FY24_093",
+    "category": "hra_exemption",
+    "description": "High non-metro HRA",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 1800000,
+      "basic_plus_da": 900000,
+      "hra_received": 450000,
+      "annual_rent_paid": 480000,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1390000,
+      "old_tax": 238680,
+      "new_taxable_income": 1725000,
+      "new_tax": 215800,
+      "recommended_regime": "new",
+      "savings": 22880
+    }
+  },
+  {
+    "id": "FY24_094",
+    "category": "hra_exemption",
+    "description": "Mid salary metro HRA",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 900000,
+      "basic_plus_da": 400000,
+      "hra_received": 160000,
+      "annual_rent_paid": 180000,
+      "is_metro_city": true,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 710000,
+      "old_tax": 56680,
+      "new_taxable_income": 825000,
+      "new_tax": 33800,
+      "recommended_regime": "new",
+      "savings": 22880
+    }
+  },
+  {
+    "id": "FY24_095",
+    "category": "hra_exemption",
+    "description": "Mid salary non-metro HRA",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 900000,
+      "basic_plus_da": 400000,
+      "hra_received": 160000,
+      "annual_rent_paid": 180000,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 710000,
+      "old_tax": 56680,
+      "new_taxable_income": 825000,
+      "new_tax": 33800,
+      "recommended_regime": "new",
+      "savings": 22880
+    }
+  },
+  {
+    "id": "FY24_096",
+    "category": "hra_exemption",
+    "description": "24L metro HRA",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 2400000,
+      "basic_plus_da": 1200000,
+      "hra_received": 600000,
+      "annual_rent_paid": 720000,
+      "is_metro_city": true,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1750000,
+      "old_tax": 351000,
+      "new_taxable_income": 2325000,
+      "new_tax": 403000,
+      "recommended_regime": "old",
+      "savings": 52000
+    }
+  },
+  {
+    "id": "FY24_097",
+    "category": "hra_exemption",
+    "description": "24L non-metro HRA",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 2400000,
+      "basic_plus_da": 1200000,
+      "hra_received": 600000,
+      "annual_rent_paid": 720000,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1870000,
+      "old_tax": 388440,
+      "new_taxable_income": 2325000,
+      "new_tax": 403000,
+      "recommended_regime": "old",
+      "savings": 14560
+    }
+  },
+  {
+    "id": "FY24_098",
+    "category": "hra_exemption",
+    "description": "HRA pushes Old under 5L rebate",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 750000,
+      "basic_plus_da": 350000,
+      "hra_received": 140000,
+      "annual_rent_paid": 150000,
+      "is_metro_city": true,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 585000,
+      "old_tax": 30680,
+      "new_taxable_income": 675000,
+      "new_tax": 0,
+      "recommended_regime": "new",
+      "savings": 30680
+    }
+  },
+  {
+    "id": "FY24_099",
+    "category": "hra_exemption",
+    "description": "HRA + 80C pushes Old to 0",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 800000,
+      "basic_plus_da": 400000,
+      "hra_received": 200000,
+      "annual_rent_paid": 240000,
+      "is_metro_city": true,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 550000,
+      "old_tax": 23400,
+      "new_taxable_income": 725000,
+      "new_tax": 23400,
+      "recommended_regime": "tie",
+      "savings": 0
+    }
+  },
+  {
+    "id": "FY24_100",
+    "category": "hra_exemption",
+    "description": "15L non-metro HRA",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 1500000,
+      "basic_plus_da": 700000,
+      "hra_received": 280000,
+      "annual_rent_paid": 300000,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1220000,
+      "old_tax": 185640,
+      "new_taxable_income": 1425000,
+      "new_tax": 130000,
+      "recommended_regime": "new",
+      "savings": 55640
+    }
+  },
+  {
+    "id": "FY24_101",
+    "category": "hra_exemption",
+    "description": "15L metro HRA",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 1500000,
+      "basic_plus_da": 700000,
+      "hra_received": 280000,
+      "annual_rent_paid": 300000,
+      "is_metro_city": true,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1220000,
+      "old_tax": 185640,
+      "new_taxable_income": 1425000,
+      "new_tax": 130000,
+      "recommended_regime": "new",
+      "savings": 55640
+    }
+  },
+  {
+    "id": "FY24_102",
+    "category": "hra_exemption",
+    "description": "36L metro HRA",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 3600000,
+      "basic_plus_da": 1800000,
+      "hra_received": 900000,
+      "annual_rent_paid": 1080000,
+      "is_metro_city": true,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 2650000,
+      "old_tax": 631800,
+      "new_taxable_income": 3525000,
+      "new_tax": 777400,
+      "recommended_regime": "old",
+      "savings": 145600
+    }
+  },
+  {
+    "id": "FY24_103",
+    "category": "hra_exemption",
+    "description": "36L non-metro HRA",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 3600000,
+      "basic_plus_da": 1800000,
+      "hra_received": 900000,
+      "annual_rent_paid": 1080000,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 2830000,
+      "old_tax": 687960,
+      "new_taxable_income": 3525000,
+      "new_tax": 777400,
+      "recommended_regime": "old",
+      "savings": 89440
+    }
+  },
+  {
+    "id": "FY24_104",
+    "category": "hra_exemption",
+    "description": "6L non-metro HRA",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 600000,
+      "basic_plus_da": 300000,
+      "hra_received": 120000,
+      "annual_rent_paid": 96000,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 484000,
+      "old_tax": 0,
+      "new_taxable_income": 525000,
+      "new_tax": 0,
+      "recommended_regime": "tie",
+      "savings": 0
+    }
+  },
+  {
+    "id": "FY24_105",
+    "category": "hra_exemption",
+    "description": "10L metro low rent",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 1000000,
+      "basic_plus_da": 500000,
+      "hra_received": 250000,
+      "annual_rent_paid": 120000,
+      "is_metro_city": true,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 880000,
+      "old_tax": 92040,
+      "new_taxable_income": 925000,
+      "new_tax": 44200,
+      "recommended_regime": "new",
+      "savings": 47840
+    }
+  },
+  {
+    "id": "FY24_106",
+    "category": "hra_exemption",
+    "description": "Zero basic edge case",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 1000000,
+      "basic_plus_da": 0,
+      "hra_received": 200000,
+      "annual_rent_paid": 180000,
+      "is_metro_city": true,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 950000,
+      "old_tax": 106600,
+      "new_taxable_income": 925000,
+      "new_tax": 44200,
+      "recommended_regime": "new",
+      "savings": 62400
+    }
+  },
+  {
+    "id": "FY24_107",
+    "category": "deductions_and_caps",
+    "description": "Deduction profile #1 (gross 1200000)",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 1200000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 100000,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1050000,
+      "old_tax": 132600,
+      "new_taxable_income": 1125000,
+      "new_tax": 71500,
+      "recommended_regime": "new",
+      "savings": 61100
+    }
+  },
+  {
+    "id": "FY24_108",
+    "category": "deductions_and_caps",
+    "description": "Deduction profile #2 (gross 1200000)",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 1200000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 150000,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1000000,
+      "old_tax": 117000,
+      "new_taxable_income": 1125000,
+      "new_tax": 71500,
+      "recommended_regime": "new",
+      "savings": 45500
+    }
+  },
+  {
+    "id": "FY24_109",
+    "category": "deductions_and_caps",
+    "description": "Deduction profile #3 (gross 1200000)",
+    "verified_itd": true,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 1200000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 250000,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1000000,
+      "old_tax": 117000,
+      "new_taxable_income": 1125000,
+      "new_tax": 71500,
+      "recommended_regime": "new",
+      "savings": 45500
+    }
+  },
+  {
+    "id": "FY24_110",
+    "category": "deductions_and_caps",
+    "description": "Deduction profile #4 (gross 1200000)",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 1200000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 30000,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1120000,
+      "old_tax": 154440,
+      "new_taxable_income": 1125000,
+      "new_tax": 71500,
+      "recommended_regime": "new",
+      "savings": 82940
+    }
+  },
+  {
+    "id": "FY24_111",
+    "category": "deductions_and_caps",
+    "description": "Deduction profile #5 (gross 1200000)",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 1200000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 50000,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1100000,
+      "old_tax": 148200,
+      "new_taxable_income": 1125000,
+      "new_tax": 71500,
+      "recommended_regime": "new",
+      "savings": 76700
+    }
+  },
+  {
+    "id": "FY24_112",
+    "category": "deductions_and_caps",
+    "description": "Deduction profile #6 (gross 1200000)",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 1200000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 90000,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1100000,
+      "old_tax": 148200,
+      "new_taxable_income": 1125000,
+      "new_tax": 71500,
+      "recommended_regime": "new",
+      "savings": 76700
+    }
+  },
+  {
+    "id": "FY24_113",
+    "category": "deductions_and_caps",
+    "description": "Deduction profile #7 (gross 1500000)",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 1500000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 25000,
+      "self_is_senior": false,
+      "section_80d_parents": 25000,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1400000,
+      "old_tax": 241800,
+      "new_taxable_income": 1425000,
+      "new_tax": 130000,
+      "recommended_regime": "new",
+      "savings": 111800
+    }
+  },
+  {
+    "id": "FY24_114",
+    "category": "deductions_and_caps",
+    "description": "Deduction profile #8 (gross 1500000)",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 1500000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 40000,
+      "self_is_senior": false,
+      "section_80d_parents": 40000,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1400000,
+      "old_tax": 241800,
+      "new_taxable_income": 1425000,
+      "new_tax": 130000,
+      "recommended_regime": "new",
+      "savings": 111800
+    }
+  },
+  {
+    "id": "FY24_115",
+    "category": "deductions_and_caps",
+    "description": "Deduction profile #9 (gross 1500000)",
+    "verified_itd": true,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 1500000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 40000,
+      "self_is_senior": false,
+      "section_80d_parents": 60000,
+      "parents_are_senior": true,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1375000,
+      "old_tax": 234000,
+      "new_taxable_income": 1425000,
+      "new_tax": 130000,
+      "recommended_regime": "new",
+      "savings": 104000
+    }
+  },
+  {
+    "id": "FY24_116",
+    "category": "deductions_and_caps",
+    "description": "Deduction profile #10 (gross 1500000)",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 62,
+      "gross_salary": 1500000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 55000,
+      "self_is_senior": false,
+      "section_80d_parents": 55000,
+      "parents_are_senior": true,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1350000,
+      "old_tax": 223600,
+      "new_taxable_income": 1425000,
+      "new_tax": 130000,
+      "recommended_regime": "new",
+      "savings": 93600
+    }
+  },
+  {
+    "id": "FY24_117",
+    "category": "deductions_and_caps",
+    "description": "Deduction profile #11 (gross 1500000)",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 1500000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 50000,
+      "self_is_senior": true,
+      "section_80d_parents": 50000,
+      "parents_are_senior": true,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1350000,
+      "old_tax": 226200,
+      "new_taxable_income": 1425000,
+      "new_tax": 130000,
+      "recommended_regime": "new",
+      "savings": 96200
+    }
+  },
+  {
+    "id": "FY24_118",
+    "category": "deductions_and_caps",
+    "description": "Deduction profile #12 (gross 1500000)",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 1500000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 15000,
+      "self_is_senior": false,
+      "section_80d_parents": 35000,
+      "parents_are_senior": true,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1400000,
+      "old_tax": 241800,
+      "new_taxable_income": 1425000,
+      "new_tax": 130000,
+      "recommended_regime": "new",
+      "savings": 111800
+    }
+  },
+  {
+    "id": "FY24_119",
+    "category": "deductions_and_caps",
+    "description": "Deduction profile #13 (gross 1500000)",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 1500000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 150000
+    },
+    "expected": {
+      "old_taxable_income": 1300000,
+      "old_tax": 210600,
+      "new_taxable_income": 1425000,
+      "new_tax": 130000,
+      "recommended_regime": "new",
+      "savings": 80600
+    }
+  },
+  {
+    "id": "FY24_120",
+    "category": "deductions_and_caps",
+    "description": "Deduction profile #14 (gross 1500000)",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 1500000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected": {
+      "old_taxable_income": 1250000,
+      "old_tax": 195000,
+      "new_taxable_income": 1425000,
+      "new_tax": 130000,
+      "recommended_regime": "new",
+      "savings": 65000
+    }
+  },
+  {
+    "id": "FY24_121",
+    "category": "deductions_and_caps",
+    "description": "Deduction profile #15 (gross 1500000)",
+    "verified_itd": true,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 1500000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 350000
+    },
+    "expected": {
+      "old_taxable_income": 1250000,
+      "old_tax": 195000,
+      "new_taxable_income": 1425000,
+      "new_tax": 130000,
+      "recommended_regime": "new",
+      "savings": 65000
+    }
+  },
+  {
+    "id": "FY24_122",
+    "category": "deductions_and_caps",
+    "description": "Deduction profile #16 (gross 1000000)",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 1000000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self": 25000,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 725000,
+      "old_tax": 59800,
+      "new_taxable_income": 925000,
+      "new_tax": 44200,
+      "recommended_regime": "new",
+      "savings": 15600
+    }
+  },
+  {
+    "id": "FY24_123",
+    "category": "deductions_and_caps",
+    "description": "Deduction profile #17 (gross 1200000)",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 1200000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 150000,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 25000,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected": {
+      "old_taxable_income": 775000,
+      "old_tax": 70200,
+      "new_taxable_income": 1125000,
+      "new_tax": 71500,
+      "recommended_regime": "old",
+      "savings": 1300
+    }
+  },
+  {
+    "id": "FY24_124",
+    "category": "deductions_and_caps",
+    "description": "Deduction profile #18 (gross 1500000)",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 1500000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self": 25000,
+      "self_is_senior": false,
+      "section_80d_parents": 50000,
+      "parents_are_senior": true,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected": {
+      "old_taxable_income": 975000,
+      "old_tax": 111800,
+      "new_taxable_income": 1425000,
+      "new_tax": 130000,
+      "recommended_regime": "old",
+      "savings": 18200
+    }
+  },
+  {
+    "id": "FY24_125",
+    "category": "deductions_and_caps",
+    "description": "Deduction profile #19 (gross 1800000)",
+    "verified_itd": true,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 1800000,
+      "basic_plus_da": 900000,
+      "hra_received": 360000,
+      "annual_rent_paid": 300000,
+      "is_metro_city": true,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self": 25000,
+      "self_is_senior": false,
+      "section_80d_parents": 50000,
+      "parents_are_senior": true,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected": {
+      "old_taxable_income": 1065000,
+      "old_tax": 137280,
+      "new_taxable_income": 1725000,
+      "new_tax": 215800,
+      "recommended_regime": "old",
+      "savings": 78520
+    }
+  },
+  {
+    "id": "FY24_126",
+    "category": "deductions_and_caps",
+    "description": "Deduction profile #20 (gross 2000000)",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 2000000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self": 25000,
+      "self_is_senior": false,
+      "section_80d_parents": 25000,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1700000,
+      "old_tax": 335400,
+      "new_taxable_income": 1925000,
+      "new_tax": 278200,
+      "recommended_regime": "new",
+      "savings": 57200
+    }
+  },
+  {
+    "id": "FY24_127",
+    "category": "deductions_and_caps",
+    "description": "Deduction profile #21 (gross 2200000)",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 2200000,
+      "basic_plus_da": 1000000,
+      "hra_received": 400000,
+      "annual_rent_paid": 360000,
+      "is_metro_city": true,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self": 25000,
+      "self_is_senior": false,
+      "section_80d_parents": 50000,
+      "parents_are_senior": true,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1615000,
+      "old_tax": 308880,
+      "new_taxable_income": 2125000,
+      "new_tax": 340600,
+      "recommended_regime": "old",
+      "savings": 31720
+    }
+  },
+  {
+    "id": "FY24_128",
+    "category": "deductions_and_caps",
+    "description": "Deduction profile #22 (gross 2500000)",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 2500000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self": 25000,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected": {
+      "old_taxable_income": 2025000,
+      "old_tax": 436800,
+      "new_taxable_income": 2425000,
+      "new_tax": 434200,
+      "recommended_regime": "new",
+      "savings": 2600
+    }
+  },
+  {
+    "id": "FY24_129",
+    "category": "deductions_and_caps",
+    "description": "Deduction profile #23 (gross 3000000)",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 3000000,
+      "basic_plus_da": 1200000,
+      "hra_received": 500000,
+      "annual_rent_paid": 480000,
+      "is_metro_city": true,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self": 25000,
+      "self_is_senior": false,
+      "section_80d_parents": 50000,
+      "parents_are_senior": true,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected": {
+      "old_taxable_income": 2115000,
+      "old_tax": 464880,
+      "new_taxable_income": 2925000,
+      "new_tax": 590200,
+      "recommended_regime": "old",
+      "savings": 125320
+    }
+  },
+  {
+    "id": "FY24_130",
+    "category": "deductions_and_caps",
+    "description": "Deduction profile #24 (gross 850000)",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 850000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 150000,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 150000
+    },
+    "expected": {
+      "old_taxable_income": 500000,
+      "old_tax": 0,
+      "new_taxable_income": 775000,
+      "new_tax": 28600,
+      "recommended_regime": "old",
+      "savings": 28600
+    }
+  },
+  {
+    "id": "FY24_131",
+    "category": "deductions_and_caps",
+    "description": "Deduction profile #25 (gross 950000)",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 950000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected": {
+      "old_taxable_income": 500000,
+      "old_tax": 0,
+      "new_taxable_income": 875000,
+      "new_tax": 39000,
+      "recommended_regime": "old",
+      "savings": 39000
+    }
+  },
+  {
+    "id": "FY24_132",
+    "category": "deductions_and_caps",
+    "description": "Deduction profile #26 (gross 400000)",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 400000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self": 25000,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected": {
+      "old_taxable_income": 0,
+      "old_tax": 0,
+      "new_taxable_income": 325000,
+      "new_tax": 0,
+      "recommended_regime": "tie",
+      "savings": 0
+    }
+  },
+  {
+    "id": "FY24_133",
+    "category": "deductions_and_caps",
+    "description": "Deduction profile #27 (gross 700000)",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 700000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 150000,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 25000,
+      "self_is_senior": false,
+      "section_80d_parents": 50000,
+      "parents_are_senior": true,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 425000,
+      "old_tax": 0,
+      "new_taxable_income": 625000,
+      "new_tax": 0,
+      "recommended_regime": "tie",
+      "savings": 0
+    }
+  },
+  {
+    "id": "FY24_134",
+    "category": "deductions_and_caps",
+    "description": "Deduction profile #28 (gross 1350000)",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 65,
+      "gross_salary": 1350000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 150000,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 50000,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected": {
+      "old_taxable_income": 900000,
+      "old_tax": 93600,
+      "new_taxable_income": 1275000,
+      "new_tax": 98800,
+      "recommended_regime": "old",
+      "savings": 5200
+    }
+  },
+  {
+    "id": "FY24_135",
+    "category": "deductions_and_caps",
+    "description": "Deduction profile #29 (gross 1650000)",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 81,
+      "gross_salary": 1650000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 150000,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 50000,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1400000,
+      "old_tax": 228800,
+      "new_taxable_income": 1575000,
+      "new_tax": 169000,
+      "recommended_regime": "new",
+      "savings": 59800
+    }
+  },
+  {
+    "id": "FY24_136",
+    "category": "deductions_and_caps",
+    "description": "Deduction profile #30 (gross 1900000)",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 1900000,
+      "basic_plus_da": 800000,
+      "hra_received": 300000,
+      "annual_rent_paid": 240000,
+      "is_metro_city": false,
+      "section_80c": 150000,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1540000,
+      "old_tax": 285480,
+      "new_taxable_income": 1825000,
+      "new_tax": 247000,
+      "recommended_regime": "new",
+      "savings": 38480
+    }
+  },
+  {
+    "id": "FY24_137",
+    "category": "surcharge_marginal_relief",
+    "description": "Surcharge & marginal relief salary Rs 5050010",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 5050010,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 5000010,
+      "old_tax": 1365010,
+      "new_taxable_income": 4975010,
+      "new_tax": 1229800,
+      "recommended_regime": "new",
+      "savings": 135210
+    }
+  },
+  {
+    "id": "FY24_138",
+    "category": "surcharge_marginal_relief",
+    "description": "Surcharge & marginal relief salary Rs 5074990",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 5074990,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 5024990,
+      "old_tax": 1390990,
+      "new_taxable_income": 4999990,
+      "new_tax": 1237600,
+      "recommended_regime": "new",
+      "savings": 153390
+    }
+  },
+  {
+    "id": "FY24_139",
+    "category": "surcharge_marginal_relief",
+    "description": "Surcharge & marginal relief salary Rs 5075000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 5075000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 5025000,
+      "old_tax": 1391000,
+      "new_taxable_income": 5000000,
+      "new_tax": 1237600,
+      "recommended_regime": "new",
+      "savings": 153400
+    }
+  },
+  {
+    "id": "FY24_140",
+    "category": "surcharge_marginal_relief",
+    "description": "Surcharge & marginal relief salary Rs 5075010",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 5075010,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 5025010,
+      "old_tax": 1391010,
+      "new_taxable_income": 5000010,
+      "new_tax": 1237610,
+      "recommended_regime": "new",
+      "savings": 153400
+    }
+  },
+  {
+    "id": "FY24_141",
+    "category": "surcharge_marginal_relief",
+    "description": "Surcharge & marginal relief salary Rs 5080000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 5080000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 5030000,
+      "old_tax": 1396200,
+      "new_taxable_income": 5005000,
+      "new_tax": 1242800,
+      "recommended_regime": "new",
+      "savings": 153400
+    }
+  },
+  {
+    "id": "FY24_142",
+    "category": "surcharge_marginal_relief",
+    "description": "Surcharge & marginal relief salary Rs 5100000",
+    "verified_itd": true,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 5100000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 5050000,
+      "old_tax": 1417000,
+      "new_taxable_income": 5025000,
+      "new_tax": 1263600,
+      "recommended_regime": "new",
+      "savings": 153400
+    }
+  },
+  {
+    "id": "FY24_143",
+    "category": "surcharge_marginal_relief",
+    "description": "Surcharge & marginal relief salary Rs 5150000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 5150000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 5100000,
+      "old_tax": 1469000,
+      "new_taxable_income": 5075000,
+      "new_tax": 1315600,
+      "recommended_regime": "new",
+      "savings": 153400
+    }
+  },
+  {
+    "id": "FY24_144",
+    "category": "surcharge_marginal_relief",
+    "description": "Surcharge & marginal relief salary Rs 5200000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 5200000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 5150000,
+      "old_tax": 1521000,
+      "new_taxable_income": 5125000,
+      "new_tax": 1367600,
+      "recommended_regime": "new",
+      "savings": 153400
+    }
+  },
+  {
+    "id": "FY24_145",
+    "category": "surcharge_marginal_relief",
+    "description": "Surcharge & marginal relief salary Rs 5250000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 5250000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 5200000,
+      "old_tax": 1570140,
+      "new_taxable_income": 5175000,
+      "new_tax": 1419600,
+      "recommended_regime": "new",
+      "savings": 150540
+    }
+  },
+  {
+    "id": "FY24_146",
+    "category": "surcharge_marginal_relief",
+    "description": "Surcharge & marginal relief salary Rs 5300000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 5300000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 5250000,
+      "old_tax": 1587300,
+      "new_taxable_income": 5225000,
+      "new_tax": 1438580,
+      "recommended_regime": "new",
+      "savings": 148720
+    }
+  },
+  {
+    "id": "FY24_147",
+    "category": "surcharge_marginal_relief",
+    "description": "Surcharge & marginal relief salary Rs 5500000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 5500000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 5450000,
+      "old_tax": 1655940,
+      "new_taxable_income": 5425000,
+      "new_tax": 1507220,
+      "recommended_regime": "new",
+      "savings": 148720
+    }
+  },
+  {
+    "id": "FY24_148",
+    "category": "surcharge_marginal_relief",
+    "description": "Surcharge & marginal relief salary Rs 10049990",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 10049990,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 9999990,
+      "old_tax": 3217500,
+      "new_taxable_income": 9974990,
+      "new_tax": 3068780,
+      "recommended_regime": "new",
+      "savings": 148720
+    }
+  },
+  {
+    "id": "FY24_149",
+    "category": "surcharge_marginal_relief",
+    "description": "Surcharge & marginal relief salary Rs 10050000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 10050000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 10000000,
+      "old_tax": 3217500,
+      "new_taxable_income": 9975000,
+      "new_tax": 3068780,
+      "recommended_regime": "new",
+      "savings": 148720
+    }
+  },
+  {
+    "id": "FY24_150",
+    "category": "surcharge_marginal_relief",
+    "description": "Surcharge & marginal relief salary Rs 10050010",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 10050010,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 10000010,
+      "old_tax": 3217510,
+      "new_taxable_income": 9975010,
+      "new_tax": 3068780,
+      "recommended_regime": "new",
+      "savings": 148730
+    }
+  },
+  {
+    "id": "FY24_151",
+    "category": "surcharge_marginal_relief",
+    "description": "Surcharge & marginal relief salary Rs 10074990",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 10074990,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 10024990,
+      "old_tax": 3243490,
+      "new_taxable_income": 9999990,
+      "new_tax": 3077360,
+      "recommended_regime": "new",
+      "savings": 166130
+    }
+  },
+  {
+    "id": "FY24_152",
+    "category": "surcharge_marginal_relief",
+    "description": "Surcharge & marginal relief salary Rs 10075000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 10075000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 10025000,
+      "old_tax": 3243500,
+      "new_taxable_income": 10000000,
+      "new_tax": 3077360,
+      "recommended_regime": "new",
+      "savings": 166140
+    }
+  },
+  {
+    "id": "FY24_153",
+    "category": "surcharge_marginal_relief",
+    "description": "Surcharge & marginal relief salary Rs 10075010",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 10075010,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 10025010,
+      "old_tax": 3243510,
+      "new_taxable_income": 10000010,
+      "new_tax": 3077370,
+      "recommended_regime": "new",
+      "savings": 166140
+    }
+  },
+  {
+    "id": "FY24_154",
+    "category": "surcharge_marginal_relief",
+    "description": "Surcharge & marginal relief salary Rs 10100000",
+    "verified_itd": true,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 10100000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 10050000,
+      "old_tax": 3269500,
+      "new_taxable_income": 10025000,
+      "new_tax": 3103360,
+      "recommended_regime": "new",
+      "savings": 166140
+    }
+  },
+  {
+    "id": "FY24_155",
+    "category": "surcharge_marginal_relief",
+    "description": "Surcharge & marginal relief salary Rs 10200000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 10200000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 10150000,
+      "old_tax": 3373500,
+      "new_taxable_income": 10125000,
+      "new_tax": 3207360,
+      "recommended_regime": "new",
+      "savings": 166140
+    }
+  },
+  {
+    "id": "FY24_156",
+    "category": "surcharge_marginal_relief",
+    "description": "Surcharge & marginal relief salary Rs 10300000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 10300000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 10250000,
+      "old_tax": 3453450,
+      "new_taxable_income": 10225000,
+      "new_tax": 3297970,
+      "recommended_regime": "new",
+      "savings": 155480
+    }
+  },
+  {
+    "id": "FY24_157",
+    "category": "surcharge_marginal_relief",
+    "description": "Surcharge & marginal relief salary Rs 10500000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 10500000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 10450000,
+      "old_tax": 3525210,
+      "new_taxable_income": 10425000,
+      "new_tax": 3369730,
+      "recommended_regime": "new",
+      "savings": 155480
+    }
+  },
+  {
+    "id": "FY24_158",
+    "category": "surcharge_marginal_relief",
+    "description": "Surcharge & marginal relief salary Rs 11000000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 11000000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 10950000,
+      "old_tax": 3704610,
+      "new_taxable_income": 10925000,
+      "new_tax": 3549130,
+      "recommended_regime": "new",
+      "savings": 155480
+    }
+  },
+  {
+    "id": "FY24_159",
+    "category": "surcharge_marginal_relief",
+    "description": "Surcharge & marginal relief salary Rs 20050000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 20050000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 20000000,
+      "old_tax": 6951750,
+      "new_taxable_income": 19975000,
+      "new_tax": 6796270,
+      "recommended_regime": "new",
+      "savings": 155480
+    }
+  },
+  {
+    "id": "FY24_160",
+    "category": "surcharge_marginal_relief",
+    "description": "Surcharge & marginal relief salary Rs 20075000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 20075000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 20025000,
+      "old_tax": 6977750,
+      "new_taxable_income": 20000000,
+      "new_tax": 6805240,
+      "recommended_regime": "new",
+      "savings": 172510
+    }
+  },
+  {
+    "id": "FY24_161",
+    "category": "surcharge_marginal_relief",
+    "description": "Surcharge & marginal relief salary Rs 20075010",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 20075010,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 20025010,
+      "old_tax": 6977760,
+      "new_taxable_income": 20000010,
+      "new_tax": 6805250,
+      "recommended_regime": "new",
+      "savings": 172510
+    }
+  },
+  {
+    "id": "FY24_162",
+    "category": "surcharge_marginal_relief",
+    "description": "Surcharge & marginal relief salary Rs 20100000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 20100000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 20050000,
+      "old_tax": 7003750,
+      "new_taxable_income": 20025000,
+      "new_tax": 6831240,
+      "recommended_regime": "new",
+      "savings": 172510
+    }
+  },
+  {
+    "id": "FY24_163",
+    "category": "surcharge_marginal_relief",
+    "description": "Surcharge & marginal relief salary Rs 20500000",
+    "verified_itd": true,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 20500000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 20450000,
+      "old_tax": 7419750,
+      "new_taxable_income": 20425000,
+      "new_tax": 7247240,
+      "recommended_regime": "new",
+      "savings": 172510
+    }
+  },
+  {
+    "id": "FY24_164",
+    "category": "surcharge_marginal_relief",
+    "description": "Surcharge & marginal relief salary Rs 21000000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 21000000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 20950000,
+      "old_tax": 7926750,
+      "new_taxable_income": 20925000,
+      "new_tax": 7757750,
+      "recommended_regime": "new",
+      "savings": 169000
+    }
+  },
+  {
+    "id": "FY24_165",
+    "category": "surcharge_marginal_relief",
+    "description": "Surcharge & marginal relief salary Rs 22000000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 22000000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 21950000,
+      "old_tax": 8316750,
+      "new_taxable_income": 21925000,
+      "new_tax": 8147750,
+      "recommended_regime": "new",
+      "savings": 169000
+    }
+  },
+  {
+    "id": "FY24_166",
+    "category": "surcharge_marginal_relief",
+    "description": "Surcharge & marginal relief salary Rs 25000000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 25000000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 24950000,
+      "old_tax": 9486750,
+      "new_taxable_income": 24925000,
+      "new_tax": 9317750,
+      "recommended_regime": "new",
+      "savings": 169000
+    }
+  },
+  {
+    "id": "FY24_167",
+    "category": "surcharge_marginal_relief",
+    "description": "Surcharge & marginal relief salary Rs 50050000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 50050000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 50000000,
+      "old_tax": 19256250,
+      "new_taxable_income": 49975000,
+      "new_tax": 19087250,
+      "recommended_regime": "new",
+      "savings": 169000
+    }
+  },
+  {
+    "id": "FY24_168",
+    "category": "surcharge_marginal_relief",
+    "description": "Surcharge & marginal relief salary Rs 50050010",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 50050010,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 50000010,
+      "old_tax": 19256260,
+      "new_taxable_income": 49975010,
+      "new_tax": 19087250,
+      "recommended_regime": "new",
+      "savings": 169010
+    }
+  },
+  {
+    "id": "FY24_169",
+    "category": "surcharge_marginal_relief",
+    "description": "Surcharge & marginal relief salary Rs 50075000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 50075000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 50025000,
+      "old_tax": 19282250,
+      "new_taxable_income": 50000000,
+      "new_tax": 19097000,
+      "recommended_regime": "new",
+      "savings": 185250
+    }
+  },
+  {
+    "id": "FY24_170",
+    "category": "surcharge_marginal_relief",
+    "description": "Surcharge & marginal relief salary Rs 50075010",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 50075010,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 50025010,
+      "old_tax": 19282260,
+      "new_taxable_income": 50000010,
+      "new_tax": 19097000,
+      "recommended_regime": "new",
+      "savings": 185260
+    }
+  },
+  {
+    "id": "FY24_171",
+    "category": "surcharge_marginal_relief",
+    "description": "Surcharge & marginal relief salary Rs 50100000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 50100000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 50050000,
+      "old_tax": 19308250,
+      "new_taxable_income": 50025000,
+      "new_tax": 19106750,
+      "recommended_regime": "new",
+      "savings": 201500
+    }
+  },
+  {
+    "id": "FY24_172",
+    "category": "surcharge_marginal_relief",
+    "description": "Surcharge & marginal relief salary Rs 50500000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 50500000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 50450000,
+      "old_tax": 19724250,
+      "new_taxable_income": 50425000,
+      "new_tax": 19262750,
+      "recommended_regime": "new",
+      "savings": 461500
+    }
+  },
+  {
+    "id": "FY24_173",
+    "category": "surcharge_marginal_relief",
+    "description": "Surcharge & marginal relief salary Rs 51000000",
+    "verified_itd": true,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 51000000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 50950000,
+      "old_tax": 20244250,
+      "new_taxable_income": 50925000,
+      "new_tax": 19457750,
+      "recommended_regime": "new",
+      "savings": 786500
+    }
+  },
+  {
+    "id": "FY24_174",
+    "category": "surcharge_marginal_relief",
+    "description": "Surcharge & marginal relief salary Rs 52000000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 52000000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 51950000,
+      "old_tax": 21284250,
+      "new_taxable_income": 51925000,
+      "new_tax": 19847750,
+      "recommended_regime": "new",
+      "savings": 1436500
+    }
+  },
+  {
+    "id": "FY24_175",
+    "category": "surcharge_marginal_relief",
+    "description": "Surcharge & marginal relief salary Rs 55000000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 55000000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 54950000,
+      "old_tax": 23220680,
+      "new_taxable_income": 54925000,
+      "new_tax": 21017750,
+      "recommended_regime": "new",
+      "savings": 2202930
+    }
+  },
+  {
+    "id": "FY24_176",
+    "category": "surcharge_marginal_relief",
+    "description": "Surcharge & marginal relief salary Rs 60000000",
+    "verified_itd": true,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 60000000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 59950000,
+      "old_tax": 25357880,
+      "new_taxable_income": 59925000,
+      "new_tax": 22967750,
+      "recommended_regime": "new",
+      "savings": 2390130
+    }
+  },
+  {
+    "id": "FY24_177",
+    "category": "surcharge_marginal_relief",
+    "description": "Surcharge & marginal relief salary Rs 5500000 (with deductions)",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 5500000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self": 25000,
+      "self_is_senior": false,
+      "section_80d_parents": 50000,
+      "parents_are_senior": true,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected": {
+      "old_taxable_income": 4975000,
+      "old_tax": 1357200,
+      "new_taxable_income": 5425000,
+      "new_tax": 1507220,
+      "recommended_regime": "old",
+      "savings": 150020
+    }
+  },
+  {
+    "id": "FY24_178",
+    "category": "surcharge_marginal_relief",
+    "description": "Surcharge & marginal relief salary Rs 10600000 (with deductions)",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 10600000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self": 25000,
+      "self_is_senior": false,
+      "section_80d_parents": 50000,
+      "parents_are_senior": true,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected": {
+      "old_taxable_income": 10075000,
+      "old_tax": 3295500,
+      "new_taxable_income": 10525000,
+      "new_tax": 3405610,
+      "recommended_regime": "old",
+      "savings": 110110
+    }
+  },
+  {
+    "id": "FY24_179",
+    "category": "surcharge_marginal_relief",
+    "description": "Surcharge & marginal relief salary Rs 20700000 (with deductions)",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 20700000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self": 25000,
+      "self_is_senior": false,
+      "section_80d_parents": 50000,
+      "parents_are_senior": true,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected": {
+      "old_taxable_income": 20175000,
+      "old_tax": 7133750,
+      "new_taxable_income": 20625000,
+      "new_tax": 7455240,
+      "recommended_regime": "old",
+      "savings": 321490
+    }
+  },
+  {
+    "id": "FY24_180",
+    "category": "surcharge_marginal_relief",
+    "description": "Surcharge & marginal relief salary Rs 50800000 (with deductions)",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 50800000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self": 25000,
+      "self_is_senior": false,
+      "section_80d_parents": 50000,
+      "parents_are_senior": true,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected": {
+      "old_taxable_income": 50275000,
+      "old_tax": 19542250,
+      "new_taxable_income": 50725000,
+      "new_tax": 19379750,
+      "recommended_regime": "new",
+      "savings": 162500
+    }
+  },
+  {
+    "id": "FY24_181",
+    "category": "rounding_288a_288b",
+    "description": "Sec 288A/288B rounding salary Rs 600001",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 600001,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 550000,
+      "old_tax": 23400,
+      "new_taxable_income": 525000,
+      "new_tax": 0,
+      "recommended_regime": "new",
+      "savings": 23400
+    }
+  },
+  {
+    "id": "FY24_182",
+    "category": "rounding_288a_288b",
+    "description": "Sec 288A/288B rounding salary Rs 600004",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 600004,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 550000,
+      "old_tax": 23400,
+      "new_taxable_income": 525000,
+      "new_tax": 0,
+      "recommended_regime": "new",
+      "savings": 23400
+    }
+  },
+  {
+    "id": "FY24_183",
+    "category": "rounding_288a_288b",
+    "description": "Sec 288A/288B rounding salary Rs 600005",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 600005,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 550010,
+      "old_tax": 23400,
+      "new_taxable_income": 525010,
+      "new_tax": 0,
+      "recommended_regime": "new",
+      "savings": 23400
+    }
+  },
+  {
+    "id": "FY24_184",
+    "category": "rounding_288a_288b",
+    "description": "Sec 288A/288B rounding salary Rs 600009",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 600009,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 550010,
+      "old_tax": 23400,
+      "new_taxable_income": 525010,
+      "new_tax": 0,
+      "recommended_regime": "new",
+      "savings": 23400
+    }
+  },
+  {
+    "id": "FY24_185",
+    "category": "rounding_288a_288b",
+    "description": "Sec 288A/288B rounding salary Rs 775001",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 775001,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 725000,
+      "old_tax": 59800,
+      "new_taxable_income": 700000,
+      "new_tax": 0,
+      "recommended_regime": "new",
+      "savings": 59800
+    }
+  },
+  {
+    "id": "FY24_186",
+    "category": "rounding_288a_288b",
+    "description": "Sec 288A/288B rounding salary Rs 775004",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 775004,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 725000,
+      "old_tax": 59800,
+      "new_taxable_income": 700000,
+      "new_tax": 0,
+      "recommended_regime": "new",
+      "savings": 59800
+    }
+  },
+  {
+    "id": "FY24_187",
+    "category": "rounding_288a_288b",
+    "description": "Sec 288A/288B rounding salary Rs 775005",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 775005,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 725010,
+      "old_tax": 59800,
+      "new_taxable_income": 700010,
+      "new_tax": 10,
+      "recommended_regime": "new",
+      "savings": 59790
+    }
+  },
+  {
+    "id": "FY24_188",
+    "category": "rounding_288a_288b",
+    "description": "Sec 288A/288B rounding salary Rs 775009",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 775009,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 725010,
+      "old_tax": 59800,
+      "new_taxable_income": 700010,
+      "new_tax": 10,
+      "recommended_regime": "new",
+      "savings": 59790
+    }
+  },
+  {
+    "id": "FY24_189",
+    "category": "rounding_288a_288b",
+    "description": "Sec 288A/288B rounding salary Rs 912345",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 912345,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 862350,
+      "old_tax": 88370,
+      "new_taxable_income": 837350,
+      "new_tax": 35080,
+      "recommended_regime": "new",
+      "savings": 53290
+    }
+  },
+  {
+    "id": "FY24_190",
+    "category": "rounding_288a_288b",
+    "description": "Sec 288A/288B rounding salary Rs 1123456",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 1123456,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1073460,
+      "old_tax": 139920,
+      "new_taxable_income": 1048460,
+      "new_tax": 59560,
+      "recommended_regime": "new",
+      "savings": 80360
+    }
+  },
+  {
+    "id": "FY24_191",
+    "category": "rounding_288a_288b",
+    "description": "Sec 288A/288B rounding salary Rs 1345678",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 1345678,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1295680,
+      "old_tax": 209250,
+      "new_taxable_income": 1270680,
+      "new_tax": 97900,
+      "recommended_regime": "new",
+      "savings": 111350
+    }
+  },
+  {
+    "id": "FY24_192",
+    "category": "rounding_288a_288b",
+    "description": "Sec 288A/288B rounding salary Rs 1678901",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 1678901,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1628900,
+      "old_tax": 313220,
+      "new_taxable_income": 1603900,
+      "new_tax": 178020,
+      "recommended_regime": "new",
+      "savings": 135200
+    }
+  },
+  {
+    "id": "FY24_193",
+    "category": "rounding_288a_288b",
+    "description": "Sec 288A/288B rounding salary Rs 1987654",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 1987654,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1937650,
+      "old_tax": 409550,
+      "new_taxable_income": 1912650,
+      "new_tax": 274350,
+      "recommended_regime": "new",
+      "savings": 135200
+    }
+  },
+  {
+    "id": "FY24_194",
+    "category": "rounding_288a_288b",
+    "description": "Sec 288A/288B rounding salary Rs 2345678",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 2345678,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 2295680,
+      "old_tax": 521250,
+      "new_taxable_income": 2270680,
+      "new_tax": 386050,
+      "recommended_regime": "new",
+      "savings": 135200
+    }
+  },
+  {
+    "id": "FY24_195",
+    "category": "rounding_288a_288b",
+    "description": "Sec 288A/288B rounding salary Rs 3456789",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 3456789,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 3406790,
+      "old_tax": 867920,
+      "new_taxable_income": 3381790,
+      "new_tax": 732720,
+      "recommended_regime": "new",
+      "savings": 135200
+    }
+  },
+  {
+    "id": "FY24_196",
+    "category": "rounding_288a_288b",
+    "description": "Sec 288A/288B rounding salary Rs 4567891",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 4567891,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 4517890,
+      "old_tax": 1214580,
+      "new_taxable_income": 4492890,
+      "new_tax": 1079380,
+      "recommended_regime": "new",
+      "savings": 135200
+    }
+  },
+  {
+    "id": "FY24_197",
+    "category": "rounding_288a_288b",
+    "description": "Sec 288A/288B rounding salary Rs 5123456",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 5123456,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 5073460,
+      "old_tax": 1441400,
+      "new_taxable_income": 5048460,
+      "new_tax": 1288000,
+      "recommended_regime": "new",
+      "savings": 153400
+    }
+  },
+  {
+    "id": "FY24_198",
+    "category": "rounding_288a_288b",
+    "description": "Sec 288A/288B rounding salary Rs 7654321",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 7654321,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 7604320,
+      "old_tax": 2395300,
+      "new_taxable_income": 7579320,
+      "new_tax": 2246580,
+      "recommended_regime": "new",
+      "savings": 148720
+    }
+  },
+  {
+    "id": "FY24_199",
+    "category": "rounding_288a_288b",
+    "description": "Sec 288A/288B rounding salary Rs 10234567",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 10234567,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 10184570,
+      "old_tax": 3409450,
+      "new_taxable_income": 10159570,
+      "new_tax": 3243310,
+      "recommended_regime": "new",
+      "savings": 166140
+    }
+  },
+  {
+    "id": "FY24_200",
+    "category": "rounding_288a_288b",
+    "description": "Sec 288A/288B rounding salary Rs 15678901",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 30,
+      "gross_salary": 15678901,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 15628900,
+      "old_tax": 5383400,
+      "new_taxable_income": 15603900,
+      "new_tax": 5227920,
+      "recommended_regime": "new",
+      "savings": 155480
+    }
+  },
+  {
+    "id": "FY24_201",
+    "category": "mixed_salaried_profiles",
+    "description": "Mixed profile #1: age 25, gross Rs 650000",
+    "verified_itd": true,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 25,
+      "gross_salary": 650000,
+      "basic_plus_da": 292500,
+      "hra_received": 117000,
+      "annual_rent_paid": 104000,
+      "is_metro_city": true,
+      "section_80c": 50000,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 25000,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": true,
+      "home_loan_interest_self_occupied": 180000
+    },
+    "expected": {
+      "old_taxable_income": 270250,
+      "old_tax": 0,
+      "new_taxable_income": 575000,
+      "new_tax": 0,
+      "recommended_regime": "tie",
+      "savings": 0
+    }
+  },
+  {
+    "id": "FY24_202",
+    "category": "mixed_salaried_profiles",
+    "description": "Mixed profile #2: age 34, gross Rs 825000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 34,
+      "gross_salary": 825000,
+      "basic_plus_da": 371250,
+      "hra_received": 148500,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 60000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self": 25000,
+      "self_is_senior": false,
+      "section_80d_parents": 35000,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 615000,
+      "old_tax": 36920,
+      "new_taxable_income": 750000,
+      "new_tax": 26000,
+      "recommended_regime": "new",
+      "savings": 10920
+    }
+  },
+  {
+    "id": "FY24_203",
+    "category": "mixed_salaried_profiles",
+    "description": "Mixed profile #3: age 45, gross Rs 1000000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 45,
+      "gross_salary": 1000000,
+      "basic_plus_da": 450000,
+      "hra_received": 180000,
+      "annual_rent_paid": 160000,
+      "is_metro_city": false,
+      "section_80c": 70000,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 25000,
+      "self_is_senior": false,
+      "section_80d_parents": 35000,
+      "parents_are_senior": true,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 705000,
+      "old_tax": 55640,
+      "new_taxable_income": 925000,
+      "new_tax": 44200,
+      "recommended_regime": "new",
+      "savings": 11440
+    }
+  },
+  {
+    "id": "FY24_204",
+    "category": "mixed_salaried_profiles",
+    "description": "Mixed profile #4: age 58, gross Rs 1175000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 58,
+      "gross_salary": 1175000,
+      "basic_plus_da": 528750,
+      "hra_received": 211500,
+      "annual_rent_paid": 0,
+      "is_metro_city": true,
+      "section_80c": 80000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self": 25000,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 970000,
+      "old_tax": 110760,
+      "new_taxable_income": 1100000,
+      "new_tax": 67600,
+      "recommended_regime": "new",
+      "savings": 43160
+    }
+  },
+  {
+    "id": "FY24_205",
+    "category": "mixed_salaried_profiles",
+    "description": "Mixed profile #5: age 61, gross Rs 1350000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 61,
+      "gross_salary": 1350000,
+      "basic_plus_da": 607500,
+      "hra_received": 243000,
+      "annual_rent_paid": 216000,
+      "is_metro_city": false,
+      "section_80c": 90000,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 45000,
+      "self_is_senior": false,
+      "section_80d_parents": 35000,
+      "parents_are_senior": true,
+      "home_loan_interest_self_occupied": 180000
+    },
+    "expected": {
+      "old_taxable_income": 794750,
+      "old_tax": 71710,
+      "new_taxable_income": 1275000,
+      "new_tax": 98800,
+      "recommended_regime": "old",
+      "savings": 27090
+    }
+  },
+  {
+    "id": "FY24_206",
+    "category": "mixed_salaried_profiles",
+    "description": "Mixed profile #6: age 72, gross Rs 1525000",
+    "verified_itd": true,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 72,
+      "gross_salary": 1525000,
+      "basic_plus_da": 686250,
+      "hra_received": 274500,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 100000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self": 45000,
+      "self_is_senior": false,
+      "section_80d_parents": 35000,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1255000,
+      "old_tax": 193960,
+      "new_taxable_income": 1450000,
+      "new_tax": 135200,
+      "recommended_regime": "new",
+      "savings": 58760
+    }
+  },
+  {
+    "id": "FY24_207",
+    "category": "mixed_salaried_profiles",
+    "description": "Mixed profile #7: age 81, gross Rs 1700000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 81,
+      "gross_salary": 1700000,
+      "basic_plus_da": 765000,
+      "hra_received": 306000,
+      "annual_rent_paid": 272000,
+      "is_metro_city": true,
+      "section_80c": 110000,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 45000,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": true,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1299500,
+      "old_tax": 197440,
+      "new_taxable_income": 1625000,
+      "new_tax": 184600,
+      "recommended_regime": "new",
+      "savings": 12840
+    }
+  },
+  {
+    "id": "FY24_208",
+    "category": "mixed_salaried_profiles",
+    "description": "Mixed profile #8: age 25, gross Rs 1875000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 25,
+      "gross_salary": 1875000,
+      "basic_plus_da": 843750,
+      "hra_received": 337500,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 120000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self": 25000,
+      "self_is_senior": false,
+      "section_80d_parents": 35000,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1605000,
+      "old_tax": 305760,
+      "new_taxable_income": 1800000,
+      "new_tax": 239200,
+      "recommended_regime": "new",
+      "savings": 66560
+    }
+  },
+  {
+    "id": "FY24_209",
+    "category": "mixed_salaried_profiles",
+    "description": "Mixed profile #9: age 34, gross Rs 2050000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 34,
+      "gross_salary": 2050000,
+      "basic_plus_da": 922500,
+      "hra_received": 369000,
+      "annual_rent_paid": 328000,
+      "is_metro_city": false,
+      "section_80c": 130000,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 25000,
+      "self_is_senior": false,
+      "section_80d_parents": 35000,
+      "parents_are_senior": true,
+      "home_loan_interest_self_occupied": 180000
+    },
+    "expected": {
+      "old_taxable_income": 1394250,
+      "old_tax": 240010,
+      "new_taxable_income": 1975000,
+      "new_tax": 293800,
+      "recommended_regime": "old",
+      "savings": 53790
+    }
+  },
+  {
+    "id": "FY24_210",
+    "category": "mixed_salaried_profiles",
+    "description": "Mixed profile #10: age 45, gross Rs 2225000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 45,
+      "gross_salary": 2225000,
+      "basic_plus_da": 1001250,
+      "hra_received": 400500,
+      "annual_rent_paid": 0,
+      "is_metro_city": true,
+      "section_80c": 140000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self": 25000,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1960000,
+      "old_tax": 416520,
+      "new_taxable_income": 2150000,
+      "new_tax": 348400,
+      "recommended_regime": "new",
+      "savings": 68120
+    }
+  },
+  {
+    "id": "FY24_211",
+    "category": "mixed_salaried_profiles",
+    "description": "Mixed profile #11: age 58, gross Rs 2400000",
+    "verified_itd": true,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 58,
+      "gross_salary": 2400000,
+      "basic_plus_da": 1080000,
+      "hra_received": 432000,
+      "annual_rent_paid": 384000,
+      "is_metro_city": false,
+      "section_80c": 150000,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 25000,
+      "self_is_senior": false,
+      "section_80d_parents": 35000,
+      "parents_are_senior": true,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1864000,
+      "old_tax": 386570,
+      "new_taxable_income": 2325000,
+      "new_tax": 403000,
+      "recommended_regime": "old",
+      "savings": 16430
+    }
+  },
+  {
+    "id": "FY24_212",
+    "category": "mixed_salaried_profiles",
+    "description": "Mixed profile #12: age 61, gross Rs 2575000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 61,
+      "gross_salary": 2575000,
+      "basic_plus_da": 1158750,
+      "hra_received": 463500,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self": 45000,
+      "self_is_senior": false,
+      "section_80d_parents": 35000,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 2255000,
+      "old_tax": 505960,
+      "new_taxable_income": 2500000,
+      "new_tax": 457600,
+      "recommended_regime": "new",
+      "savings": 48360
+    }
+  },
+  {
+    "id": "FY24_213",
+    "category": "mixed_salaried_profiles",
+    "description": "Mixed profile #13: age 72, gross Rs 2750000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 72,
+      "gross_salary": 2750000,
+      "basic_plus_da": 1237500,
+      "hra_received": 495000,
+      "annual_rent_paid": 440000,
+      "is_metro_city": true,
+      "section_80c": 150000,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 45000,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": true,
+      "home_loan_interest_self_occupied": 180000
+    },
+    "expected": {
+      "old_taxable_income": 2008750,
+      "old_tax": 429130,
+      "new_taxable_income": 2675000,
+      "new_tax": 512200,
+      "recommended_regime": "old",
+      "savings": 83070
+    }
+  },
+  {
+    "id": "FY24_214",
+    "category": "mixed_salaried_profiles",
+    "description": "Mixed profile #14: age 81, gross Rs 2925000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 81,
+      "gross_salary": 2925000,
+      "basic_plus_da": 1316250,
+      "hra_received": 526500,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self": 45000,
+      "self_is_senior": false,
+      "section_80d_parents": 35000,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 2605000,
+      "old_tax": 604760,
+      "new_taxable_income": 2850000,
+      "new_tax": 566800,
+      "recommended_regime": "new",
+      "savings": 37960
+    }
+  },
+  {
+    "id": "FY24_215",
+    "category": "mixed_salaried_profiles",
+    "description": "Mixed profile #15: age 25, gross Rs 3100000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 25,
+      "gross_salary": 3100000,
+      "basic_plus_da": 1395000,
+      "hra_received": 558000,
+      "annual_rent_paid": 496000,
+      "is_metro_city": false,
+      "section_80c": 150000,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 25000,
+      "self_is_senior": false,
+      "section_80d_parents": 35000,
+      "parents_are_senior": true,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 2483500,
+      "old_tax": 579850,
+      "new_taxable_income": 3025000,
+      "new_tax": 621400,
+      "recommended_regime": "old",
+      "savings": 41550
+    }
+  },
+  {
+    "id": "FY24_216",
+    "category": "mixed_salaried_profiles",
+    "description": "Mixed profile #16: age 34, gross Rs 3275000",
+    "verified_itd": true,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 34,
+      "gross_salary": 3275000,
+      "basic_plus_da": 1473750,
+      "hra_received": 589500,
+      "annual_rent_paid": 0,
+      "is_metro_city": true,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self": 25000,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 3000000,
+      "old_tax": 741000,
+      "new_taxable_income": 3200000,
+      "new_tax": 676000,
+      "recommended_regime": "new",
+      "savings": 65000
+    }
+  },
+  {
+    "id": "FY24_217",
+    "category": "mixed_salaried_profiles",
+    "description": "Mixed profile #17: age 45, gross Rs 3450000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 45,
+      "gross_salary": 3450000,
+      "basic_plus_da": 1552500,
+      "hra_received": 621000,
+      "annual_rent_paid": 552000,
+      "is_metro_city": false,
+      "section_80c": 150000,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 25000,
+      "self_is_senior": false,
+      "section_80d_parents": 35000,
+      "parents_are_senior": true,
+      "home_loan_interest_self_occupied": 180000
+    },
+    "expected": {
+      "old_taxable_income": 2613250,
+      "old_tax": 620330,
+      "new_taxable_income": 3375000,
+      "new_tax": 730600,
+      "recommended_regime": "old",
+      "savings": 110270
+    }
+  },
+  {
+    "id": "FY24_218",
+    "category": "mixed_salaried_profiles",
+    "description": "Mixed profile #18: age 58, gross Rs 3625000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 58,
+      "gross_salary": 3625000,
+      "basic_plus_da": 1631250,
+      "hra_received": 652500,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self": 25000,
+      "self_is_senior": false,
+      "section_80d_parents": 35000,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 3325000,
+      "old_tax": 842400,
+      "new_taxable_income": 3550000,
+      "new_tax": 785200,
+      "recommended_regime": "new",
+      "savings": 57200
+    }
+  },
+  {
+    "id": "FY24_219",
+    "category": "mixed_salaried_profiles",
+    "description": "Mixed profile #19: age 61, gross Rs 3800000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 61,
+      "gross_salary": 3800000,
+      "basic_plus_da": 1710000,
+      "hra_received": 684000,
+      "annual_rent_paid": 608000,
+      "is_metro_city": true,
+      "section_80c": 150000,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 45000,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": true,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 3118000,
+      "old_tax": 775220,
+      "new_taxable_income": 3725000,
+      "new_tax": 839800,
+      "recommended_regime": "old",
+      "savings": 64580
+    }
+  },
+  {
+    "id": "FY24_220",
+    "category": "mixed_salaried_profiles",
+    "description": "Mixed profile #20: age 72, gross Rs 3975000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2024-25",
+      "age": 72,
+      "gross_salary": 3975000,
+      "basic_plus_da": 1788750,
+      "hra_received": 715500,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self": 45000,
+      "self_is_senior": false,
+      "section_80d_parents": 35000,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 3655000,
+      "old_tax": 942760,
+      "new_taxable_income": 3900000,
+      "new_tax": 894400,
+      "recommended_regime": "new",
+      "savings": 48360
+    }
+  }
+]

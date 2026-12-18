@@ -1,0 +1,70 @@
+OFFICIAL INCOME-TAX PROVISIONS FOR SALARIED INDIVIDUALS — FY 2025-26 (AY 2026-27)
+Sources: Income-tax Act, 1961 as amended by the Finance Act, 2025; Income Tax Department of India.
+Scope: Resident salaried individuals (salary income only).
+
+1. STANDARD DEDUCTION — Section 16(ia)
+   - Old Regime: Rs. 50,000 (or gross salary, whichever is lower).
+   - New Regime (Sec 115BAC(1A)): Rs. 75,000 (or gross salary, whichever is lower).
+
+2. HOUSE RENT ALLOWANCE (HRA) EXEMPTION — Section 10(13A) read with Rule 2A
+   - Old Regime: Exempt amount is the minimum of:
+     (a) Actual HRA received;
+     (b) Actual rent paid minus 10% of (Basic Salary + Dearness Allowance), floored at 0;
+     (c) 50% of (Basic Salary + DA) if residing in a metro city (Mumbai, Delhi, Kolkata, Chennai),
+         or 40% of (Basic Salary + DA) for non-metro cities.
+     If HRA received is 0 or annual rent paid is 0, HRA exemption is Rs. 0.
+   - New Regime: Not allowed (Rs. 0).
+
+3. HOME-LOAN INTEREST ON SELF-OCCUPIED PROPERTY — Section 24(b)
+   - Old Regime: Allowed up to a maximum of Rs. 2,00,000 per financial year.
+   - New Regime: Not allowed (Rs. 0).
+
+4. CHAPTER VI-A DEDUCTIONS (Old Regime ONLY; Rs. 0 under New Regime)
+   - Section 80C: up to Rs. 1,50,000.
+   - Section 80CCD(1B): up to Rs. 50,000.
+   - Section 80D:
+     * Self, spouse & dependent children: up to Rs. 25,000 (or Rs. 50,000 if taxpayer/spouse is aged 60+).
+     * Parents: up to Rs. 25,000 (or Rs. 50,000 if parents are aged 60+).
+
+5. ROUNDING OF TOTAL INCOME — Section 288A
+   - Net taxable income = max(0, Gross Salary - Total Allowed Deductions).
+   - Rounded off to the nearest multiple of Rs. 10 (last digit >= 5 rounds up to next 10; < 5 rounds down).
+
+6. INCOME TAX SLAB RATES — Finance Act, 2025
+   (A) OLD REGIME (UNCHANGED from FY 2024-25):
+       - Below 60 years: 0–2.5L (0%), 2.5L–5L (5%), 5L–10L (20%), >10L (30%)
+       - Senior Citizen (60–79 years): 0–3L (0%), 3L–5L (5%), 5L–10L (20%), >10L (30%)
+       - Super Senior Citizen (80+ years): 0–5L (0%), 5L–10L (20%), >10L (30%)
+
+   (B) NEW REGIME — Section 115BAC(1A) REVISED BY FINANCE ACT, 2025 (same slabs for all ages):
+       Rs. 0 – 4,00,000: 0%
+       Rs. 4,00,001 – 8,00,000: 5%
+       Rs. 8,00,001 – 12,00,000: 10%
+       Rs. 12,00,001 – 16,00,000: 15%
+       Rs. 16,00,001 – 20,00,000: 20%
+       Rs. 20,00,001 – 24,00,000: 25%
+       Above Rs. 24,00,000: 30%
+
+7. REBATE UNDER SECTION 87A (Resident Individuals) — AMENDED BY FINANCE ACT, 2025
+   - Old Regime: Unchanged. If taxable income <= Rs. 5,00,000, rebate = min(slab_tax, Rs. 12,500). No marginal relief.
+   - New Regime (Sec 115BAC(1A)):
+     * If taxable income <= Rs. 12,00,000, rebate = min(slab_tax, Rs. 60,000) (effectively Rs. 0 tax).
+     * Marginal Relief on Rebate (Proviso to Sec 87A): If taxable income > Rs. 12,00,000, tax payable before cess
+       cannot exceed (taxable_income - 12,00,000). If slab_tax > (taxable_income - 12,00,000),
+       rebate_marginal_relief = slab_tax - (taxable_income - 12,00,000).
+
+8. SURCHARGE AND MARGINAL RELIEF — First Schedule, Finance Act, 2025
+   Computed on tax after Section 87A rebate:
+   - Taxable income <= Rs. 50,00,000: 0%
+   - Rs. 50,00,001 – Rs. 1,00,00,000: 10%
+   - Rs. 1,00,00,001 – Rs. 2,00,00,000: 15%
+   - Rs. 2,00,00,001 – Rs. 5,00,00,000: 25%
+   - Above Rs. 5,00,00,000: 37% under Old Regime; CAPPED at 25% under New Regime (Sec 115BAC).
+   - Marginal Relief on Surcharge: Total (tax + surcharge) shall not exceed:
+     (tax + surcharge computed at the threshold income) + (taxable_income - threshold).
+
+9. HEALTH AND EDUCATION CESS — Finance Act, 2025
+   - 4% of (Tax after rebate + Net Surcharge).
+
+10. ROUNDING OF TAX PAYABLE — Section 288B
+    - Final tax payable is rounded off to the nearest multiple of Rs. 10 (last digit >= 5 rounds up; < 5 rounds down).

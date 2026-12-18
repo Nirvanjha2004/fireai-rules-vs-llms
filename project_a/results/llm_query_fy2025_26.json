@@ -1,0 +1,138 @@
+{
+  "engine": "llm_query (2025-26)",
+  "cases_evaluated": 20,
+  "api_errors": 1,
+  "rupee_exact": 3,
+  "rupee_exact_pct": 15.0,
+  "old_exact_pct": 15.0,
+  "new_exact_pct": 25.0,
+  "rec_exact_pct": 95.0,
+  "determinism_10x": "4/10",
+  "determinism_unique_outputs": 4,
+  "p50_latency_ms": 2428.6,
+  "p95_latency_ms": 3724.5,
+  "cost_per_1k_usd": 0.4102,
+  "clause_auditability_pct": 15.0,
+  "sample_failures": [
+    {
+      "id": "FY25_010",
+      "category": "fy25_26_new_regime",
+      "exp_old": 187200,
+      "got_old": 195000,
+      "exp_new": 0,
+      "got_new": 0
+    },
+    {
+      "id": "FY25_046",
+      "category": "fy25_26_crossover",
+      "exp_old": 15700,
+      "got_old": 20020,
+      "exp_new": 0,
+      "got_new": 0
+    },
+    {
+      "id": "FY25_015",
+      "category": "fy25_26_new_regime",
+      "exp_old": 190320,
+      "got_old": 200720,
+      "exp_new": 10400,
+      "got_new": 62400
+    },
+    {
+      "id": "FY25_049",
+      "category": "fy25_26_crossover",
+      "exp_old": 126980,
+      "got_old": 107850,
+      "exp_new": 150800,
+      "got_new": 206700
+    },
+    {
+      "id": "FY25_020",
+      "category": "fy25_26_new_regime",
+      "exp_old": 209220,
+      "got_old": 222220,
+      "exp_new": 73400,
+      "got_new": 104610
+    },
+    {
+      "id": "FY25_052",
+      "category": "fy25_26_crossover",
+      "exp_old": 288910,
+      "got_old": 258960,
+      "exp_new": 292500,
+      "got_new": 341900
+    },
+    {
+      "id": "FY25_021",
+      "category": "fy25_26_new_regime",
+      "exp_old": 209220,
+      "got_old": 222220,
+      "exp_new": 73410,
+      "got_new": 94210
+    },
+    {
+      "id": "FY25_056",
+      "category": "fy25_26_crossover",
+      "exp_old": 504820,
+      "got_old": 617190,
+      "exp_new": 538200,
+      "got_new": 820820
+    },
+    {
+      "id": "FY25_027",
+      "category": "fy25_26_new_regime",
+      "exp_old": 312000,
+      "got_old": 335400,
+      "exp_new": 124800,
+      "got_new": 145600
+    },
+    {
+      "id": "FY25_047",
+      "category": "fy25_26_crossover",
+      "exp_old": 51690,
+      "got_old": 38480,
+      "exp_new": 81900,
+      "got_new": 97500
+    },
+    {
+      "id": "FY25_035",
+      "category": "fy25_26_new_regime",
+      "exp_old": 561600,
+      "got_old": 639860,
+      "exp_new": 312000,
+      "got_new": 366080
+    },
+    {
+      "id": "FY25_048",
+      "category": "fy25_26_crossover",
+      "exp_old": 87670,
+      "got_old": 107640,
+      "exp_new": 113100,
+      "got_new": 175500
+    },
+    {
+      "id": "FY25_041",
+      "category": "fy25_26_new_regime",
+      "exp_old": 1417000,
+      "got_old": 1627340,
+      "exp_new": 1149200,
+      "got_new": 1472900
+    },
+    {
+      "id": "FY25_050",
+      "category": "fy25_26_crossover",
+      "exp_old": 180960,
+      "got_old": 163800,
+      "exp_new": 192400,
+      "got_new": 258700
+    },
+    {
+      "id": "FY25_051",
+      "category": "fy25_26_crossover",
+      "exp_old": 234940,
+      "got_old": 210810,
+      "exp_new": 240500,
+      "got_new": 357500
+    }
+  ]
+}

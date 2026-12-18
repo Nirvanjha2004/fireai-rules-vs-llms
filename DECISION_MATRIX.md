@@ -1,6 +1,6 @@
 # Decision Matrix — Rules vs. Statistics vs. LLMs
 
-Every architectural choice below is tied directly to empirical measurements reproduced by `python -m project_a.run_all`.
+Every architectural choice below is tied directly to empirical measurements reproduced by `python run_all.py`.
 
 ## Project A — Indian Income-Tax Engine
 
@@ -14,6 +14,19 @@ Every architectural choice below is tied directly to empirical measurements repr
 
 ---
 
-## Project B — Data-Quality Pipeline (NYC 311)
+## Project B — Data-Quality Layer (NYC 311)
 
-*(To be populated upon completing Project B.)*
+| Problem Type / Check | Chosen Approach | Key Measured Evidence | Trade-offs Stated Honestly |
+| :--- | :---: | :--- | :--- |
+| **a. `renamed_or_dropped_column`** | **Rule** | **100% det / 0% FA**, **8.9M rows/s**, **$0/1M** (vs. LLM 12 rows/s, $1.66/1M). | Requires versioned schema contract per tenant (solved via schema registry). |
+| **b. `column_type_change`** | **Rule** | **100% det / 0% FA**, **346k rows/s**, **$0/1M** (vs. LLM 13 rows/s, $8.13/1M). | Zero ambiguity; strict parser beats ML & LLM on speed and cost. |
+| **c. `date_format_switch`** | **Rule** | **100% det / 0% FA**, **289k rows/s**, **$0/1M** (vs. LLM 10 rows/s, $6.95/1M). | Assumes expected canonical timestamp format is declared in schema contract. |
+| **d. `lat_lon_swapped`** | **Rule** | **100% det / 0% FA**, **505k rows/s**, **$0/1M** (vs. LLM 14 rows/s, $8.35/1M). | Bounding-box rules are region-specific; multi-region tenants fall back to Tier-2 z-score. |
+| **e. `exact_duplicates`** | **Rule** | **100% det / 0% FA**, **269k rows/s**, **$0/1M** (vs. LLM 14 rows/s, $12.11/1M). | Exact hashing is O(N) and mathematically lossless; LLM context limits break on large batches. |
+| **f. `near_duplicates`** | **Statistical / ML** | **100% det / 2.0% FA** (real bursts), **2.8k rows/s**, **$0/1M** vs. Rules **0% det** and LLM $8.36/1M. | Threshold tuning (cosine ≥0.90, 10m, 50m) trades off burst sensitivity; scales via MinHash/LSH at 50M/day. |
+| **g. `null_spike_agency`** | **Statistical** | **100% det / 0% FA**, **182k rows/s**, **$0/1M** via two-proportion z-test vs. agency baseline. | Adapts automatically to agencies with different normal null rates unlike hardcoded % rules. |
+| **h. `closed_before_created`** | **Rule** | **100% det / 0% FA**, **224k rows/s**, **$0/1M** (vs. LLM 9 rows/s, $9.46/1M). | Pure temporal invariant; zero reason to spend tokens. |
+| **i. `zip_borough_mismatch`** | **Rule** | **100% det / 0% FA**, **1.08M rows/s**, **$0/1M** against NYC ZIP lookup table. | Lookup table needs occasional postal updates; works across 120 customers via empirical reference maps. |
+| **j. `complaint_descriptor_mismatch`** | **Statistical** | **100% det / 0% FA**, **930k rows/s**, **$0/1M** via PMI co-occurrence (vs. LLM $5.96/1M). | Self-updating from historical data; novel valid categories temporarily flagged until PMI warms up. |
+| **k. `resolution_contradicts_status`** | **Hybrid** (Stat/Rule pre-filter → **LLM**) | **96.9% det / 0.5% FA** at **$1.36/1M** (vs. Rule 5.75% FA, Stat 65.6% det / 7.75% FA, LLM-only $7.90/1M). | Pre-filter cuts LLM calls by ~83%; at 50M rows/day, distill into a local cross-encoder with LLM only on uncertain rows. |
+| **l. `pii_in_free_text`** | **Hybrid** (Regex + bigram pre-filter → **LLM**) | **90.6% det / 0.0% FA** at **$2.04/1M** (vs. Rule 68.8% det missing names, Stat 21.25% FA, LLM-only $8.22/1M). | Public city hotlines (`212-639-9675`) must be allowlisted; at 50M rows/day, replace LLM name check with local ONNX NER to keep PII in-VPC. |

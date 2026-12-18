@@ -163,7 +163,7 @@ def profile_raw_data(df: pd.DataFrame | None = None) -> dict[str, Any]:
 
     # 9. Resolution text contradicting Open/Pending status
     open_rows = df[df["status"].isin(["Open", "In Progress", "Pending", "Assigned"])]
-    closed_text_re = re.compile(r"\b(closed|resolved|completed|addressed|no violation found)\b", re.I)
+    closed_text_re = re.compile(r"\b(?:closed|resolved|completed|addressed|no violation found)\b", re.I)
     contradict_open = open_rows[open_rows["resolution_description"].str.contains(closed_text_re, na=False)]
     issues.append(
         {

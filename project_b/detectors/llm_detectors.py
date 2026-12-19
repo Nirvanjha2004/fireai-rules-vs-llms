@@ -43,12 +43,14 @@ PROBLEM_PROMPTS: dict[str, tuple[list[str], str]] = {
         "Flag has_issue=true if any required column is missing or renamed.",
     ),
     "column_type_change": (
-        ["latitude", "longitude"],
-        "Flag row_ids where `latitude` or `longitude` is non-numeric text (e.g., words, 'N/A', '40.71N') instead of a valid decimal coordinate.",
+        ["latitude", "longitude", "incident_zip"],
+        "Declared types: `latitude` and `longitude` are plain decimal numbers; `incident_zip` is a 5-digit string. "
+        "Flag row_ids where any of these values is not of its declared type.",
     ),
     "date_format_switch": (
         ["created_date"],
-        "Flag row_ids where `created_date` does NOT follow ISO-8601 format (YYYY-MM-DDTHH:MM:SS.000), e.g., switches to MM/DD/YYYY AM/PM.",
+        "The batch's declared timestamp format is ISO-8601 (YYYY-MM-DDTHH:MM:SS.000). "
+        "Flag row_ids where `created_date` uses any other format.",
     ),
     "lat_lon_swapped": (
         ["latitude", "longitude"],
@@ -62,12 +64,14 @@ PROBLEM_PROMPTS: dict[str, tuple[list[str], str]] = {
     "near_duplicates": (
         ["unique_key", "created_date", "agency", "complaint_type", "descriptor", "incident_zip", "resolution_description"],
         "Flag the LATER (higher row_id) row_ids that are near-duplicates of an earlier row "
-        "(same agency, complaint_type, zip, within ~10 minutes, and nearly identical text with minor edits like '(updated)').",
+        "(same request filed again: same agency, complaint_type and zip, created within a few minutes, "
+        "with only trivial differences in the text).",
     ),
     "null_spike_agency": (
         [],
-        "Inspect the per-agency empty-value rates for `descriptor` and `resolution_description`. "
-        "Flag has_issue=true if any agency has an abnormal spike (>25% empty) compared to normal near-0% baseline.",
+        "Inspect the per-agency empty-value rates for `descriptor` and `resolution_description`, "
+        "compared with the historical baseline rates given. Flag has_issue=true if any agency shows an "
+        "abnormal spike in empty values.",
     ),
     "closed_before_created": (
         ["created_date", "closed_date"],
@@ -85,20 +89,20 @@ PROBLEM_PROMPTS: dict[str, tuple[list[str], str]] = {
     ),
     "resolution_contradicts_status": (
         ["status", "resolution_description"],
-        "Flag row_ids where `resolution_description` clearly contradicts `status` "
-        "(e.g., status is 'Closed' but resolution says request is still open/pending/awaiting assignment/no action taken, "
-        "OR status is 'Open' but resolution says case is permanently closed/resolved).",
+        "Flag row_ids where `resolution_description` clearly contradicts `status`: the status says the "
+        "request is Closed but the text says the work has not been done yet, or the status says it is "
+        "not closed but the text says the work is finished.",
     ),
     "pii_in_free_text": (
         ["descriptor", "resolution_description"],
-        "Flag row_ids containing personal data (PII) in `descriptor` or `resolution_description`: "
-        "phone numbers, email addresses, or specific individual person names (e.g., 'David Kowalski', 'Sarah Jenkins'). "
-        "Do NOT flag generic agency names like 'Police Department' or 'Department of Sanitation'.",
+        "Flag row_ids containing personal data (PII) about a private individual in `descriptor` or "
+        "`resolution_description`: phone numbers, email addresses, or a private person's name. "
+        "Do NOT flag agency names or public city hotline numbers.",
     ),
 }
 
 
-def _call_gemini_review(prompt: str, model: str = DEFAULT_MODEL, max_retries: int = 4) -> tuple[LLMBatchReview | None, float, float]:
+def _call_gemini_review(prompt: str, model: str = DEFAULT_MODEL, max_retries: int = 6) -> tuple[LLMBatchReview | None, float, float]:
     api_key = os.environ.get("GEMINI_API_KEY")
     if not api_key:
         raise RuntimeError("GEMINI_API_KEY is not set.")
@@ -127,8 +131,10 @@ def _call_gemini_review(prompt: str, model: str = DEFAULT_MODEL, max_retries: in
             return parsed, elapsed_ms, cost
         except Exception as exc:
             err = str(exc)
-            if "429" in err or "503" in err or "RESOURCE_EXHAUSTED" in err or "UNAVAILABLE" in err:
-                time.sleep(min(2.0 ** (attempt + 1), 16.0))
+            if (
+                "429" in err or "503" in err or "RESOURCE_EXHAUSTED" in err or "UNAVAILABLE" in err
+            ) and attempt < max_retries - 1:
+                time.sleep(min(2.0 ** (attempt + 2), 30.0))
                 continue
             return None, (time.perf_counter() - t0) * 1000.0, 0.0
     return None, 0.0, 0.0
@@ -138,12 +144,14 @@ def run_llm_detector(
     df: pd.DataFrame,
     problem_type: str,
     baseline: dict[str, Any],
-    batch_size: int = 20,
+    batch_size: int = 40,
     model: str = DEFAULT_MODEL,
 ) -> DetectorResult:
     cols, instruction = PROBLEM_PROMPTS[problem_type]
     total_ms = 0.0
     total_cost = 0.0
+    errors = 0
+    calls = 0
     flagged: set[int] = set()
     batch_alert = False
     explanations: list[str] = []
@@ -152,6 +160,8 @@ def run_llm_detector(
         payload = {"columns_present": list(df.columns), "sample_row": df.head(1).to_dict(orient="records")}
         prompt = f"{instruction}\n\nPAYLOAD:\n{json.dumps(payload, indent=2)}"
         res, ms, cost = _call_gemini_review(prompt, model=model)
+        calls += 1
+        errors += res is None
         total_ms += ms
         total_cost += cost
         if res and res.has_issue:
@@ -161,22 +171,28 @@ def run_llm_detector(
 
     elif problem_type == "null_spike_agency":
         summary = {}
-        if "agency" in df.columns and "descriptor" in df.columns:
+        base_rates = baseline.get("agency_null_rates", {})
+        text_cols = [c for c in ("descriptor", "resolution_description") if c in df.columns]
+        if "agency" in df.columns:
             for ag, grp in df.groupby("agency"):
                 if len(grp) >= 5:
-                    summary[str(ag)] = {
-                        "rows": int(len(grp)),
-                        "descriptor_empty_pct": round(float((grp["descriptor"].astype(str).str.strip() == "").mean()) * 100, 1),
-                        "resolution_empty_pct": round(float((grp["resolution_description"].astype(str).str.strip() == "").mean()) * 100, 1),
-                    }
-        prompt = f"{instruction}\n\nAGENCY NULL SUMMARY:\n{json.dumps(summary, indent=2)}"
+                    entry: dict[str, Any] = {"rows": int(len(grp))}
+                    for c in text_cols:
+                        entry[f"{c}_empty_pct"] = round(float((grp[c].astype(str).str.strip() == "").mean()) * 100, 1)
+                        entry[f"{c}_baseline_empty_pct"] = round(
+                            float(base_rates.get(str(ag), {}).get(c, 0.0)) * 100, 1
+                        )
+                    summary[str(ag)] = entry
+        prompt = f"{instruction}\n\nAGENCY NULL SUMMARY (this batch vs historical baseline):\n{json.dumps(summary, indent=2)}"
         res, ms, cost = _call_gemini_review(prompt, model=model)
+        calls += 1
+        errors += res is None
         total_ms += ms
         total_cost += cost
         if res and res.has_issue:
             batch_alert = True
-            if "descriptor" in df.columns:
-                flagged = set(df.index[df["descriptor"].astype(str).str.strip() == ""].tolist())
+            for c in text_cols:
+                flagged.update(df.index[df[c].astype(str).str.strip() == ""].tolist())
             explanations.append(res.explanation)
 
     else:
@@ -198,6 +214,8 @@ def run_llm_detector(
                 f"ROWS:\n{json.dumps(rows_payload, indent=1)}"
             )
             res, ms, cost = _call_gemini_review(prompt, model=model)
+            calls += 1
+            errors += res is None
             total_ms += ms
             total_cost += cost
             if res and res.flagged_row_ids:
@@ -215,4 +233,6 @@ def run_llm_detector(
         latency_ms=round(total_ms, 2),
         cost_usd=total_cost,
         explanation=" | ".join(explanations[:2]) if explanations else "No issues detected by LLM review.",
+        llm_calls=calls,
+        llm_errors=errors,
     )

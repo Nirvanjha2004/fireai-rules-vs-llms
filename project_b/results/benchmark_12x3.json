@@ -1,132 +1,347 @@
 {
-  "batch_rows_rules_stat_hybrid": 400,
-  "batch_rows_llm_only": 40,
+  "protocol": {
+    "cache_version": "v2-temporal-holdout-5seed-diverse-injection",
+    "seeds": 5,
+    "batch_rows": 400,
+    "injection_rate": 0.08,
+    "baseline_period": "created_date < 2023-10-01",
+    "baseline_rows": 8748,
+    "eval_pool_rows": 2901
+  },
   "per_problem": {
     "renamed_or_dropped_column": {
       "granularity": "batch",
       "hybrid_tier": "tier1_rule",
       "rule": {
+        "seeds": 5,
         "detection_rate_pct": 100.0,
+        "detection_min_pct": 100.0,
+        "detection_max_pct": 100.0,
         "false_alarm_rate_pct": 0.0,
+        "false_alarm_min_pct": 0.0,
+        "false_alarm_max_pct": 0.0,
         "cost_per_1m_usd": 0.0,
-        "throughput_rps": 8791208.8,
-        "sample_alert": "Schema violation: missing required columns ['borough'] (unexpected: ['boro_name'])."
+        "throughput_rps": 9015645.2,
+        "llm_calls": 0,
+        "llm_errors": 0,
+        "seed0": {
+          "detection_rate_pct": 100.0,
+          "false_alarm_rate_pct": 0.0,
+          "cost_per_1m_usd": 0.0,
+          "throughput_rps": 9876543.2,
+          "llm_calls": 0,
+          "llm_errors": 0,
+          "sample_alert": "Schema violation: missing required columns ['status'] (unexpected: ['Status'])."
+        },
+        "sample_alert": "Schema violation: missing required columns ['status'] (unexpected: ['Status'])."
       },
       "statistical": {
+        "seeds": 5,
         "detection_rate_pct": 100.0,
+        "detection_min_pct": 100.0,
+        "detection_max_pct": 100.0,
         "false_alarm_rate_pct": 0.0,
+        "false_alarm_min_pct": 0.0,
+        "false_alarm_max_pct": 0.0,
         "cost_per_1m_usd": 0.0,
-        "throughput_rps": 20000000.0,
+        "throughput_rps": 18663628.8,
+        "llm_calls": 0,
+        "llm_errors": 0,
+        "seed0": {
+          "detection_rate_pct": 100.0,
+          "false_alarm_rate_pct": 0.0,
+          "cost_per_1m_usd": 0.0,
+          "throughput_rps": 22222222.2,
+          "llm_calls": 0,
+          "llm_errors": 0,
+          "sample_alert": "Schema drift: column-set Jaccard similarity dropped to 0.85 (<1.0)."
+        },
         "sample_alert": "Schema drift: column-set Jaccard similarity dropped to 0.85 (<1.0)."
       },
       "llm": {
         "detection_rate_pct": 100.0,
         "false_alarm_rate_pct": 0.0,
-        "cost_per_1m_usd": 1.66,
-        "throughput_rps": 12.3,
-        "sample_alert": "The dataset schema is invalid. The required column 'borough' is missing and has been incorrectly renamed to 'boro_name'."
+        "cost_per_1m_usd": 0.15,
+        "throughput_rps": 507.5,
+        "llm_calls": 2,
+        "llm_errors": 0,
+        "sample_alert": "The dataset schema validation failed because the required column 'status' has been incorrectly capitalized as 'Status'.",
+        "seeds": 1,
+        "note": "seed-0 batch only (same batch as rule/stat seed0)"
       },
       "hybrid": {
+        "seeds": 5,
         "detection_rate_pct": 100.0,
+        "detection_min_pct": 100.0,
+        "detection_max_pct": 100.0,
         "false_alarm_rate_pct": 0.0,
+        "false_alarm_min_pct": 0.0,
+        "false_alarm_max_pct": 0.0,
         "cost_per_1m_usd": 0.0,
-        "throughput_rps": 19047619.0,
-        "sample_alert": "[Tier 1 Rule] Schema violation: missing required columns ['borough'] (unexpected: ['boro_name'])."
+        "throughput_rps": 14258009.9,
+        "llm_calls": 0,
+        "llm_errors": 0,
+        "seed0": {
+          "detection_rate_pct": 100.0,
+          "false_alarm_rate_pct": 0.0,
+          "cost_per_1m_usd": 0.0,
+          "throughput_rps": 17777777.8,
+          "llm_calls": 0,
+          "llm_errors": 0,
+          "sample_alert": "[Tier 1 Rule] Schema violation: missing required columns ['status'] (unexpected: ['Status'])."
+        },
+        "sample_alert": "[Tier 1 Rule] Schema violation: missing required columns ['status'] (unexpected: ['Status'])."
       }
     },
     "column_type_change": {
       "granularity": "row",
       "hybrid_tier": "tier1_rule",
       "rule": {
+        "seeds": 5,
         "detection_rate_pct": 100.0,
+        "detection_min_pct": 100.0,
+        "detection_max_pct": 100.0,
         "false_alarm_rate_pct": 0.0,
+        "false_alarm_min_pct": 0.0,
+        "false_alarm_max_pct": 0.0,
         "cost_per_1m_usd": 0.0,
-        "throughput_rps": 322190.9,
-        "sample_alert": "Type violation in `latitude`: 32 non-numeric values (e.g. ['forty_point_seven', 'N/A', '40.71N'])."
+        "throughput_rps": 187741.7,
+        "llm_calls": 0,
+        "llm_errors": 0,
+        "seed0": {
+          "detection_rate_pct": 100.0,
+          "false_alarm_rate_pct": 0.0,
+          "cost_per_1m_usd": 0.0,
+          "throughput_rps": 157480.3,
+          "llm_calls": 0,
+          "llm_errors": 0,
+          "sample_alert": "Type violation \u2014 `longitude`: 32 values not of declared type (e.g. ['N/A', 'unknown', 'N/A'])."
+        },
+        "sample_alert": "Type violation \u2014 `longitude`: 32 values not of declared type (e.g. ['N/A', 'unknown', 'N/A'])."
       },
       "statistical": {
+        "seeds": 5,
         "detection_rate_pct": 100.0,
+        "detection_min_pct": 100.0,
+        "detection_max_pct": 100.0,
         "false_alarm_rate_pct": 0.0,
+        "false_alarm_min_pct": 0.0,
+        "false_alarm_max_pct": 0.0,
         "cost_per_1m_usd": 0.0,
-        "throughput_rps": 175361.7,
-        "sample_alert": "Character-class anomaly in `latitude`: 32 rows with low numeric-character ratio (<0.85)."
+        "throughput_rps": 42381.8,
+        "llm_calls": 0,
+        "llm_errors": 0,
+        "seed0": {
+          "detection_rate_pct": 100.0,
+          "false_alarm_rate_pct": 0.0,
+          "cost_per_1m_usd": 0.0,
+          "throughput_rps": 48306.3,
+          "llm_calls": 0,
+          "llm_errors": 0,
+          "sample_alert": "Character-class distribution anomaly \u2014 `longitude`: 32 rows with rare character pattern."
+        },
+        "sample_alert": "Character-class distribution anomaly \u2014 `longitude`: 32 rows with rare character pattern."
       },
       "llm": {
         "detection_rate_pct": 100.0,
         "false_alarm_rate_pct": 0.0,
-        "cost_per_1m_usd": 8.13,
-        "throughput_rps": 12.8,
-        "sample_alert": "Data quality check failed because rows 4, 10, and 19 contain non-numeric text values ('forty_point_seven', 'N/A', and '40.71N') in the latitude column instead o"
+        "cost_per_1m_usd": 8.77,
+        "throughput_rps": 39.2,
+        "llm_calls": 20,
+        "llm_errors": 0,
+        "sample_alert": "Row IDs 10, 12, and 33 violate the column type validation check because their longitude values contain non-decimal string representations ('N/A' and 'unknown') instead of valid plain decimal numbers. ",
+        "seeds": 1,
+        "note": "seed-0 batch only (same batch as rule/stat seed0)"
       },
       "hybrid": {
+        "seeds": 5,
         "detection_rate_pct": 100.0,
+        "detection_min_pct": 100.0,
+        "detection_max_pct": 100.0,
         "false_alarm_rate_pct": 0.0,
+        "false_alarm_min_pct": 0.0,
+        "false_alarm_max_pct": 0.0,
         "cost_per_1m_usd": 0.0,
-        "throughput_rps": 284900.3,
-        "sample_alert": "[Tier 1 Rule] Type violation in `latitude`: 32 non-numeric values (e.g. ['forty_point_seven', 'N/A', '40.71N'])."
+        "throughput_rps": 191418.2,
+        "llm_calls": 0,
+        "llm_errors": 0,
+        "seed0": {
+          "detection_rate_pct": 100.0,
+          "false_alarm_rate_pct": 0.0,
+          "cost_per_1m_usd": 0.0,
+          "throughput_rps": 223338.9,
+          "llm_calls": 0,
+          "llm_errors": 0,
+          "sample_alert": "[Tier 1 Rule] Type violation \u2014 `longitude`: 32 values not of declared type (e.g. ['N/A', 'unknown', 'N/A'])."
+        },
+        "sample_alert": "[Tier 1 Rule] Type violation \u2014 `longitude`: 32 values not of declared type (e.g. ['N/A', 'unknown', 'N/A'])."
       }
     },
     "date_format_switch": {
       "granularity": "row",
       "hybrid_tier": "tier1_rule",
       "rule": {
+        "seeds": 5,
         "detection_rate_pct": 100.0,
+        "detection_min_pct": 100.0,
+        "detection_max_pct": 100.0,
         "false_alarm_rate_pct": 0.0,
+        "false_alarm_min_pct": 0.0,
+        "false_alarm_max_pct": 0.0,
         "cost_per_1m_usd": 0.0,
-        "throughput_rps": 357462.0,
-        "sample_alert": "Date format violation: 100 rows deviate from ISO-8601 (e.g. ['01/15/2023 12:52 AM', '01/15/2023 12:52 AM'])."
+        "throughput_rps": 266839.3,
+        "llm_calls": 0,
+        "llm_errors": 0,
+        "seed0": {
+          "detection_rate_pct": 100.0,
+          "false_alarm_rate_pct": 0.0,
+          "cost_per_1m_usd": 0.0,
+          "throughput_rps": 225988.7,
+          "llm_calls": 0,
+          "llm_errors": 0,
+          "sample_alert": "Date format violation: 75 rows deviate from ISO-8601 (e.g. ['Oct 15 2023 00:48', 'Oct 15 2023 00:48'])."
+        },
+        "sample_alert": "Date format violation: 75 rows deviate from ISO-8601 (e.g. ['Oct 15 2023 00:48', 'Oct 15 2023 00:48'])."
       },
       "statistical": {
+        "seeds": 5,
         "detection_rate_pct": 100.0,
+        "detection_min_pct": 100.0,
+        "detection_max_pct": 100.0,
         "false_alarm_rate_pct": 0.0,
+        "false_alarm_min_pct": 0.0,
+        "false_alarm_max_pct": 0.0,
         "cost_per_1m_usd": 0.0,
-        "throughput_rps": 155793.6,
-        "sample_alert": "Date-pattern distribution shift: 100 rows deviate from dominant character mask `9999-99-99A99:99:99.999`."
+        "throughput_rps": 130852.5,
+        "llm_calls": 0,
+        "llm_errors": 0,
+        "seed0": {
+          "detection_rate_pct": 100.0,
+          "false_alarm_rate_pct": 0.0,
+          "cost_per_1m_usd": 0.0,
+          "throughput_rps": 103896.1,
+          "llm_calls": 0,
+          "llm_errors": 0,
+          "sample_alert": "Date-pattern distribution shift: 75 rows deviate from dominant character mask `9999-99-99A99:99:99.999`."
+        },
+        "sample_alert": "Date-pattern distribution shift: 75 rows deviate from dominant character mask `9999-99-99A99:99:99.999`."
       },
       "llm": {
         "detection_rate_pct": 100.0,
         "false_alarm_rate_pct": 0.0,
-        "cost_per_1m_usd": 6.95,
-        "throughput_rps": 10.0,
-        "sample_alert": "A format switch was detected in the created_date field starting at row_id 30. While rows 20-29 follow the expected ISO-8601 format (YYYY-MM-DDTHH:MM:SS.000), ro"
+        "cost_per_1m_usd": 5.84,
+        "throughput_rps": 44.5,
+        "llm_calls": 20,
+        "llm_errors": 0,
+        "sample_alert": "Rows 325 through 359 fail the date format check as they use a non-ISO-8601 string format (e.g., 'Oct 15 2023 00:48') instead of the required YYYY-MM-DDTHH:MM:SS.000 format. | All reviewed rows fail th",
+        "seeds": 1,
+        "note": "seed-0 batch only (same batch as rule/stat seed0)"
       },
       "hybrid": {
+        "seeds": 5,
         "detection_rate_pct": 100.0,
+        "detection_min_pct": 100.0,
+        "detection_max_pct": 100.0,
         "false_alarm_rate_pct": 0.0,
+        "false_alarm_min_pct": 0.0,
+        "false_alarm_max_pct": 0.0,
         "cost_per_1m_usd": 0.0,
-        "throughput_rps": 443704.9,
-        "sample_alert": "[Tier 1 Rule] Date format violation: 100 rows deviate from ISO-8601 (e.g. ['01/15/2023 12:52 AM', '01/15/2023 12:52 AM'])."
+        "throughput_rps": 428523.5,
+        "llm_calls": 0,
+        "llm_errors": 0,
+        "seed0": {
+          "detection_rate_pct": 100.0,
+          "false_alarm_rate_pct": 0.0,
+          "cost_per_1m_usd": 0.0,
+          "throughput_rps": 403225.8,
+          "llm_calls": 0,
+          "llm_errors": 0,
+          "sample_alert": "[Tier 1 Rule] Date format violation: 75 rows deviate from ISO-8601 (e.g. ['Oct 15 2023 00:48', 'Oct 15 2023 00:48'])."
+        },
+        "sample_alert": "[Tier 1 Rule] Date format violation: 75 rows deviate from ISO-8601 (e.g. ['Oct 15 2023 00:48', 'Oct 15 2023 00:48'])."
       }
     },
     "lat_lon_swapped": {
       "granularity": "row",
       "hybrid_tier": "tier1_rule",
       "rule": {
+        "seeds": 5,
         "detection_rate_pct": 100.0,
+        "detection_min_pct": 100.0,
+        "detection_max_pct": 100.0,
         "false_alarm_rate_pct": 0.0,
+        "false_alarm_min_pct": 0.0,
+        "false_alarm_max_pct": 0.0,
         "cost_per_1m_usd": 0.0,
-        "throughput_rps": 660066.0,
+        "throughput_rps": 743977.4,
+        "llm_calls": 0,
+        "llm_errors": 0,
+        "seed0": {
+          "detection_rate_pct": 100.0,
+          "false_alarm_rate_pct": 0.0,
+          "cost_per_1m_usd": 0.0,
+          "throughput_rps": 675105.5,
+          "llm_calls": 0,
+          "llm_errors": 0,
+          "sample_alert": "Coordinate bounds violation: 32 rows have negative latitude & positive longitude (swapped)."
+        },
         "sample_alert": "Coordinate bounds violation: 32 rows have negative latitude & positive longitude (swapped)."
       },
       "statistical": {
+        "seeds": 5,
         "detection_rate_pct": 100.0,
+        "detection_min_pct": 100.0,
+        "detection_max_pct": 100.0,
         "false_alarm_rate_pct": 0.0,
+        "false_alarm_min_pct": 0.0,
+        "false_alarm_max_pct": 0.0,
         "cost_per_1m_usd": 0.0,
-        "throughput_rps": 580551.5,
+        "throughput_rps": 499548.6,
+        "llm_calls": 0,
+        "llm_errors": 0,
+        "seed0": {
+          "detection_rate_pct": 100.0,
+          "false_alarm_rate_pct": 0.0,
+          "cost_per_1m_usd": 0.0,
+          "throughput_rps": 580551.5,
+          "llm_calls": 0,
+          "llm_errors": 0,
+          "sample_alert": "Multivariate z-score outlier (|z|>10 on both lat & lon) flagged 32 swapped coordinate rows."
+        },
         "sample_alert": "Multivariate z-score outlier (|z|>10 on both lat & lon) flagged 32 swapped coordinate rows."
       },
       "llm": {
         "detection_rate_pct": 100.0,
         "false_alarm_rate_pct": 0.0,
-        "cost_per_1m_usd": 8.35,
-        "throughput_rps": 13.6,
-        "sample_alert": "Row IDs 3, 11, and 13 have their latitude and longitude values swapped, showing negative longitude-range values in the latitude field and positive latitude-rang"
+        "cost_per_1m_usd": 7.43,
+        "throughput_rps": 37.6,
+        "llm_calls": 20,
+        "llm_errors": 0,
+        "sample_alert": "Identified rows where latitude and longitude coordinates appear swapped, as the latitude values are negative (~-73 to -74) and longitude values are positive (~40), which violates expected NYC geograph",
+        "seeds": 1,
+        "note": "seed-0 batch only (same batch as rule/stat seed0)"
       },
       "hybrid": {
+        "seeds": 5,
         "detection_rate_pct": 100.0,
+        "detection_min_pct": 100.0,
+        "detection_max_pct": 100.0,
         "false_alarm_rate_pct": 0.0,
+        "false_alarm_min_pct": 0.0,
+        "false_alarm_max_pct": 0.0,
         "cost_per_1m_usd": 0.0,
-        "throughput_rps": 795228.6,
+        "throughput_rps": 736388.0,
+        "llm_calls": 0,
+        "llm_errors": 0,
+        "seed0": {
+          "detection_rate_pct": 100.0,
+          "false_alarm_rate_pct": 0.0,
+          "cost_per_1m_usd": 0.0,
+          "throughput_rps": 882028.7,
+          "llm_calls": 0,
+          "llm_errors": 0,
+          "sample_alert": "[Tier 1 Rule] Coordinate bounds violation: 32 rows have negative latitude & positive longitude (swapped)."
+        },
         "sample_alert": "[Tier 1 Rule] Coordinate bounds violation: 32 rows have negative latitude & positive longitude (swapped)."
       }
     },
@@ -134,31 +349,83 @@
       "granularity": "row",
       "hybrid_tier": "tier1_rule",
       "rule": {
+        "seeds": 5,
         "detection_rate_pct": 100.0,
+        "detection_min_pct": 100.0,
+        "detection_max_pct": 100.0,
         "false_alarm_rate_pct": 0.0,
+        "false_alarm_min_pct": 0.0,
+        "false_alarm_max_pct": 0.0,
         "cost_per_1m_usd": 0.0,
-        "throughput_rps": 271451.9,
+        "throughput_rps": 278281.8,
+        "llm_calls": 0,
+        "llm_errors": 0,
+        "seed0": {
+          "detection_rate_pct": 100.0,
+          "false_alarm_rate_pct": 0.0,
+          "cost_per_1m_usd": 0.0,
+          "throughput_rps": 283378.7,
+          "llm_calls": 0,
+          "llm_errors": 0,
+          "sample_alert": "Exact duplicate rows detected: 32 identical duplicate records."
+        },
         "sample_alert": "Exact duplicate rows detected: 32 identical duplicate records."
       },
       "statistical": {
+        "seeds": 5,
         "detection_rate_pct": 100.0,
+        "detection_min_pct": 100.0,
+        "detection_max_pct": 100.0,
         "false_alarm_rate_pct": 0.0,
+        "false_alarm_min_pct": 0.0,
+        "false_alarm_max_pct": 0.0,
         "cost_per_1m_usd": 0.0,
-        "throughput_rps": 35098.1,
+        "throughput_rps": 36793.9,
+        "llm_calls": 0,
+        "llm_errors": 0,
+        "seed0": {
+          "detection_rate_pct": 100.0,
+          "false_alarm_rate_pct": 0.0,
+          "cost_per_1m_usd": 0.0,
+          "throughput_rps": 39224.9,
+          "llm_calls": 0,
+          "llm_errors": 0,
+          "sample_alert": "Row-signature similarity (=1.0) detected 32 exact duplicate rows."
+        },
         "sample_alert": "Row-signature similarity (=1.0) detected 32 exact duplicate rows."
       },
       "llm": {
         "detection_rate_pct": 100.0,
         "false_alarm_rate_pct": 0.0,
-        "cost_per_1m_usd": 12.11,
-        "throughput_rps": 14.1,
-        "sample_alert": "Exact duplicate rows were detected in the dataset. Row IDs 40, 41, 42, 43, 44, and 45 are later duplicates of row IDs 33, 24, 25, 8, 19, and 30 respectively."
+        "cost_per_1m_usd": 11.41,
+        "throughput_rps": 242.5,
+        "llm_calls": 2,
+        "llm_errors": 0,
+        "sample_alert": "Found 32 exact duplicate rows where both unique_key and all descriptive attributes match an earlier row_id in the dataset. The later rows with higher row_ids have been flagged.",
+        "seeds": 1,
+        "note": "seed-0 batch only (same batch as rule/stat seed0)"
       },
       "hybrid": {
+        "seeds": 5,
         "detection_rate_pct": 100.0,
+        "detection_min_pct": 100.0,
+        "detection_max_pct": 100.0,
         "false_alarm_rate_pct": 0.0,
+        "false_alarm_min_pct": 0.0,
+        "false_alarm_max_pct": 0.0,
         "cost_per_1m_usd": 0.0,
-        "throughput_rps": 257266.5,
+        "throughput_rps": 257494.2,
+        "llm_calls": 0,
+        "llm_errors": 0,
+        "seed0": {
+          "detection_rate_pct": 100.0,
+          "false_alarm_rate_pct": 0.0,
+          "cost_per_1m_usd": 0.0,
+          "throughput_rps": 282993.2,
+          "llm_calls": 0,
+          "llm_errors": 0,
+          "sample_alert": "[Tier 1 Rule] Exact duplicate rows detected: 32 identical duplicate records."
+        },
         "sample_alert": "[Tier 1 Rule] Exact duplicate rows detected: 32 identical duplicate records."
       }
     },
@@ -166,95 +433,251 @@
       "granularity": "row",
       "hybrid_tier": "tier2_stat",
       "rule": {
+        "seeds": 5,
         "detection_rate_pct": 0.0,
-        "false_alarm_rate_pct": 0.75,
+        "detection_min_pct": 0.0,
+        "detection_max_pct": 0.0,
+        "false_alarm_rate_pct": 0.65,
+        "false_alarm_min_pct": 0.25,
+        "false_alarm_max_pct": 1.0,
         "cost_per_1m_usd": 0.0,
-        "throughput_rps": 516449.4,
-        "sample_alert": "Exact composite-key duplicates: 3 rows."
+        "throughput_rps": 474999.3,
+        "llm_calls": 0,
+        "llm_errors": 0,
+        "seed0": {
+          "detection_rate_pct": 0.0,
+          "false_alarm_rate_pct": 1.0,
+          "cost_per_1m_usd": 0.0,
+          "throughput_rps": 361581.9,
+          "llm_calls": 0,
+          "llm_errors": 0,
+          "sample_alert": "Exact composite-key duplicates: 4 rows."
+        },
+        "sample_alert": "Exact composite-key duplicates: 4 rows."
       },
       "statistical": {
-        "detection_rate_pct": 100.0,
-        "false_alarm_rate_pct": 2.0,
+        "seeds": 5,
+        "detection_rate_pct": 70.6,
+        "detection_min_pct": 56.2,
+        "detection_max_pct": 81.2,
+        "false_alarm_rate_pct": 4.6,
+        "false_alarm_min_pct": 2.75,
+        "false_alarm_max_pct": 6.5,
         "cost_per_1m_usd": 0.0,
-        "throughput_rps": 2695.7,
-        "sample_alert": "TF-IDF cosine (>=0.90) + 10-min window + ~50m geo-proximity flagged 40 near-duplicate rows."
+        "throughput_rps": 3004.7,
+        "llm_calls": 0,
+        "llm_errors": 0,
+        "seed0": {
+          "detection_rate_pct": 56.2,
+          "false_alarm_rate_pct": 6.25,
+          "cost_per_1m_usd": 0.0,
+          "throughput_rps": 2848.0,
+          "llm_calls": 0,
+          "llm_errors": 0,
+          "sample_alert": "TF-IDF cosine (>=0.90) + 10-min window + ~50m geo-proximity flagged 43 near-duplicate rows."
+        },
+        "sample_alert": "TF-IDF cosine (>=0.90) + 10-min window + ~50m geo-proximity flagged 43 near-duplicate rows."
       },
       "llm": {
         "detection_rate_pct": 100.0,
-        "false_alarm_rate_pct": 0.0,
-        "cost_per_1m_usd": 8.36,
-        "throughput_rps": 45.5,
-        "sample_alert": "Identified multiple near-duplicate records occurring within approximately 10 minutes of an earlier complaint with the same agency, complaint type, zip code, and"
+        "false_alarm_rate_pct": 0.75,
+        "cost_per_1m_usd": 14.33,
+        "throughput_rps": 88.0,
+        "llm_calls": 2,
+        "llm_errors": 0,
+        "sample_alert": "Multiple service requests (row_ids 400 through 431) are near-duplicates of earlier complaints filed within minutes by the same agency, complaint type, and incident zip code, exhibiting only trivial di",
+        "seeds": 1,
+        "note": "seed-0 batch only (same batch as rule/stat seed0)"
       },
       "hybrid": {
-        "detection_rate_pct": 100.0,
-        "false_alarm_rate_pct": 2.0,
+        "seeds": 5,
+        "detection_rate_pct": 70.6,
+        "detection_min_pct": 56.2,
+        "detection_max_pct": 81.2,
+        "false_alarm_rate_pct": 4.6,
+        "false_alarm_min_pct": 2.75,
+        "false_alarm_max_pct": 6.5,
         "cost_per_1m_usd": 0.0,
-        "throughput_rps": 3160.3,
-        "sample_alert": "[Tier 2 Stat/ML] TF-IDF cosine (>=0.90) + 10-min window + ~50m geo-proximity flagged 40 near-duplicate rows."
+        "throughput_rps": 2866.1,
+        "llm_calls": 0,
+        "llm_errors": 0,
+        "seed0": {
+          "detection_rate_pct": 56.2,
+          "false_alarm_rate_pct": 6.25,
+          "cost_per_1m_usd": 0.0,
+          "throughput_rps": 2745.3,
+          "llm_calls": 0,
+          "llm_errors": 0,
+          "sample_alert": "[Tier 2 Stat/ML] TF-IDF cosine (>=0.90) + 10-min window + ~50m geo-proximity flagged 43 near-duplicate rows."
+        },
+        "sample_alert": "[Tier 2 Stat/ML] TF-IDF cosine (>=0.90) + 10-min window + ~50m geo-proximity flagged 43 near-duplicate rows."
       }
     },
     "null_spike_agency": {
       "granularity": "batch",
       "hybrid_tier": "tier2_stat",
       "rule": {
-        "detection_rate_pct": 100.0,
+        "seeds": 5,
+        "detection_rate_pct": 60.0,
+        "detection_min_pct": 0.0,
+        "detection_max_pct": 100.0,
         "false_alarm_rate_pct": 0.0,
+        "false_alarm_min_pct": 0.0,
+        "false_alarm_max_pct": 0.0,
         "cost_per_1m_usd": 0.0,
-        "throughput_rps": 122399.0,
-        "sample_alert": "Null threshold exceeded for agency `NYPD`: 84.8% empty `descriptor` (>50% rule)."
+        "throughput_rps": 109336.6,
+        "llm_calls": 0,
+        "llm_errors": 0,
+        "seed0": {
+          "detection_rate_pct": 0.0,
+          "false_alarm_rate_pct": 0.0,
+          "cost_per_1m_usd": 0.0,
+          "throughput_rps": 78385.3,
+          "llm_calls": 0,
+          "llm_errors": 0,
+          "sample_alert": "No issues detected."
+        },
+        "sample_alert": "No issues detected."
       },
       "statistical": {
+        "seeds": 5,
         "detection_rate_pct": 100.0,
+        "detection_min_pct": 100.0,
+        "detection_max_pct": 100.0,
         "false_alarm_rate_pct": 0.0,
+        "false_alarm_min_pct": 0.0,
+        "false_alarm_max_pct": 0.0,
         "cost_per_1m_usd": 0.0,
-        "throughput_rps": 120919.0,
-        "sample_alert": "Statistical null-rate spike (two-proportion z>4): NYPD: 84.8% vs baseline 0.0% (z=201.8)"
+        "throughput_rps": 111243.6,
+        "llm_calls": 0,
+        "llm_errors": 0,
+        "seed0": {
+          "detection_rate_pct": 100.0,
+          "false_alarm_rate_pct": 0.0,
+          "cost_per_1m_usd": 0.0,
+          "throughput_rps": 123590.3,
+          "llm_calls": 0,
+          "llm_errors": 0,
+          "sample_alert": "Statistical null-rate spike (two-proportion z>4): NYPD `resolution_description`: 48.9% vs baseline 0.0% (z=121.9)"
+        },
+        "sample_alert": "Statistical null-rate spike (two-proportion z>4): NYPD `resolution_description`: 48.9% vs baseline 0.0% (z=121.9)"
       },
       "llm": {
         "detection_rate_pct": 100.0,
         "false_alarm_rate_pct": 0.0,
-        "cost_per_1m_usd": 1.15,
-        "throughput_rps": 19.1,
-        "sample_alert": "NYPD shows an abnormal spike in empty values for both descriptor and resolution_description at 81.5%, significantly exceeding the near-0% baseline."
+        "cost_per_1m_usd": 0.21,
+        "throughput_rps": 533.9,
+        "llm_calls": 2,
+        "llm_errors": 0,
+        "sample_alert": "An abnormal spike in empty values for resolution_description was detected in the NYPD agency, reaching 48.9% compared to a historical baseline of 0.0%.",
+        "seeds": 1,
+        "note": "seed-0 batch only (same batch as rule/stat seed0)"
       },
       "hybrid": {
+        "seeds": 5,
         "detection_rate_pct": 100.0,
+        "detection_min_pct": 100.0,
+        "detection_max_pct": 100.0,
         "false_alarm_rate_pct": 0.0,
+        "false_alarm_min_pct": 0.0,
+        "false_alarm_max_pct": 0.0,
         "cost_per_1m_usd": 0.0,
-        "throughput_rps": 137339.1,
-        "sample_alert": "[Tier 2 Stat/ML] Statistical null-rate spike (two-proportion z>4): NYPD: 84.8% vs baseline 0.0% (z=201.8)"
+        "throughput_rps": 113502.8,
+        "llm_calls": 0,
+        "llm_errors": 0,
+        "seed0": {
+          "detection_rate_pct": 100.0,
+          "false_alarm_rate_pct": 0.0,
+          "cost_per_1m_usd": 0.0,
+          "throughput_rps": 111126.5,
+          "llm_calls": 0,
+          "llm_errors": 0,
+          "sample_alert": "[Tier 2 Stat/ML] Statistical null-rate spike (two-proportion z>4): NYPD `resolution_description`: 48.9% vs baseline 0.0% (z=121.9)"
+        },
+        "sample_alert": "[Tier 2 Stat/ML] Statistical null-rate spike (two-proportion z>4): NYPD `resolution_description`: 48.9% vs baseline 0.0% (z=121.9)"
       }
     },
     "closed_before_created": {
       "granularity": "row",
       "hybrid_tier": "tier1_rule",
       "rule": {
+        "seeds": 5,
         "detection_rate_pct": 100.0,
+        "detection_min_pct": 100.0,
+        "detection_max_pct": 100.0,
         "false_alarm_rate_pct": 0.0,
+        "false_alarm_min_pct": 0.0,
+        "false_alarm_max_pct": 0.0,
         "cost_per_1m_usd": 0.0,
-        "throughput_rps": 219358.4,
+        "throughput_rps": 190159.1,
+        "llm_calls": 0,
+        "llm_errors": 0,
+        "seed0": {
+          "detection_rate_pct": 100.0,
+          "false_alarm_rate_pct": 0.0,
+          "cost_per_1m_usd": 0.0,
+          "throughput_rps": 158793.2,
+          "llm_calls": 0,
+          "llm_errors": 0,
+          "sample_alert": "Temporal invariant violation: 32 rows have `closed_date < created_date`."
+        },
         "sample_alert": "Temporal invariant violation: 32 rows have `closed_date < created_date`."
       },
       "statistical": {
+        "seeds": 5,
         "detection_rate_pct": 100.0,
+        "detection_min_pct": 100.0,
+        "detection_max_pct": 100.0,
         "false_alarm_rate_pct": 0.0,
+        "false_alarm_min_pct": 0.0,
+        "false_alarm_max_pct": 0.0,
         "cost_per_1m_usd": 0.0,
-        "throughput_rps": 152526.2,
-        "sample_alert": "Duration distribution anomaly: 32 rows have negative resolution duration (min=-3.0h)."
+        "throughput_rps": 154529.0,
+        "llm_calls": 0,
+        "llm_errors": 0,
+        "seed0": {
+          "detection_rate_pct": 100.0,
+          "false_alarm_rate_pct": 0.0,
+          "cost_per_1m_usd": 0.0,
+          "throughput_rps": 139445.7,
+          "llm_calls": 0,
+          "llm_errors": 0,
+          "sample_alert": "Duration distribution anomaly: 32 rows have negative resolution duration (min=-238.4h)."
+        },
+        "sample_alert": "Duration distribution anomaly: 32 rows have negative resolution duration (min=-238.4h)."
       },
       "llm": {
         "detection_rate_pct": 100.0,
         "false_alarm_rate_pct": 0.0,
-        "cost_per_1m_usd": 9.46,
-        "throughput_rps": 9.1,
-        "sample_alert": "Data quality check failed because closed_date is strictly earlier than created_date in rows 3, 9, and 18, indicating chronological inconsistencies in record tim"
+        "cost_per_1m_usd": 8.85,
+        "throughput_rps": 41.3,
+        "llm_calls": 20,
+        "llm_errors": 0,
+        "sample_alert": "Data quality check failed because row_ids 2 and 20 contain closed_dates that are strictly earlier than their respective created_dates, representing a temporal logical violation. | Data quality check f",
+        "seeds": 1,
+        "note": "seed-0 batch only (same batch as rule/stat seed0)"
       },
       "hybrid": {
+        "seeds": 5,
         "detection_rate_pct": 100.0,
+        "detection_min_pct": 100.0,
+        "detection_max_pct": 100.0,
         "false_alarm_rate_pct": 0.0,
+        "false_alarm_min_pct": 0.0,
+        "false_alarm_max_pct": 0.0,
         "cost_per_1m_usd": 0.0,
-        "throughput_rps": 215517.2,
+        "throughput_rps": 187040.2,
+        "llm_calls": 0,
+        "llm_errors": 0,
+        "seed0": {
+          "detection_rate_pct": 100.0,
+          "false_alarm_rate_pct": 0.0,
+          "cost_per_1m_usd": 0.0,
+          "throughput_rps": 177147.9,
+          "llm_calls": 0,
+          "llm_errors": 0,
+          "sample_alert": "[Tier 1 Rule] Temporal invariant violation: 32 rows have `closed_date < created_date`."
+        },
         "sample_alert": "[Tier 1 Rule] Temporal invariant violation: 32 rows have `closed_date < created_date`."
       }
     },
@@ -262,31 +685,83 @@
       "granularity": "row",
       "hybrid_tier": "tier1_rule",
       "rule": {
+        "seeds": 5,
         "detection_rate_pct": 100.0,
+        "detection_min_pct": 100.0,
+        "detection_max_pct": 100.0,
         "false_alarm_rate_pct": 0.0,
+        "false_alarm_min_pct": 0.0,
+        "false_alarm_max_pct": 0.0,
         "cost_per_1m_usd": 0.0,
-        "throughput_rps": 1065246.3,
+        "throughput_rps": 1143718.8,
+        "llm_calls": 0,
+        "llm_errors": 0,
+        "seed0": {
+          "detection_rate_pct": 100.0,
+          "false_alarm_rate_pct": 0.0,
+          "cost_per_1m_usd": 0.0,
+          "throughput_rps": 1120448.2,
+          "llm_calls": 0,
+          "llm_errors": 0,
+          "sample_alert": "ZIP-Borough lookup mismatch on 32 rows against NYC reference map."
+        },
         "sample_alert": "ZIP-Borough lookup mismatch on 32 rows against NYC reference map."
       },
       "statistical": {
+        "seeds": 5,
         "detection_rate_pct": 100.0,
+        "detection_min_pct": 100.0,
+        "detection_max_pct": 100.0,
         "false_alarm_rate_pct": 0.0,
+        "false_alarm_min_pct": 0.0,
+        "false_alarm_max_pct": 0.0,
         "cost_per_1m_usd": 0.0,
-        "throughput_rps": 1066666.7,
+        "throughput_rps": 1138608.8,
+        "llm_calls": 0,
+        "llm_errors": 0,
+        "seed0": {
+          "detection_rate_pct": 100.0,
+          "false_alarm_rate_pct": 0.0,
+          "cost_per_1m_usd": 0.0,
+          "throughput_rps": 1190476.2,
+          "llm_calls": 0,
+          "llm_errors": 0,
+          "sample_alert": "Conditional-probability anomaly P(borough|zip)<0.05 on 32 rows."
+        },
         "sample_alert": "Conditional-probability anomaly P(borough|zip)<0.05 on 32 rows."
       },
       "llm": {
         "detection_rate_pct": 100.0,
         "false_alarm_rate_pct": 0.0,
-        "cost_per_1m_usd": 6.36,
-        "throughput_rps": 7.9,
-        "sample_alert": "Row 8 contains a zip code starting with 104 (10472), which corresponds to the BRONX, but the stated borough is BROOKLYN. | Zip-borough mismatch detected in rows"
+        "cost_per_1m_usd": 5.22,
+        "throughput_rps": 44.3,
+        "llm_calls": 20,
+        "llm_errors": 0,
+        "sample_alert": "Row IDs 15 and 18 have incident_zip 11203 (which belongs to Brooklyn) but are incorrectly stated with the borough BRONX. | Discrepancies found between incident zip codes and stated boroughs for row ID",
+        "seeds": 1,
+        "note": "seed-0 batch only (same batch as rule/stat seed0)"
       },
       "hybrid": {
+        "seeds": 5,
         "detection_rate_pct": 100.0,
+        "detection_min_pct": 100.0,
+        "detection_max_pct": 100.0,
         "false_alarm_rate_pct": 0.0,
+        "false_alarm_min_pct": 0.0,
+        "false_alarm_max_pct": 0.0,
         "cost_per_1m_usd": 0.0,
-        "throughput_rps": 1106500.7,
+        "throughput_rps": 1156952.9,
+        "llm_calls": 0,
+        "llm_errors": 0,
+        "seed0": {
+          "detection_rate_pct": 100.0,
+          "false_alarm_rate_pct": 0.0,
+          "cost_per_1m_usd": 0.0,
+          "throughput_rps": 1190476.2,
+          "llm_calls": 0,
+          "llm_errors": 0,
+          "sample_alert": "[Tier 1 Rule] ZIP-Borough lookup mismatch on 32 rows against NYC reference map."
+        },
         "sample_alert": "[Tier 1 Rule] ZIP-Borough lookup mismatch on 32 rows against NYC reference map."
       }
     },
@@ -294,104 +769,262 @@
       "granularity": "row",
       "hybrid_tier": "tier2_stat",
       "rule": {
+        "seeds": 5,
         "detection_rate_pct": 100.0,
-        "false_alarm_rate_pct": 0.0,
+        "detection_min_pct": 100.0,
+        "detection_max_pct": 100.0,
+        "false_alarm_rate_pct": 0.65,
+        "false_alarm_min_pct": 0.25,
+        "false_alarm_max_pct": 1.0,
         "cost_per_1m_usd": 0.0,
-        "throughput_rps": 1029601.0,
-        "sample_alert": "Allowlist violation: 32 rows have a `descriptor` invalid for their `complaint_type`."
+        "throughput_rps": 1005698.5,
+        "llm_calls": 0,
+        "llm_errors": 0,
+        "seed0": {
+          "detection_rate_pct": 100.0,
+          "false_alarm_rate_pct": 0.75,
+          "cost_per_1m_usd": 0.0,
+          "throughput_rps": 1015228.4,
+          "llm_calls": 0,
+          "llm_errors": 0,
+          "sample_alert": "Allowlist violation: 34 rows have a `descriptor` invalid for their `complaint_type`."
+        },
+        "sample_alert": "Allowlist violation: 34 rows have a `descriptor` invalid for their `complaint_type`."
       },
       "statistical": {
+        "seeds": 5,
         "detection_rate_pct": 100.0,
-        "false_alarm_rate_pct": 0.0,
+        "detection_min_pct": 100.0,
+        "detection_max_pct": 100.0,
+        "false_alarm_rate_pct": 0.65,
+        "false_alarm_min_pct": 0.25,
+        "false_alarm_max_pct": 1.0,
         "cost_per_1m_usd": 0.0,
-        "throughput_rps": 914285.7,
-        "sample_alert": "PMI co-occurrence anomaly (PMI < -1.0 / unseen pair) on 32 rows."
+        "throughput_rps": 927250.2,
+        "llm_calls": 0,
+        "llm_errors": 0,
+        "seed0": {
+          "detection_rate_pct": 100.0,
+          "false_alarm_rate_pct": 0.75,
+          "cost_per_1m_usd": 0.0,
+          "throughput_rps": 860215.1,
+          "llm_calls": 0,
+          "llm_errors": 0,
+          "sample_alert": "PMI co-occurrence anomaly (PMI < -1.0 / unseen pair) on 34 rows."
+        },
+        "sample_alert": "PMI co-occurrence anomaly (PMI < -1.0 / unseen pair) on 34 rows."
       },
       "llm": {
-        "detection_rate_pct": 100.0,
+        "detection_rate_pct": 81.2,
         "false_alarm_rate_pct": 0.0,
-        "cost_per_1m_usd": 5.96,
-        "throughput_rps": 9.0,
-        "sample_alert": "Found semantically mismatched complaint types and descriptors. Row 10 pairs 'Noise - Commercial' with 'Blocked - Construction' and Row 15 pairs 'Noise - Vehicle"
+        "cost_per_1m_usd": 5.03,
+        "throughput_rps": 40.0,
+        "llm_calls": 20,
+        "llm_errors": 0,
+        "sample_alert": "Flagged rows contain semantic mismatches between the complaint_type and the descriptor. Row 5 pairs a residential noise complaint with an obstructing public use descriptor. Row 10 pairs a residential ",
+        "seeds": 1,
+        "note": "seed-0 batch only (same batch as rule/stat seed0)"
       },
       "hybrid": {
+        "seeds": 5,
         "detection_rate_pct": 100.0,
-        "false_alarm_rate_pct": 0.0,
+        "detection_min_pct": 100.0,
+        "detection_max_pct": 100.0,
+        "false_alarm_rate_pct": 0.65,
+        "false_alarm_min_pct": 0.25,
+        "false_alarm_max_pct": 1.0,
         "cost_per_1m_usd": 0.0,
-        "throughput_rps": 559440.6,
-        "sample_alert": "[Tier 2 Stat/ML] PMI co-occurrence anomaly (PMI < -1.0 / unseen pair) on 32 rows."
+        "throughput_rps": 782634.0,
+        "llm_calls": 0,
+        "llm_errors": 0,
+        "seed0": {
+          "detection_rate_pct": 100.0,
+          "false_alarm_rate_pct": 0.75,
+          "cost_per_1m_usd": 0.0,
+          "throughput_rps": 532268.8,
+          "llm_calls": 0,
+          "llm_errors": 0,
+          "sample_alert": "[Tier 2 Stat/ML] PMI co-occurrence anomaly (PMI < -1.0 / unseen pair) on 34 rows."
+        },
+        "sample_alert": "[Tier 2 Stat/ML] PMI co-occurrence anomaly (PMI < -1.0 / unseen pair) on 34 rows."
       }
     },
     "resolution_contradicts_status": {
       "granularity": "row",
       "hybrid_tier": "tier3_hybrid_llm",
       "rule": {
-        "detection_rate_pct": 100.0,
-        "false_alarm_rate_pct": 5.75,
+        "seeds": 5,
+        "detection_rate_pct": 20.0,
+        "detection_min_pct": 15.6,
+        "detection_max_pct": 25.0,
+        "false_alarm_rate_pct": 3.45,
+        "false_alarm_min_pct": 2.0,
+        "false_alarm_max_pct": 6.25,
         "cost_per_1m_usd": 0.0,
-        "throughput_rps": 179011.0,
-        "sample_alert": "Keyword rule flagged 54 rows where resolution text cues contradict `status`."
+        "throughput_rps": 148022.3,
+        "llm_calls": 0,
+        "llm_errors": 0,
+        "seed0": {
+          "detection_rate_pct": 25.0,
+          "false_alarm_rate_pct": 2.0,
+          "cost_per_1m_usd": 0.0,
+          "throughput_rps": 165255.1,
+          "llm_calls": 0,
+          "llm_errors": 0,
+          "sample_alert": "Keyword rule flagged 15 rows where resolution text cues contradict `status`."
+        },
+        "sample_alert": "Keyword rule flagged 15 rows where resolution text cues contradict `status`."
       },
       "statistical": {
-        "detection_rate_pct": 65.6,
-        "false_alarm_rate_pct": 7.75,
+        "seeds": 5,
+        "detection_rate_pct": 96.2,
+        "detection_min_pct": 81.2,
+        "detection_max_pct": 100.0,
+        "false_alarm_rate_pct": 7.3,
+        "false_alarm_min_pct": 6.5,
+        "false_alarm_max_pct": 8.25,
         "cost_per_1m_usd": 0.0,
-        "throughput_rps": 27920.3,
-        "sample_alert": "TF-IDF resolution-centroid distance (<0.12) flagged 46 potential status contradictions."
+        "throughput_rps": 26297.5,
+        "llm_calls": 0,
+        "llm_errors": 0,
+        "seed0": {
+          "detection_rate_pct": 81.2,
+          "false_alarm_rate_pct": 7.0,
+          "cost_per_1m_usd": 0.0,
+          "throughput_rps": 26441.0,
+          "llm_calls": 0,
+          "llm_errors": 0,
+          "sample_alert": "TF-IDF resolution-centroid distance (<0.12) flagged 51 potential status contradictions."
+        },
+        "sample_alert": "TF-IDF resolution-centroid distance (<0.12) flagged 51 potential status contradictions."
       },
       "llm": {
         "detection_rate_pct": 100.0,
-        "false_alarm_rate_pct": 5.0,
-        "cost_per_1m_usd": 7.9,
-        "throughput_rps": 9.4,
-        "sample_alert": "Row IDs 9 and 16 have a status of 'Closed', but their resolution descriptions explicitly state that the service requests are still open, awaiting assignment, or"
+        "false_alarm_rate_pct": 0.25,
+        "cost_per_1m_usd": 6.32,
+        "throughput_rps": 38.4,
+        "llm_calls": 20,
+        "llm_errors": 0,
+        "sample_alert": "Row IDs 3 and 28 have a status of 'Closed', but their resolution descriptions explicitly state that work has not been done yet ('awaiting an inspection date' and 'remains under investigation'), creati",
+        "seeds": 1,
+        "note": "seed-0 batch only (same batch as rule/stat seed0)"
       },
       "hybrid": {
-        "detection_rate_pct": 96.9,
-        "false_alarm_rate_pct": 0.5,
-        "cost_per_1m_usd": 1.36,
-        "throughput_rps": 36.5,
-        "sample_alert": "[Tier 2 Pre-filter -> Tier 3 LLM] Escalated 69/400 rows; confirmed 35 contradictions. Several rows have a 'Closed' status while their resolution descriptions ex"
+        "seeds": 5,
+        "detection_rate_pct": 96.3,
+        "detection_min_pct": 84.4,
+        "detection_max_pct": 100.0,
+        "false_alarm_rate_pct": 0.4,
+        "false_alarm_min_pct": 0.0,
+        "false_alarm_max_pct": 2.0,
+        "cost_per_1m_usd": 0.89,
+        "throughput_rps": 137.4,
+        "llm_calls": 15,
+        "llm_errors": 0,
+        "seed0": {
+          "detection_rate_pct": 100.0,
+          "false_alarm_rate_pct": 2.0,
+          "cost_per_1m_usd": 0.82,
+          "throughput_rps": 173.7,
+          "llm_calls": 3,
+          "llm_errors": 0,
+          "sample_alert": "[Tier 2 Pre-filter -> Tier 3 LLM] Escalated 51/400 rows; confirmed 33 contradictions. Multiple service requests are marked with a 'Closed' status, but their resolution descriptions explicitly state th"
+        },
+        "sample_alert": "[Tier 2 Pre-filter -> Tier 3 LLM] Escalated 51/400 rows; confirmed 33 contradictions. Multiple service requests are marked with a 'Closed' status, but their resolution descriptions explicitly state th"
       }
     },
     "pii_in_free_text": {
       "granularity": "row",
       "hybrid_tier": "tier3_hybrid_llm",
       "rule": {
-        "detection_rate_pct": 68.8,
-        "false_alarm_rate_pct": 0.0,
+        "seeds": 5,
+        "detection_rate_pct": 58.7,
+        "detection_min_pct": 53.1,
+        "detection_max_pct": 65.6,
+        "false_alarm_rate_pct": 0.05,
+        "false_alarm_min_pct": 0.0,
+        "false_alarm_max_pct": 0.25,
         "cost_per_1m_usd": 0.0,
-        "throughput_rps": 65003.7,
-        "sample_alert": "PII regex matched phone/email patterns in 22 rows (person names require NER/LLM)."
+        "throughput_rps": 76446.2,
+        "llm_calls": 0,
+        "llm_errors": 0,
+        "seed0": {
+          "detection_rate_pct": 59.4,
+          "false_alarm_rate_pct": 0.0,
+          "cost_per_1m_usd": 0.0,
+          "throughput_rps": 83620.8,
+          "llm_calls": 0,
+          "llm_errors": 0,
+          "sample_alert": "PII regex matched phone/email patterns in 19 rows (person names require NER/LLM)."
+        },
+        "sample_alert": "PII regex matched phone/email patterns in 19 rows (person names require NER/LLM)."
       },
       "statistical": {
-        "detection_rate_pct": 100.0,
-        "false_alarm_rate_pct": 21.25,
+        "seeds": 5,
+        "detection_rate_pct": 91.2,
+        "detection_min_pct": 87.5,
+        "detection_max_pct": 100.0,
+        "false_alarm_rate_pct": 30.2,
+        "false_alarm_min_pct": 18.75,
+        "false_alarm_max_pct": 51.25,
         "cost_per_1m_usd": 0.0,
-        "throughput_rps": 53810.5,
-        "sample_alert": "Token-shape & capitalized-bigram PII heuristic flagged 110 rows."
+        "throughput_rps": 56214.3,
+        "llm_calls": 0,
+        "llm_errors": 0,
+        "seed0": {
+          "detection_rate_pct": 87.5,
+          "false_alarm_rate_pct": 18.75,
+          "cost_per_1m_usd": 0.0,
+          "throughput_rps": 52267.1,
+          "llm_calls": 0,
+          "llm_errors": 0,
+          "sample_alert": "Token-shape & capitalized-bigram PII heuristic flagged 95 rows."
+        },
+        "sample_alert": "Token-shape & capitalized-bigram PII heuristic flagged 95 rows."
       },
       "llm": {
-        "detection_rate_pct": 100.0,
+        "detection_rate_pct": 81.2,
         "false_alarm_rate_pct": 0.0,
-        "cost_per_1m_usd": 8.22,
-        "throughput_rps": 9.7,
-        "sample_alert": "Rows 2, 5, 8, 14, and 16 contain PII in their resolution descriptions, specifically phone numbers, email addresses, and an individual person's name (David Kowal"
+        "cost_per_1m_usd": 6.74,
+        "throughput_rps": 28.2,
+        "llm_calls": 20,
+        "llm_errors": 0,
+        "sample_alert": "Row 10 contains a private phone number (929-442-4299) and Row 26 contains a private person's name (James Rossi) in the resolution_description field, violating the pii_in_free_text rule. | Rows 47 and ",
+        "seeds": 1,
+        "note": "seed-0 batch only (same batch as rule/stat seed0)"
       },
       "hybrid": {
-        "detection_rate_pct": 90.6,
-        "false_alarm_rate_pct": 0.0,
-        "cost_per_1m_usd": 2.04,
-        "throughput_rps": 34.9,
-        "sample_alert": "[Tier 1 Regex + Tier 3 LLM] Regex caught 22 phone/email rows + LLM verified 88 name candidates -> 7 confirmed. (escalated 88/400 rows to LLM)."
+        "seeds": 5,
+        "detection_rate_pct": 75.0,
+        "detection_min_pct": 68.8,
+        "detection_max_pct": 84.4,
+        "false_alarm_rate_pct": 0.05,
+        "false_alarm_min_pct": 0.0,
+        "false_alarm_max_pct": 0.25,
+        "cost_per_1m_usd": 2.42,
+        "throughput_rps": 81.7,
+        "llm_calls": 35,
+        "llm_errors": 0,
+        "seed0": {
+          "detection_rate_pct": 75.0,
+          "false_alarm_rate_pct": 0.0,
+          "cost_per_1m_usd": 1.48,
+          "throughput_rps": 140.3,
+          "llm_calls": 4,
+          "llm_errors": 0,
+          "sample_alert": "[Tier 1 Regex + Tier 3 LLM] Regex caught 19 phone/email rows + LLM verified 75 name candidates -> 5 confirmed. (escalated 75/400 rows to LLM)."
+        },
+        "sample_alert": "[Tier 1 Regex + Tier 3 LLM] Regex caught 19 phone/email rows + LLM verified 75 name candidates -> 5 confirmed. (escalated 75/400 rows to LLM)."
       }
     }
   },
   "end_to_end_hybrid": {
-    "avg_detection_rate_pct": 99.0,
-    "avg_false_alarm_rate_pct": 0.21,
-    "total_cost_per_1m_rows_usd": 3.4,
-    "llm_only_total_cost_per_1m_rows_usd": 84.61,
-    "cost_reduction_pct": 96.0
+    "avg_detection_rate_pct": 95.2,
+    "avg_false_alarm_rate_pct": 0.47,
+    "total_cost_per_1m_rows_usd": 3.31,
+    "llm_only_total_cost_per_1m_rows_usd": 80.3,
+    "cost_reduction_pct": 95.9,
+    "hybrid_llm_errors": 0,
+    "llm_only_errors": 0
   }
 }

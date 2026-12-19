@@ -127,12 +127,14 @@ def run_hybrid_detector(
         # Stage 2: Capitalized bigram pre-filter finds person-name candidates
         candidates = _select_person_name_candidates(df, flagged)
         cost = 0.0
+        calls = errors = 0
         llm_note = ""
         if candidates and use_llm:
             sub_df = df.loc[candidates]
-            llm_res = run_llm_detector(sub_df, "pii_in_free_text", baseline, batch_size=20)
+            llm_res = run_llm_detector(sub_df, "pii_in_free_text", baseline)
             flagged.update(llm_res.flagged_indices)
             cost += llm_res.cost_usd
+            calls, errors = llm_res.llm_calls, llm_res.llm_errors
             llm_note = f" + LLM verified {len(candidates)} name candidates -> {len(llm_res.flagged_indices)} confirmed."
         elapsed_ms = (time.perf_counter() - t0) * 1000.0
         return DetectorResult(
@@ -142,6 +144,8 @@ def run_hybrid_detector(
             flagged_indices=flagged,
             latency_ms=round(elapsed_ms, 2),
             cost_usd=cost,
+            llm_calls=calls,
+            llm_errors=errors,
             explanation=(
                 f"[Tier 1 Regex + Tier 3 LLM] Regex caught {len(rule_res.flagged_indices)} phone/email rows"
                 f"{llm_note} (escalated {len(candidates)}/{len(df)} rows to LLM)."
@@ -152,12 +156,14 @@ def run_hybrid_detector(
         candidates = _select_status_contradiction_candidates(df)
         flagged: set[int] = set()
         cost = 0.0
+        calls = errors = 0
         llm_expl = "No candidate contradictions triggered Tier-3 LLM."
         if candidates and use_llm:
             sub_df = df.loc[candidates]
-            llm_res = run_llm_detector(sub_df, "resolution_contradicts_status", baseline, batch_size=20)
+            llm_res = run_llm_detector(sub_df, "resolution_contradicts_status", baseline)
             flagged.update(llm_res.flagged_indices)
             cost += llm_res.cost_usd
+            calls, errors = llm_res.llm_calls, llm_res.llm_errors
             llm_expl = llm_res.explanation
         elif candidates and not use_llm:
             # Offline fallback uses rule cue check
@@ -172,6 +178,8 @@ def run_hybrid_detector(
             flagged_indices=flagged,
             latency_ms=round(elapsed_ms, 2),
             cost_usd=cost,
+            llm_calls=calls,
+            llm_errors=errors,
             explanation=(
                 f"[Tier 2 Pre-filter -> Tier 3 LLM] Escalated {len(candidates)}/{len(df)} rows; "
                 f"confirmed {len(flagged)} contradictions. {llm_expl}"

@@ -39,18 +39,33 @@ def main() -> None:
 
     print("\n=== 3. 12 Problem Types x 3 Detector Families + Hybrid Pipeline ===")
     bench = run_benchmark(live_llm=args.live_llm)
+    proto = bench["protocol"]
+    print(
+        f"Protocol: {proto['seeds']} seeds x {proto['batch_rows']}-row held-out batches, "
+        f"{proto['injection_rate'] * 100:.0f}% injection; baseline from {proto['baseline_period']}. "
+        "Rule/Stat/Hybrid = mean [min-max] detection over seeds / mean false alarms; LLM = seed-0 batch."
+    )
+
+    def fmt(m: dict) -> str:
+        if "detection_min_pct" in m:
+            return (
+                f"{m['detection_rate_pct']}% [{m['detection_min_pct']:.0f}-{m['detection_max_pct']:.0f}] / "
+                f"{m['false_alarm_rate_pct']}%"
+            )
+        return f"{m['detection_rate_pct']}% / {m['false_alarm_rate_pct']}%"
+
     rows = []
     for pt in PROBLEM_TYPES:
         d = bench["per_problem"][pt]
         rows.append(
             [
                 pt,
-                f"{d['rule']['detection_rate_pct']}% / {d['rule']['false_alarm_rate_pct']}%",
-                f"{d['statistical']['detection_rate_pct']}% / {d['statistical']['false_alarm_rate_pct']}%",
-                f"{d['llm']['detection_rate_pct']}% / {d['llm']['false_alarm_rate_pct']}%",
+                fmt(d["rule"]),
+                fmt(d["statistical"]),
+                fmt(d["llm"]) + (f" ({d['llm']['llm_errors']} err)" if d["llm"].get("llm_errors") else ""),
                 f"${d['llm']['cost_per_1m_usd']:.1f}",
                 d["hybrid_tier"],
-                f"{d['hybrid']['detection_rate_pct']}% / {d['hybrid']['false_alarm_rate_pct']}%",
+                fmt(d["hybrid"]),
                 f"${d['hybrid']['cost_per_1m_usd']:.2f}",
             ]
         )

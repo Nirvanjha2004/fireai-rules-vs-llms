@@ -1,86 +1,109 @@
 {
-  "renamed_or_dropped_column": {
-    "detection_rate_pct": 100.0,
-    "false_alarm_rate_pct": 0.0,
-    "cost_per_1m_usd": 0.0,
-    "throughput_rps": 19047619.0,
-    "sample_alert": "[Tier 1 Rule] Schema violation: missing required columns ['borough'] (unexpected: ['boro_name'])."
-  },
-  "column_type_change": {
-    "detection_rate_pct": 100.0,
-    "false_alarm_rate_pct": 0.0,
-    "cost_per_1m_usd": 0.0,
-    "throughput_rps": 284900.3,
-    "sample_alert": "[Tier 1 Rule] Type violation in `latitude`: 32 non-numeric values (e.g. ['forty_point_seven', 'N/A', '40.71N'])."
-  },
-  "date_format_switch": {
-    "detection_rate_pct": 100.0,
-    "false_alarm_rate_pct": 0.0,
-    "cost_per_1m_usd": 0.0,
-    "throughput_rps": 443704.9,
-    "sample_alert": "[Tier 1 Rule] Date format violation: 100 rows deviate from ISO-8601 (e.g. ['01/15/2023 12:52 AM', '01/15/2023 12:52 AM'])."
-  },
-  "lat_lon_swapped": {
-    "detection_rate_pct": 100.0,
-    "false_alarm_rate_pct": 0.0,
-    "cost_per_1m_usd": 0.0,
-    "throughput_rps": 795228.6,
-    "sample_alert": "[Tier 1 Rule] Coordinate bounds violation: 32 rows have negative latitude & positive longitude (swapped)."
-  },
-  "exact_duplicates": {
-    "detection_rate_pct": 100.0,
-    "false_alarm_rate_pct": 0.0,
-    "cost_per_1m_usd": 0.0,
-    "throughput_rps": 257266.5,
-    "sample_alert": "[Tier 1 Rule] Exact duplicate rows detected: 32 identical duplicate records."
-  },
-  "near_duplicates": {
-    "detection_rate_pct": 100.0,
-    "false_alarm_rate_pct": 2.0,
-    "cost_per_1m_usd": 0.0,
-    "throughput_rps": 3160.3,
-    "sample_alert": "[Tier 2 Stat/ML] TF-IDF cosine (>=0.90) + 10-min window + ~50m geo-proximity flagged 40 near-duplicate rows."
-  },
-  "null_spike_agency": {
-    "detection_rate_pct": 100.0,
-    "false_alarm_rate_pct": 0.0,
-    "cost_per_1m_usd": 0.0,
-    "throughput_rps": 137339.1,
-    "sample_alert": "[Tier 2 Stat/ML] Statistical null-rate spike (two-proportion z>4): NYPD: 84.8% vs baseline 0.0% (z=201.8)"
-  },
-  "closed_before_created": {
-    "detection_rate_pct": 100.0,
-    "false_alarm_rate_pct": 0.0,
-    "cost_per_1m_usd": 0.0,
-    "throughput_rps": 215517.2,
-    "sample_alert": "[Tier 1 Rule] Temporal invariant violation: 32 rows have `closed_date < created_date`."
-  },
-  "zip_borough_mismatch": {
-    "detection_rate_pct": 100.0,
-    "false_alarm_rate_pct": 0.0,
-    "cost_per_1m_usd": 0.0,
-    "throughput_rps": 1106500.7,
-    "sample_alert": "[Tier 1 Rule] ZIP-Borough lookup mismatch on 32 rows against NYC reference map."
-  },
-  "complaint_descriptor_mismatch": {
-    "detection_rate_pct": 100.0,
-    "false_alarm_rate_pct": 0.0,
-    "cost_per_1m_usd": 0.0,
-    "throughput_rps": 559440.6,
-    "sample_alert": "[Tier 2 Stat/ML] PMI co-occurrence anomaly (PMI < -1.0 / unseen pair) on 32 rows."
-  },
-  "resolution_contradicts_status": {
-    "detection_rate_pct": 96.9,
-    "false_alarm_rate_pct": 0.5,
-    "cost_per_1m_usd": 1.36,
-    "throughput_rps": 36.5,
-    "sample_alert": "[Tier 2 Pre-filter -> Tier 3 LLM] Escalated 69/400 rows; confirmed 35 contradictions. Several rows have a 'Closed' status while their resolution descriptions ex"
-  },
-  "pii_in_free_text": {
-    "detection_rate_pct": 90.6,
-    "false_alarm_rate_pct": 0.0,
-    "cost_per_1m_usd": 2.04,
-    "throughput_rps": 34.9,
-    "sample_alert": "[Tier 1 Regex + Tier 3 LLM] Regex caught 22 phone/email rows + LLM verified 88 name candidates -> 7 confirmed. (escalated 88/400 rows to LLM)."
+  "cache_version": "v2-temporal-holdout-5seed-diverse-injection",
+  "results": {
+    "renamed_or_dropped_column": {},
+    "column_type_change": {},
+    "date_format_switch": {},
+    "lat_lon_swapped": {},
+    "exact_duplicates": {},
+    "near_duplicates": {},
+    "null_spike_agency": {},
+    "closed_before_created": {},
+    "zip_borough_mismatch": {},
+    "complaint_descriptor_mismatch": {},
+    "resolution_contradicts_status": {
+      "0": {
+        "detection_rate_pct": 100.0,
+        "false_alarm_rate_pct": 2.0,
+        "cost_per_1m_usd": 0.82,
+        "throughput_rps": 173.7,
+        "llm_calls": 3,
+        "llm_errors": 0,
+        "sample_alert": "[Tier 2 Pre-filter -> Tier 3 LLM] Escalated 51/400 rows; confirmed 33 contradictions. Multiple service requests are marked with a 'Closed' status, but their resolution descriptions explicitly state th"
+      },
+      "1": {
+        "detection_rate_pct": 100.0,
+        "false_alarm_rate_pct": 0.0,
+        "cost_per_1m_usd": 0.87,
+        "throughput_rps": 159.0,
+        "llm_calls": 3,
+        "llm_errors": 0,
+        "sample_alert": "[Tier 2 Pre-filter -> Tier 3 LLM] Escalated 58/400 rows; confirmed 32 contradictions. Flagged rows have a status of 'Closed' but their resolution descriptions indicate that the work has not been done "
+      },
+      "2": {
+        "detection_rate_pct": 100.0,
+        "false_alarm_rate_pct": 0.0,
+        "cost_per_1m_usd": 0.76,
+        "throughput_rps": 153.0,
+        "llm_calls": 3,
+        "llm_errors": 0,
+        "sample_alert": "[Tier 2 Pre-filter -> Tier 3 LLM] Escalated 46/400 rows; confirmed 33 contradictions. Multiple service requests marked with a status of 'Closed' contain resolution descriptions explicitly stating that"
+      },
+      "3": {
+        "detection_rate_pct": 96.9,
+        "false_alarm_rate_pct": 0.0,
+        "cost_per_1m_usd": 0.94,
+        "throughput_rps": 179.9,
+        "llm_calls": 3,
+        "llm_errors": 0,
+        "sample_alert": "[Tier 2 Pre-filter -> Tier 3 LLM] Escalated 61/400 rows; confirmed 31 contradictions. Flagged rows have a 'Closed' status but the resolution description indicates that work is still pending, under inv"
+      },
+      "4": {
+        "detection_rate_pct": 84.4,
+        "false_alarm_rate_pct": 0.0,
+        "cost_per_1m_usd": 1.04,
+        "throughput_rps": 21.4,
+        "llm_calls": 3,
+        "llm_errors": 0,
+        "sample_alert": "[Tier 2 Pre-filter -> Tier 3 LLM] Escalated 57/400 rows; confirmed 43 contradictions. Several rows have a status of 'Closed' while their resolution descriptions explicitly state that the work is pendi"
+      }
+    },
+    "pii_in_free_text": {
+      "0": {
+        "detection_rate_pct": 75.0,
+        "false_alarm_rate_pct": 0.0,
+        "cost_per_1m_usd": 1.48,
+        "throughput_rps": 140.3,
+        "llm_calls": 4,
+        "llm_errors": 0,
+        "sample_alert": "[Tier 1 Regex + Tier 3 LLM] Regex caught 19 phone/email rows + LLM verified 75 name candidates -> 5 confirmed. (escalated 75/400 rows to LLM)."
+      },
+      "1": {
+        "detection_rate_pct": 84.4,
+        "false_alarm_rate_pct": 0.0,
+        "cost_per_1m_usd": 1.6,
+        "throughput_rps": 126.9,
+        "llm_calls": 4,
+        "llm_errors": 0,
+        "sample_alert": "[Tier 1 Regex + Tier 3 LLM] Regex caught 19 phone/email rows + LLM verified 80 name candidates -> 8 confirmed. (escalated 80/400 rows to LLM)."
+      },
+      "2": {
+        "detection_rate_pct": 71.9,
+        "false_alarm_rate_pct": 0.0,
+        "cost_per_1m_usd": 1.79,
+        "throughput_rps": 94.8,
+        "llm_calls": 6,
+        "llm_errors": 0,
+        "sample_alert": "[Tier 1 Regex + Tier 3 LLM] Regex caught 18 phone/email rows + LLM verified 86 name candidates -> 5 confirmed. (escalated 86/400 rows to LLM)."
+      },
+      "3": {
+        "detection_rate_pct": 68.8,
+        "false_alarm_rate_pct": 0.0,
+        "cost_per_1m_usd": 3.34,
+        "throughput_rps": 39.6,
+        "llm_calls": 10,
+        "llm_errors": 0,
+        "sample_alert": "[Tier 1 Regex + Tier 3 LLM] Regex caught 17 phone/email rows + LLM verified 163 name candidates -> 5 confirmed. (escalated 163/400 rows to LLM)."
+      },
+      "4": {
+        "detection_rate_pct": 75.0,
+        "false_alarm_rate_pct": 0.25,
+        "cost_per_1m_usd": 3.89,
+        "throughput_rps": 7.0,
+        "llm_calls": 11,
+        "llm_errors": 0,
+        "sample_alert": "[Tier 1 Regex + Tier 3 LLM] Regex caught 22 phone/email rows + LLM verified 194 name candidates -> 3 confirmed. (escalated 194/400 rows to LLM)."
+      }
+    }
   }
 }

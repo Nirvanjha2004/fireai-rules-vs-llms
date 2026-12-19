@@ -1,86 +1,113 @@
 {
-  "renamed_or_dropped_column": {
-    "detection_rate_pct": 100.0,
-    "false_alarm_rate_pct": 0.0,
-    "cost_per_1m_usd": 1.66,
-    "throughput_rps": 12.3,
-    "sample_alert": "The dataset schema is invalid. The required column 'borough' is missing and has been incorrectly renamed to 'boro_name'."
-  },
-  "column_type_change": {
-    "detection_rate_pct": 100.0,
-    "false_alarm_rate_pct": 0.0,
-    "cost_per_1m_usd": 8.13,
-    "throughput_rps": 12.8,
-    "sample_alert": "Data quality check failed because rows 4, 10, and 19 contain non-numeric text values ('forty_point_seven', 'N/A', and '40.71N') in the latitude column instead o"
-  },
-  "date_format_switch": {
-    "detection_rate_pct": 100.0,
-    "false_alarm_rate_pct": 0.0,
-    "cost_per_1m_usd": 6.95,
-    "throughput_rps": 10.0,
-    "sample_alert": "A format switch was detected in the created_date field starting at row_id 30. While rows 20-29 follow the expected ISO-8601 format (YYYY-MM-DDTHH:MM:SS.000), ro"
-  },
-  "lat_lon_swapped": {
-    "detection_rate_pct": 100.0,
-    "false_alarm_rate_pct": 0.0,
-    "cost_per_1m_usd": 8.35,
-    "throughput_rps": 13.6,
-    "sample_alert": "Row IDs 3, 11, and 13 have their latitude and longitude values swapped, showing negative longitude-range values in the latitude field and positive latitude-rang"
-  },
-  "exact_duplicates": {
-    "detection_rate_pct": 100.0,
-    "false_alarm_rate_pct": 0.0,
-    "cost_per_1m_usd": 12.11,
-    "throughput_rps": 14.1,
-    "sample_alert": "Exact duplicate rows were detected in the dataset. Row IDs 40, 41, 42, 43, 44, and 45 are later duplicates of row IDs 33, 24, 25, 8, 19, and 30 respectively."
-  },
-  "near_duplicates": {
-    "detection_rate_pct": 100.0,
-    "false_alarm_rate_pct": 0.0,
-    "cost_per_1m_usd": 8.36,
-    "throughput_rps": 45.5,
-    "sample_alert": "Identified multiple near-duplicate records occurring within approximately 10 minutes of an earlier complaint with the same agency, complaint type, zip code, and"
-  },
-  "null_spike_agency": {
-    "detection_rate_pct": 100.0,
-    "false_alarm_rate_pct": 0.0,
-    "cost_per_1m_usd": 1.15,
-    "throughput_rps": 19.1,
-    "sample_alert": "NYPD shows an abnormal spike in empty values for both descriptor and resolution_description at 81.5%, significantly exceeding the near-0% baseline."
-  },
-  "closed_before_created": {
-    "detection_rate_pct": 100.0,
-    "false_alarm_rate_pct": 0.0,
-    "cost_per_1m_usd": 9.46,
-    "throughput_rps": 9.1,
-    "sample_alert": "Data quality check failed because closed_date is strictly earlier than created_date in rows 3, 9, and 18, indicating chronological inconsistencies in record tim"
-  },
-  "zip_borough_mismatch": {
-    "detection_rate_pct": 100.0,
-    "false_alarm_rate_pct": 0.0,
-    "cost_per_1m_usd": 6.36,
-    "throughput_rps": 7.9,
-    "sample_alert": "Row 8 contains a zip code starting with 104 (10472), which corresponds to the BRONX, but the stated borough is BROOKLYN. | Zip-borough mismatch detected in rows"
-  },
-  "complaint_descriptor_mismatch": {
-    "detection_rate_pct": 100.0,
-    "false_alarm_rate_pct": 0.0,
-    "cost_per_1m_usd": 5.96,
-    "throughput_rps": 9.0,
-    "sample_alert": "Found semantically mismatched complaint types and descriptors. Row 10 pairs 'Noise - Commercial' with 'Blocked - Construction' and Row 15 pairs 'Noise - Vehicle"
-  },
-  "resolution_contradicts_status": {
-    "detection_rate_pct": 100.0,
-    "false_alarm_rate_pct": 5.0,
-    "cost_per_1m_usd": 7.9,
-    "throughput_rps": 9.4,
-    "sample_alert": "Row IDs 9 and 16 have a status of 'Closed', but their resolution descriptions explicitly state that the service requests are still open, awaiting assignment, or"
-  },
-  "pii_in_free_text": {
-    "detection_rate_pct": 100.0,
-    "false_alarm_rate_pct": 0.0,
-    "cost_per_1m_usd": 8.22,
-    "throughput_rps": 9.7,
-    "sample_alert": "Rows 2, 5, 8, 14, and 16 contain PII in their resolution descriptions, specifically phone numbers, email addresses, and an individual person's name (David Kowal"
+  "cache_version": "v2-temporal-holdout-5seed-diverse-injection",
+  "results": {
+    "renamed_or_dropped_column": {
+      "detection_rate_pct": 100.0,
+      "false_alarm_rate_pct": 0.0,
+      "cost_per_1m_usd": 0.15,
+      "throughput_rps": 507.5,
+      "llm_calls": 2,
+      "llm_errors": 0,
+      "sample_alert": "The dataset schema validation failed because the required column 'status' has been incorrectly capitalized as 'Status'."
+    },
+    "column_type_change": {
+      "detection_rate_pct": 100.0,
+      "false_alarm_rate_pct": 0.0,
+      "cost_per_1m_usd": 8.77,
+      "throughput_rps": 39.2,
+      "llm_calls": 20,
+      "llm_errors": 0,
+      "sample_alert": "Row IDs 10, 12, and 33 violate the column type validation check because their longitude values contain non-decimal string representations ('N/A' and 'unknown') instead of valid plain decimal numbers. "
+    },
+    "date_format_switch": {
+      "detection_rate_pct": 100.0,
+      "false_alarm_rate_pct": 0.0,
+      "cost_per_1m_usd": 5.84,
+      "throughput_rps": 44.5,
+      "llm_calls": 20,
+      "llm_errors": 0,
+      "sample_alert": "Rows 325 through 359 fail the date format check as they use a non-ISO-8601 string format (e.g., 'Oct 15 2023 00:48') instead of the required YYYY-MM-DDTHH:MM:SS.000 format. | All reviewed rows fail th"
+    },
+    "lat_lon_swapped": {
+      "detection_rate_pct": 100.0,
+      "false_alarm_rate_pct": 0.0,
+      "cost_per_1m_usd": 7.43,
+      "throughput_rps": 37.6,
+      "llm_calls": 20,
+      "llm_errors": 0,
+      "sample_alert": "Identified rows where latitude and longitude coordinates appear swapped, as the latitude values are negative (~-73 to -74) and longitude values are positive (~40), which violates expected NYC geograph"
+    },
+    "exact_duplicates": {
+      "detection_rate_pct": 100.0,
+      "false_alarm_rate_pct": 0.0,
+      "cost_per_1m_usd": 11.41,
+      "throughput_rps": 242.5,
+      "llm_calls": 2,
+      "llm_errors": 0,
+      "sample_alert": "Found 32 exact duplicate rows where both unique_key and all descriptive attributes match an earlier row_id in the dataset. The later rows with higher row_ids have been flagged."
+    },
+    "near_duplicates": {
+      "detection_rate_pct": 100.0,
+      "false_alarm_rate_pct": 0.75,
+      "cost_per_1m_usd": 14.33,
+      "throughput_rps": 88.0,
+      "llm_calls": 2,
+      "llm_errors": 0,
+      "sample_alert": "Multiple service requests (row_ids 400 through 431) are near-duplicates of earlier complaints filed within minutes by the same agency, complaint type, and incident zip code, exhibiting only trivial di"
+    },
+    "null_spike_agency": {
+      "detection_rate_pct": 100.0,
+      "false_alarm_rate_pct": 0.0,
+      "cost_per_1m_usd": 0.21,
+      "throughput_rps": 533.9,
+      "llm_calls": 2,
+      "llm_errors": 0,
+      "sample_alert": "An abnormal spike in empty values for resolution_description was detected in the NYPD agency, reaching 48.9% compared to a historical baseline of 0.0%."
+    },
+    "closed_before_created": {
+      "detection_rate_pct": 100.0,
+      "false_alarm_rate_pct": 0.0,
+      "cost_per_1m_usd": 8.85,
+      "throughput_rps": 41.3,
+      "llm_calls": 20,
+      "llm_errors": 0,
+      "sample_alert": "Data quality check failed because row_ids 2 and 20 contain closed_dates that are strictly earlier than their respective created_dates, representing a temporal logical violation. | Data quality check f"
+    },
+    "zip_borough_mismatch": {
+      "detection_rate_pct": 100.0,
+      "false_alarm_rate_pct": 0.0,
+      "cost_per_1m_usd": 5.22,
+      "throughput_rps": 44.3,
+      "llm_calls": 20,
+      "llm_errors": 0,
+      "sample_alert": "Row IDs 15 and 18 have incident_zip 11203 (which belongs to Brooklyn) but are incorrectly stated with the borough BRONX. | Discrepancies found between incident zip codes and stated boroughs for row ID"
+    },
+    "complaint_descriptor_mismatch": {
+      "detection_rate_pct": 81.2,
+      "false_alarm_rate_pct": 0.0,
+      "cost_per_1m_usd": 5.03,
+      "throughput_rps": 40.0,
+      "llm_calls": 20,
+      "llm_errors": 0,
+      "sample_alert": "Flagged rows contain semantic mismatches between the complaint_type and the descriptor. Row 5 pairs a residential noise complaint with an obstructing public use descriptor. Row 10 pairs a residential "
+    },
+    "resolution_contradicts_status": {
+      "detection_rate_pct": 100.0,
+      "false_alarm_rate_pct": 0.25,
+      "cost_per_1m_usd": 6.32,
+      "throughput_rps": 38.4,
+      "llm_calls": 20,
+      "llm_errors": 0,
+      "sample_alert": "Row IDs 3 and 28 have a status of 'Closed', but their resolution descriptions explicitly state that work has not been done yet ('awaiting an inspection date' and 'remains under investigation'), creati"
+    },
+    "pii_in_free_text": {
+      "detection_rate_pct": 81.2,
+      "false_alarm_rate_pct": 0.0,
+      "cost_per_1m_usd": 6.74,
+      "throughput_rps": 28.2,
+      "llm_calls": 20,
+      "llm_errors": 0,
+      "sample_alert": "Row 10 contains a private phone number (929-442-4299) and Row 26 contains a private person's name (James Rossi) in the resolution_description field, violating the pii_in_free_text rule. | Rows 47 and "
+    }
   }
 }

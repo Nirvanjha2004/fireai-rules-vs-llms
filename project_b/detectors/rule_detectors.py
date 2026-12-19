@@ -14,8 +14,12 @@ from project_b.detectors import DetectorResult
 ISO_DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?$")
 PHONE_RE = re.compile(r"\b(?:\+?1[-.\s]?)?\(?\d{3}\)?[-.\s]\d{3}[-.\s]\d{4}\b")
 EMAIL_RE = re.compile(r"\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b")
-OPEN_CUE_RE = re.compile(r"\b(still open|awaiting assignment|not yet been dispatched|remains open|unresolved)\b", re.I)
-CLOSED_CUE_RE = re.compile(r"\b(permanently closed|closed the case|violation corrected|issue resolved)\b", re.I)
+ZIP_RE = re.compile(r"^\d{5}$")
+# Generic lexicons (single words / two-word stems). They must not copy phrases from the injector's
+# text pools; tests/test_project_b.py::test_detectors_do_not_copy_injector_phrases enforces this.
+OPEN_CUE_RE = re.compile(r"\b(pending|awaiting|not yet|still open|remains open|unresolved|in progress)\b", re.I)
+CLOSED_CUE_RE = re.compile(r"\b(closed|resolved|completed?|corrected|fixed)\b", re.I)
+NULL_SPIKE_FIELDS = ["descriptor", "resolution_description"]
 
 
 def run_rule_detector(
@@ -35,14 +39,23 @@ def run_rule_detector(
             explanation = f"Schema violation: missing required columns {missing} (unexpected: {extra})."
 
     elif problem_type == "column_type_change":
-        if "latitude" in df.columns:
-            num = pd.to_numeric(df["latitude"], errors="coerce")
-            bad = (df["latitude"].astype(str).str.strip() != "") & num.isna()
-            flagged = set(df.index[bad].tolist())
-            if flagged:
-                batch_alert = True
-                sample = df.loc[sorted(flagged)[:3], "latitude"].tolist()
-                explanation = f"Type violation in `latitude`: {len(flagged)} non-numeric values (e.g. {sample})."
+        # Declared types: latitude/longitude are decimals, incident_zip is a 5-digit string.
+        notes = []
+        for col in ("latitude", "longitude", "incident_zip"):
+            if col not in df.columns:
+                continue
+            s = df[col].astype(str).str.strip()
+            if col == "incident_zip":
+                bad = (s != "") & ~s.str.match(ZIP_RE)
+            else:
+                bad = (s != "") & pd.to_numeric(s, errors="coerce").isna()
+            if bad.any():
+                idx = df.index[bad].tolist()
+                flagged.update(idx)
+                notes.append(f"`{col}`: {len(idx)} values not of declared type (e.g. {s[bad].head(3).tolist()})")
+        if flagged:
+            batch_alert = True
+            explanation = "Type violation — " + "; ".join(notes) + "."
 
     elif problem_type == "date_format_switch":
         if "created_date" in df.columns:
@@ -83,18 +96,22 @@ def run_rule_detector(
                 explanation = f"Exact composite-key duplicates: {len(flagged)} rows."
 
     elif problem_type == "null_spike_agency":
-        # Declarative hard threshold rule: flag if any agency has >50% nulls in descriptor/resolution
-        if "agency" in df.columns and "descriptor" in df.columns:
+        # Declarative hard threshold rule: flag if any agency has >50% empty values in a text field
+        if "agency" in df.columns:
+            notes = []
             for agency, grp in df.groupby("agency"):
-                if len(grp) >= 10:
-                    null_rate = float((grp["descriptor"].astype(str).str.strip() == "").mean())
-                    if null_rate > 0.50:
+                if len(grp) < 10:
+                    continue
+                for col in NULL_SPIKE_FIELDS:
+                    if col not in df.columns:
+                        continue
+                    empty = grp[col].astype(str).str.strip() == ""
+                    if float(empty.mean()) > 0.50:
                         batch_alert = True
-                        flagged.update(grp.index[grp["descriptor"].astype(str).str.strip() == ""].tolist())
-                        explanation = (
-                            f"Null threshold exceeded for agency `{agency}`: "
-                            f"{null_rate * 100:.1f}% empty `descriptor` (>50% rule)."
-                        )
+                        flagged.update(grp.index[empty].tolist())
+                        notes.append(f"`{agency}` {empty.mean() * 100:.1f}% empty `{col}`")
+            if notes:
+                explanation = "Null threshold (>50%) exceeded: " + "; ".join(notes) + "."
 
     elif problem_type == "closed_before_created":
         if "created_date" in df.columns and "closed_date" in df.columns:
@@ -136,7 +153,7 @@ def run_rule_detector(
                 text = str(res)
                 if st == "Closed" and OPEN_CUE_RE.search(text):
                     flagged.add(idx)
-                elif st in ("Open", "In Progress", "Pending") and CLOSED_CUE_RE.search(text):
+                elif st != "Closed" and CLOSED_CUE_RE.search(text):
                     flagged.add(idx)
             if flagged:
                 batch_alert = True

@@ -15,3 +15,5 @@ class DetectorResult:
     latency_ms: float = 0.0
     cost_usd: float = 0.0
     explanation: str = ""
+    llm_calls: int = 0
+    llm_errors: int = 0  # failed LLM calls (their rows were effectively not reviewed)

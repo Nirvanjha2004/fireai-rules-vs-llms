@@ -56,17 +56,23 @@ def run_stat_detector(
             explanation = f"Schema drift: column-set Jaccard similarity dropped to {jaccard:.2f} (<1.0)."
 
     elif problem_type == "column_type_change":
-        if "latitude" in df.columns:
-            # Character-level digit ratio anomaly: valid latitudes have >70% digits/dots/minus
-            vals = df["latitude"].astype(str).str.strip()
-            digit_ratios = vals.apply(
-                lambda s: sum(c.isdigit() or c in ".-" for c in s) / max(1, len(s)) if s else 1.0
-            )
-            bad = (vals != "") & (digit_ratios < 0.85)
-            flagged = set(df.index[bad].tolist())
-            if flagged:
-                batch_alert = True
-                explanation = f"Character-class anomaly in `latitude`: {len(flagged)} rows with low numeric-character ratio (<0.85)."
+        # Character-class profile per column: flag values whose character mask (digits->9,
+        # letters->A) is a minority pattern (<5%) within the batch for that column.
+        notes = []
+        for col in ("latitude", "longitude", "incident_zip"):
+            if col not in df.columns:
+                continue
+            vals = df[col].astype(str).str.strip()
+            masks = vals.apply(lambda s: re.sub(r"9+", "9", _char_mask(s)))
+            freq = masks.value_counts(normalize=True)
+            rare = set(freq[freq < 0.05].index)
+            bad = (vals != "") & masks.isin(rare)
+            if bad.any():
+                flagged.update(df.index[bad].tolist())
+                notes.append(f"`{col}`: {int(bad.sum())} rows with rare character pattern")
+        if flagged:
+            batch_alert = True
+            explanation = "Character-class distribution anomaly — " + "; ".join(notes) + "."
 
     elif problem_type == "date_format_switch":
         if "created_date" in df.columns:
@@ -159,21 +165,24 @@ def run_stat_detector(
 
     elif problem_type == "null_spike_agency":
         base_rates: dict[str, dict[str, float]] = baseline.get("agency_null_rates", {})
-        if "agency" in df.columns and "descriptor" in df.columns:
+        if "agency" in df.columns:
             alerts = []
             for agency, grp in df.groupby("agency"):
                 n_ag = len(grp)
                 if n_ag < 10:
                     continue
-                p_obs = float((grp["descriptor"].astype(str).str.strip() == "").mean())
-                p_base = float(base_rates.get(str(agency), {}).get("descriptor", 0.02))
-                se = math.sqrt(max(p_base * (1.0 - p_base), 0.005) / n_ag)
-                z = (p_obs - p_base) / se
-                if z > 4.0 and (p_obs - p_base) > 0.15:
-                    batch_alert = True
-                    null_idxs = grp.index[grp["descriptor"].astype(str).str.strip() == ""].tolist()
-                    flagged.update(null_idxs)
-                    alerts.append(f"{agency}: {p_obs*100:.1f}% vs baseline {p_base*100:.1f}% (z={z:.1f})")
+                for col in ("descriptor", "resolution_description"):
+                    if col not in df.columns:
+                        continue
+                    empty = grp[col].astype(str).str.strip() == ""
+                    p_obs = float(empty.mean())
+                    p_base = float(base_rates.get(str(agency), {}).get(col, 0.02))
+                    se = math.sqrt(max(p_base * (1.0 - p_base), 0.005) / n_ag)
+                    z = (p_obs - p_base) / se
+                    if z > 4.0 and (p_obs - p_base) > 0.15:
+                        batch_alert = True
+                        flagged.update(grp.index[empty].tolist())
+                        alerts.append(f"{agency} `{col}`: {p_obs*100:.1f}% vs baseline {p_base*100:.1f}% (z={z:.1f})")
             if alerts:
                 explanation = "Statistical null-rate spike (two-proportion z>4): " + "; ".join(alerts)
 

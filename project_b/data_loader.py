@@ -89,8 +89,58 @@ def load_raw_df() -> pd.DataFrame:
     return pd.read_csv(RAW_CSV_PATH, dtype=str, keep_default_na=False)
 
 
+REFERENCE_CUTOFF = "2023-10-01"
+
+
+def build_structural_clean(df: pd.DataFrame) -> pd.DataFrame:
+    """Structural invariants only (non-empty core fields, parseable coordinates & dates).
+
+    Deliberately does NOT apply the ZIP-majority or complaint/descriptor-pair filters: those are
+    exactly what the ZIP-borough and descriptor detectors check, so pre-filtering the evaluation
+    rows with them would make a 0% false-alarm rate true by construction.
+    """
+    clean = df.copy()
+    clean = clean[
+        (clean["unique_key"].str.strip() != "")
+        & (clean["created_date"].str.strip() != "")
+        & (clean["closed_date"].str.strip() != "")
+        & (clean["agency"].str.strip() != "")
+        & (clean["complaint_type"].str.strip() != "")
+        & (clean["descriptor"].str.strip() != "")
+        & (clean["incident_zip"].str.match(r"^\d{5}$"))
+        & (clean["borough"].isin(VALID_BOROUGHS))
+        & (clean["status"].isin(["Closed", "Open", "In Progress", "Assigned", "Pending"]))
+        & (clean["resolution_description"].str.strip() != "")
+    ].copy()
+    lat = pd.to_numeric(clean["latitude"], errors="coerce")
+    lon = pd.to_numeric(clean["longitude"], errors="coerce")
+    clean = clean[lat.between(40.47, 40.95) & lon.between(-74.28, -73.68)].copy()
+    c_dt = pd.to_datetime(clean["created_date"], errors="coerce")
+    cl_dt = pd.to_datetime(clean["closed_date"], errors="coerce")
+    clean = clean[c_dt.notna() & cl_dt.notna() & (cl_dt >= c_dt)].copy()
+    return clean.drop_duplicates(subset=["unique_key"]).reset_index(drop=True)
+
+
+def split_reference_and_eval(df: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """Temporal hold-out: baselines learn from Jan-Aug 2023, evaluation batches come from Oct-Nov 2023."""
+    created = pd.to_datetime(df["created_date"], errors="coerce")
+    ref = df[created < pd.Timestamp(REFERENCE_CUTOFF)].reset_index(drop=True)
+    ev = df[created >= pd.Timestamp(REFERENCE_CUTOFF)].reset_index(drop=True)
+    return ref, ev
+
+
+def load_eval_setup(write_baseline: bool = True) -> tuple[dict[str, Any], pd.DataFrame]:
+    """Return (baseline learned on reference period only, structurally-clean held-out eval pool)."""
+    raw = load_raw_df()
+    ref_raw, eval_raw = split_reference_and_eval(raw)
+    ref_clean = build_structural_clean(ref_raw)
+    baseline = compute_baseline_stats(ref_raw, ref_clean, write=write_baseline)
+    eval_pool = build_structural_clean(eval_raw)
+    return baseline, eval_pool
+
+
 def build_clean_dataset(df: pd.DataFrame) -> pd.DataFrame:
-    """Filter raw 2023 NYC 311 data down to strictly clean rows for controlled injection."""
+    """Strict filter used only for raw-data profiling (Task 1), not for detector evaluation."""
     clean = df.copy()
     # Keep rows with valid core fields
     clean = clean[
@@ -140,8 +190,10 @@ def build_clean_dataset(df: pd.DataFrame) -> pd.DataFrame:
     return clean
 
 
-def compute_baseline_stats(raw_df: pd.DataFrame, clean_df: pd.DataFrame) -> dict[str, Any]:
-    """Compute reference maps & statistical baselines from clean/historical data."""
+def compute_baseline_stats(
+    raw_df: pd.DataFrame, clean_df: pd.DataFrame, write: bool = True
+) -> dict[str, Any]:
+    """Compute reference maps & statistical baselines from clean/historical (reference) data."""
     # ZIP -> Borough lookup (majority borough per valid 5-digit ZIP)
     zip_to_borough: dict[str, str] = (
         clean_df.groupby("incident_zip")["borough"]
@@ -190,15 +242,16 @@ def compute_baseline_stats(raw_df: pd.DataFrame, clean_df: pd.DataFrame) -> dict
         "lat_std": round(float(lat_vals.std()), 6),
         "lon_mean": round(float(lon_vals.mean()), 6),
         "lon_std": round(float(lon_vals.std()), 6),
+        "reference_period": f"created_date < {REFERENCE_CUTOFF}",
     }
-    DATA_DIR.mkdir(parents=True, exist_ok=True)
-    BASELINE_JSON_PATH.write_text(json.dumps(stats, indent=2), encoding="utf-8")
+    if write:
+        DATA_DIR.mkdir(parents=True, exist_ok=True)
+        BASELINE_JSON_PATH.write_text(json.dumps(stats, indent=2), encoding="utf-8")
     return stats
 
 
 if __name__ == "__main__":
-    raw = fetch_nyc_311_2023()
-    clean = build_clean_dataset(raw)
-    stats = compute_baseline_stats(raw, clean)
-    print(f"Fetched {len(raw)} raw 2023 NYC 311 rows -> {len(clean)} clean baseline rows.")
+    fetch_nyc_311_2023()
+    stats, pool = load_eval_setup()
+    print(f"Baseline from {stats['clean_rows']} reference rows; {len(pool)} held-out eval rows.")
     print(f"ZIP->Borough entries: {len(stats['zip_to_borough'])} | Complaint types: {len(stats['allowed_descriptors'])}")

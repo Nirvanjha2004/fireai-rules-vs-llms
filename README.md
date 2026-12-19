@@ -20,4 +20,4 @@ cp .env.example .env  # Add GEMINI_API_KEY
 .venv/Scripts/python.exe run_all.py
 ```
 
-*(Runs all 682 pytest tests (622 Project A + 60 Project B) and prints every benchmark table for Project A and Project B from saved live snapshots. Pass `--live-llm` to re-execute all live Gemini API calls.)*
+*(Runs all 697 pytest tests (637 Project A + 60 Project B; the 6 official-calculator tax checks skip until those figures are recorded) and prints every benchmark table for Project A and Project B from saved live snapshots. Pass `--live-llm` to re-execute all live Gemini API calls.)*

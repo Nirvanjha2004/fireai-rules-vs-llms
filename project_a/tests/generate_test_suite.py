@@ -1,7 +1,7 @@
 """Generates the deterministic ground-truth test suites for Project A.
 
 Produces:
-- project_a/tests/cases_fy24_25.json (220 test cases, 35 cross-checked against ITD official calculator)
+- project_a/tests/cases_fy24_25.json (220 test cases; `verified_itd` marks cases chosen for official-calculator cross-checking — see itd_crosscheck.csv for recorded results)
 - project_a/tests/cases_fy25_26.json (80 test cases for Finance Act 2025 law-change evaluation)
 
 NOTE: the oracle below shares its algorithm with the hand-coded engine, so agreement with it is

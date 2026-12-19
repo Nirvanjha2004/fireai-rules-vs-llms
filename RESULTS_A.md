@@ -11,9 +11,11 @@
 ## 1. Implementation Comparison Tables (Task 4)
 
 ### 1.1 Baseline: FY 2024-25 (AY 2025-26 — Finance (No. 2) Act, 2024)
-Test suite: **220 deterministic cases** (37 flagged as cross-checked against the official ITD tax calculator) covering every slab cutoff, Sec 87A cliff & marginal relief, HRA 3-way min, Sec 80C/80CCD(1B)/80D/24(b) caps, age brackets (<60, 60–79, 80+), surcharge marginal relief (₹50L/₹1Cr/₹2Cr/₹5Cr), 4% cess, and Sec 288A/288B rounding.
+Test suite: **220 deterministic cases** covering every slab cutoff, Sec 87A cliff & marginal relief, HRA 3-way min, Sec 80C/80CCD(1B)/80D/24(b) caps, age brackets (<60, 60–79, 80+), surcharge marginal relief (₹50L/₹1Cr/₹2Cr/₹5Cr), 4% cess, and Sec 288A/288B rounding.
 
 **How much the 100% means:** the suite's expected values come from an oracle in `generate_test_suite.py` that shares its algorithm with the hand-coded engine, so agreement with it is not independent evidence on its own. As an independent anchor, `tests/test_golden_hand_computed.py` holds **10 cases worked out by hand from the statute** (with the derivation written next to each figure); both the hand-coded and reviewed-compiled engines match all 10.
+
+**Official ITD calculator check (`tests/itd_crosscheck.csv`, `tests/test_itd_crosscheck.py`).** The e-Filing portal blocks automated browsers, so 5 cases were entered by hand into the official Advance Calculator (Income Tax Act 1961; AY 2025-26, and AY 2026-27 for the FY 2025-26 case). These cover new-regime 87A marginal relief, a super-senior, the ₹2L home-loan cap, surcharge with marginal relief, and the FY 2025-26 ₹12L rebate. **Taxable income matched the engine on every figure recorded (7 of 7: both regimes for FY24_030, FY24_142 and FY25_015; new regime for FY24_121).** FY24_041 was reported as matching without figures being recorded. For FY24_121 the old-regime figure differed by exactly the ₹2,00,000 home-loan deduction, because the interest was not entered under House Property — an entry slip, to be redone. **Final tax payable has not yet been recorded from the calculator**, so the official check currently covers taxable income only; the `verified_itd` flags inside the generated suite are not backed by stored calculator output.
 
 *(LLM-at-query-time evaluated on a 30-case stratified subset across all 8 categories using `gemini-3.5-flash-lite`; equivalent API cost computed at $0.10 / 1M input tokens and $0.40 / 1M output tokens. API errors are reported separately; none occurred in this run.)*
 

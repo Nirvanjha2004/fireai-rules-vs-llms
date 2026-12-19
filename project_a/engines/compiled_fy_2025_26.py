@@ -1,11 +1,14 @@
 """Human-reviewed LLM-compiled rules for FY 2025-26 (AY 2026-27 — Finance Act, 2025).
 
 Derived from `compiled_fy_2025_26_raw.py` (generated once by Gemini 3.5 Flash-Lite).
-Human review against the 60-case FY 2025-26 test suite caught 2 silent bugs (raw scored 54/60):
+Raw module scores 64/80 on the FY 2025-26 suite; 3 silent bugs (the original 60-case suite exposed
+only the first two, as 6/60 failures):
   1. Dropped-zero typo in Indian underscore literals: Gemini wrote `5_00_00_00` (50L) instead of
      `5_00_00_000` (5Cr), causing every taxpayer > Rs 50L to be hit with the 37%/25% top surcharge!
   2. Surcharge marginal relief applied the *new* tier's surcharge rate at the threshold instead of
-     the *previous* tier's rate, silently eliminating marginal relief on all 6 surcharge cases.
+     the *previous* tier's rate, silently eliminating marginal relief on all 10 surcharge cases.
+  3. The Sec 80D self cap checked only `self_is_senior`, ignoring `age >= 60`, so every 60+ taxpayer
+     claiming 80D was over-taxed (6 cases). Not caught until cases with age >= 60 were added.
 """
 
 from __future__ import annotations

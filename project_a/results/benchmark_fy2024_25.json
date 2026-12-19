@@ -3,39 +3,63 @@
   "hand_coded": {
     "engine": "hand_coded",
     "cases_evaluated": 220,
+    "api_errors": 0,
+    "answered": 220,
     "rupee_exact": 220,
     "rupee_exact_pct": 100.0,
+    "rupee_exact_pct_answered": 100.0,
     "old_exact_pct": 100.0,
     "new_exact_pct": 100.0,
     "rec_exact_pct": 100.0,
-    "determinism_10x": "10/10",
-    "p50_latency_ms": 0.1067,
-    "p95_latency_ms": 0.1429,
+    "determinism_10x": "5/5 inputs identical across 10 runs",
+    "determinism_inputs": 5,
+    "determinism_inputs_consistent": 5,
+    "p50_latency_ms": 0.1055,
+    "p95_latency_ms": 0.176,
     "cost_per_1k_usd": 0.0,
     "clause_auditability_pct": 100.0,
+    "silent_failures": 0,
     "sample_failures": []
   },
   "llm_query": {
     "engine": "llm_query (2024-25)",
     "cases_evaluated": 30,
-    "api_errors": 3,
-    "rupee_exact": 12,
-    "rupee_exact_pct": 40.0,
-    "old_exact_pct": 46.67,
-    "new_exact_pct": 46.67,
-    "rec_exact_pct": 83.33,
-    "determinism_10x": "10/10",
-    "determinism_unique_outputs": 1,
-    "p50_latency_ms": 3570.3,
-    "p95_latency_ms": 4810.0,
-    "cost_per_1k_usd": 0.4128,
-    "clause_auditability_pct": 40.0,
+    "api_errors": 0,
+    "answered": 30,
+    "rupee_exact": 13,
+    "rupee_exact_pct": 43.33,
+    "rupee_exact_pct_answered": 43.33,
+    "old_exact_pct": 50.0,
+    "new_exact_pct": 50.0,
+    "rec_exact_pct": 96.67,
+    "determinism_10x": "2/3 inputs identical across 10 runs",
+    "determinism_inputs": 3,
+    "determinism_inputs_consistent": 2,
+    "determinism_detail": [
+      {
+        "modal_count": 10,
+        "unique_outputs": 1
+      },
+      {
+        "modal_count": 2,
+        "unique_outputs": 8
+      },
+      {
+        "modal_count": 10,
+        "unique_outputs": 1
+      }
+    ],
+    "p50_latency_ms": 2093.4,
+    "p95_latency_ms": 2454.0,
+    "cost_per_1k_usd": 0.4424,
+    "clause_auditability_pct": 33.33,
+    "silent_failures": 17,
     "sample_failures": [
       {
         "id": "FY24_061",
         "category": "slab_boundaries",
         "exp_old": 124800,
-        "got_old": 120900,
+        "got_old": 122200,
         "exp_new": 52000,
         "got_new": 62400
       },
@@ -43,30 +67,25 @@
         "id": "FY24_083",
         "category": "hra_exemption",
         "exp_old": 110760,
-        "got_old": 169000,
+        "got_old": 148200,
         "exp_new": 71500,
         "got_new": 70200
       },
       {
         "id": "FY24_109",
         "category": "deductions_and_caps",
-        "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+        "exp_old": 117000,
+        "got_old": 101400,
+        "exp_new": 71500,
+        "got_new": 81900
       },
       {
         "id": "FY24_142",
         "category": "surcharge_marginal_relief",
         "exp_old": 1417000,
-        "got_old": 1595880,
+        "got_old": 1627440,
         "exp_new": 1263600,
-        "got_new": 1621620
-      },
-      {
-        "id": "FY24_181",
-        "category": "rounding_288a_288b",
-        "exp_old": 23400,
-        "got_old": 23400,
-        "exp_new": 0,
-        "got_new": 11700
+        "got_new": 1613040
       },
       {
         "id": "FY24_041",
@@ -80,7 +99,7 @@
         "id": "FY24_065",
         "category": "slab_boundaries",
         "exp_old": 187200,
-        "got_old": 195000,
+        "got_old": 191100,
         "exp_new": 83200,
         "got_new": 93600
       },
@@ -88,41 +107,41 @@
         "id": "FY24_086",
         "category": "hra_exemption",
         "exp_old": 85800,
-        "got_old": 169000,
+        "got_old": 92040,
         "exp_new": 71500,
-        "got_new": 80600
+        "got_new": 81900
       },
       {
         "id": "FY24_115",
         "category": "deductions_and_caps",
         "exp_old": 234000,
-        "got_old": 221520,
+        "got_old": 231400,
         "exp_new": 130000,
-        "got_new": 132600
+        "got_new": 137800
       },
       {
         "id": "FY24_154",
         "category": "surcharge_marginal_relief",
         "exp_old": 3269500,
-        "got_old": 3544940,
+        "got_old": 3588000,
         "exp_new": 3103360,
-        "got_new": 3390660
+        "got_new": 3274050
       },
       {
         "id": "FY24_206",
         "category": "mixed_salaried_profiles",
         "exp_old": 193960,
-        "got_old": 189800,
+        "got_old": 188240,
         "exp_new": 135200,
-        "got_new": 140400
+        "got_new": 132600
       },
       {
         "id": "FY24_030",
         "category": "age_brackets",
         "exp_old": 104000,
-        "got_old": 78000,
+        "got_old": 104000,
         "exp_new": 49400,
-        "got_new": 49400
+        "got_new": 59800
       },
       {
         "id": "FY24_047",
@@ -130,7 +149,7 @@
         "exp_old": 64420,
         "got_old": 64420,
         "exp_new": 23110,
-        "got_new": 26000
+        "got_new": 28310
       },
       {
         "id": "FY24_070",
@@ -138,28 +157,61 @@
         "exp_old": 280800,
         "got_old": 288600,
         "exp_new": 145600,
-        "got_new": 156000
+        "got_new": 145600
       },
       {
         "id": "FY24_087",
         "category": "hra_exemption",
-        "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+        "exp_old": 98280,
+        "got_old": 169000,
+        "exp_new": 71500,
+        "got_new": 81900
+      },
+      {
+        "id": "FY24_121",
+        "category": "deductions_and_caps",
+        "exp_old": 195000,
+        "got_old": 210600,
+        "exp_new": 130000,
+        "got_new": 148200
+      },
+      {
+        "id": "FY24_163",
+        "category": "surcharge_marginal_relief",
+        "exp_old": 7419750,
+        "got_old": 7868260,
+        "exp_new": 7247240,
+        "got_new": 7770750
+      },
+      {
+        "id": "FY24_211",
+        "category": "mixed_salaried_profiles",
+        "exp_old": 386570,
+        "got_old": 454690,
+        "exp_new": 403000,
+        "got_new": 413400
       }
     ]
   },
   "llm_compiled_raw": {
     "engine": "llm_compiled_raw",
     "cases_evaluated": 220,
+    "api_errors": 0,
+    "answered": 220,
     "rupee_exact": 180,
     "rupee_exact_pct": 81.82,
+    "rupee_exact_pct_answered": 81.82,
     "old_exact_pct": 82.73,
     "new_exact_pct": 90.0,
     "rec_exact_pct": 95.91,
-    "determinism_10x": "10/10",
-    "p50_latency_ms": 0.0738,
-    "p95_latency_ms": 0.1206,
+    "determinism_10x": "5/5 inputs identical across 10 runs",
+    "determinism_inputs": 5,
+    "determinism_inputs_consistent": 5,
+    "p50_latency_ms": 0.0721,
+    "p95_latency_ms": 0.1099,
     "cost_per_1k_usd": 0.0,
     "clause_auditability_pct": 100.0,
+    "silent_failures": 40,
     "sample_failures": [
       {
         "id": "FY24_019",
@@ -240,22 +292,148 @@
         "got_old": 2977000,
         "exp_new": 3103360,
         "got_new": 2823600
+      },
+      {
+        "id": "FY24_155",
+        "category": "surcharge_marginal_relief",
+        "exp_old": 3373500,
+        "got_old": 3081000,
+        "exp_new": 3207360,
+        "got_new": 2927600
+      },
+      {
+        "id": "FY24_156",
+        "category": "surcharge_marginal_relief",
+        "exp_old": 3453450,
+        "got_old": 3185000,
+        "exp_new": 3297970,
+        "got_new": 3031600
+      },
+      {
+        "id": "FY24_157",
+        "category": "surcharge_marginal_relief",
+        "exp_old": 3525210,
+        "got_old": 3393000,
+        "exp_new": 3369730,
+        "got_new": 3239600
+      },
+      {
+        "id": "FY24_160",
+        "category": "surcharge_marginal_relief",
+        "exp_old": 6977750,
+        "got_old": 6071000,
+        "exp_new": 6805240,
+        "got_new": 6805240
+      },
+      {
+        "id": "FY24_161",
+        "category": "surcharge_marginal_relief",
+        "exp_old": 6977760,
+        "got_old": 6071010,
+        "exp_new": 6805250,
+        "got_new": 5917610
+      },
+      {
+        "id": "FY24_162",
+        "category": "surcharge_marginal_relief",
+        "exp_old": 7003750,
+        "got_old": 6097000,
+        "exp_new": 6831240,
+        "got_new": 5943600
+      },
+      {
+        "id": "FY24_163",
+        "category": "surcharge_marginal_relief",
+        "exp_old": 7419750,
+        "got_old": 6513000,
+        "exp_new": 7247240,
+        "got_new": 6359600
+      },
+      {
+        "id": "FY24_164",
+        "category": "surcharge_marginal_relief",
+        "exp_old": 7926750,
+        "got_old": 7033000,
+        "exp_new": 7757750,
+        "got_new": 6879600
+      },
+      {
+        "id": "FY24_165",
+        "category": "surcharge_marginal_relief",
+        "exp_old": 8316750,
+        "got_old": 8073000,
+        "exp_new": 8147750,
+        "got_new": 7919600
+      },
+      {
+        "id": "FY24_168",
+        "category": "surcharge_marginal_relief",
+        "exp_old": 19256260,
+        "got_old": 15405010,
+        "exp_new": 19087250,
+        "got_new": 19087250
+      },
+      {
+        "id": "FY24_169",
+        "category": "surcharge_marginal_relief",
+        "exp_old": 19282250,
+        "got_old": 15431000,
+        "exp_new": 19097000,
+        "got_new": 19097000
+      },
+      {
+        "id": "FY24_170",
+        "category": "surcharge_marginal_relief",
+        "exp_old": 19282260,
+        "got_old": 15431010,
+        "exp_new": 19097000,
+        "got_new": 15277610
+      },
+      {
+        "id": "FY24_171",
+        "category": "surcharge_marginal_relief",
+        "exp_old": 19308250,
+        "got_old": 15457000,
+        "exp_new": 19106750,
+        "got_new": 15303600
+      },
+      {
+        "id": "FY24_172",
+        "category": "surcharge_marginal_relief",
+        "exp_old": 19724250,
+        "got_old": 15873000,
+        "exp_new": 19262750,
+        "got_new": 15719600
+      },
+      {
+        "id": "FY24_173",
+        "category": "surcharge_marginal_relief",
+        "exp_old": 20244250,
+        "got_old": 16393000,
+        "exp_new": 19457750,
+        "got_new": 16239600
       }
     ]
   },
   "llm_compiled_reviewed": {
     "engine": "llm_compiled_reviewed",
     "cases_evaluated": 220,
+    "api_errors": 0,
+    "answered": 220,
     "rupee_exact": 220,
     "rupee_exact_pct": 100.0,
+    "rupee_exact_pct_answered": 100.0,
     "old_exact_pct": 100.0,
     "new_exact_pct": 100.0,
     "rec_exact_pct": 100.0,
-    "determinism_10x": "10/10",
-    "p50_latency_ms": 0.0605,
-    "p95_latency_ms": 0.0875,
+    "determinism_10x": "5/5 inputs identical across 10 runs",
+    "determinism_inputs": 5,
+    "determinism_inputs_consistent": 5,
+    "p50_latency_ms": 0.0592,
+    "p95_latency_ms": 0.1429,
     "cost_per_1k_usd": 0.0,
     "clause_auditability_pct": 100.0,
+    "silent_failures": 0,
     "sample_failures": []
   }
 }

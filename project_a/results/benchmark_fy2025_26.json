@@ -2,34 +2,58 @@
   "financial_year": "2025-26",
   "hand_coded": {
     "engine": "hand_coded",
-    "cases_evaluated": 60,
-    "rupee_exact": 60,
+    "cases_evaluated": 80,
+    "api_errors": 0,
+    "answered": 80,
+    "rupee_exact": 80,
     "rupee_exact_pct": 100.0,
+    "rupee_exact_pct_answered": 100.0,
     "old_exact_pct": 100.0,
     "new_exact_pct": 100.0,
     "rec_exact_pct": 100.0,
-    "determinism_10x": "10/10",
-    "p50_latency_ms": 0.1375,
-    "p95_latency_ms": 0.3535,
+    "determinism_10x": "5/5 inputs identical across 10 runs",
+    "determinism_inputs": 5,
+    "determinism_inputs_consistent": 5,
+    "p50_latency_ms": 0.1154,
+    "p95_latency_ms": 0.175,
     "cost_per_1k_usd": 0.0,
     "clause_auditability_pct": 100.0,
+    "silent_failures": 0,
     "sample_failures": []
   },
   "llm_query": {
     "engine": "llm_query (2025-26)",
     "cases_evaluated": 20,
-    "api_errors": 1,
-    "rupee_exact": 3,
-    "rupee_exact_pct": 15.0,
-    "old_exact_pct": 15.0,
-    "new_exact_pct": 25.0,
+    "api_errors": 0,
+    "answered": 20,
+    "rupee_exact": 0,
+    "rupee_exact_pct": 0.0,
+    "rupee_exact_pct_answered": 0.0,
+    "old_exact_pct": 0.0,
+    "new_exact_pct": 20.0,
     "rec_exact_pct": 95.0,
-    "determinism_10x": "4/10",
-    "determinism_unique_outputs": 4,
-    "p50_latency_ms": 2428.6,
-    "p95_latency_ms": 3724.5,
-    "cost_per_1k_usd": 0.4102,
-    "clause_auditability_pct": 15.0,
+    "determinism_10x": "0/3 inputs identical across 10 runs",
+    "determinism_inputs": 3,
+    "determinism_inputs_consistent": 0,
+    "determinism_detail": [
+      {
+        "modal_count": 5,
+        "unique_outputs": 4
+      },
+      {
+        "modal_count": 1,
+        "unique_outputs": 10
+      },
+      {
+        "modal_count": 7,
+        "unique_outputs": 4
+      }
+    ],
+    "p50_latency_ms": 1914.8,
+    "p95_latency_ms": 2715.0,
+    "cost_per_1k_usd": 0.4548,
+    "clause_auditability_pct": 10.0,
+    "silent_failures": 20,
     "sample_failures": [
       {
         "id": "FY25_010",
@@ -48,6 +72,30 @@
         "got_new": 0
       },
       {
+        "id": "FY25_061",
+        "category": "fy25_26_age_and_80d",
+        "exp_old": 70200,
+        "got_old": 65000,
+        "exp_new": 0,
+        "got_new": 33800
+      },
+      {
+        "id": "FY25_072",
+        "category": "fy25_26_hra",
+        "exp_old": 110760,
+        "got_old": 94120,
+        "exp_new": 0,
+        "got_new": 0
+      },
+      {
+        "id": "FY25_077",
+        "category": "fy25_26_senior_surcharge",
+        "exp_old": 1404000,
+        "got_old": 1833000,
+        "exp_new": 1149200,
+        "got_new": 1803750
+      },
+      {
         "id": "FY25_015",
         "category": "fy25_26_new_regime",
         "exp_old": 190320,
@@ -59,25 +107,73 @@
         "id": "FY25_049",
         "category": "fy25_26_crossover",
         "exp_old": 126980,
-        "got_old": 107850,
+        "got_old": 102650,
         "exp_new": 150800,
-        "got_new": 206700
+        "got_new": 217100
+      },
+      {
+        "id": "FY25_062",
+        "category": "fy25_26_age_and_80d",
+        "exp_old": 62400,
+        "got_old": 46800,
+        "exp_new": 0,
+        "got_new": 33800
+      },
+      {
+        "id": "FY25_073",
+        "category": "fy25_26_hra",
+        "exp_old": 98280,
+        "got_old": 169000,
+        "exp_new": 0,
+        "got_new": 0
+      },
+      {
+        "id": "FY25_078",
+        "category": "fy25_26_senior_surcharge",
+        "exp_old": 3255200,
+        "got_old": 4274400,
+        "exp_new": 2977520,
+        "got_new": 3818750
       },
       {
         "id": "FY25_020",
         "category": "fy25_26_new_regime",
         "exp_old": 209220,
-        "got_old": 222220,
+        "got_old": 219620,
         "exp_new": 73400,
-        "got_new": 104610
+        "got_new": 73840
       },
       {
         "id": "FY25_052",
         "category": "fy25_26_crossover",
         "exp_old": 288910,
-        "got_old": 258960,
+        "got_old": 333840,
         "exp_new": 292500,
-        "got_new": 341900
+        "got_new": 288600
+      },
+      {
+        "id": "FY25_063",
+        "category": "fy25_26_age_and_80d",
+        "exp_old": 192400,
+        "got_old": 202800,
+        "exp_new": 97500,
+        "got_new": 149500
+      },
+      {
+        "id": "FY25_074",
+        "category": "fy25_26_hra",
+        "exp_old": 229320,
+        "got_old": 335400,
+        "exp_new": 150800,
+        "got_new": 185900
+      },
+      {
+        "id": "FY25_079",
+        "category": "fy25_26_senior_surcharge",
+        "exp_old": 7416760,
+        "got_old": 7238810,
+        "exp_new": 7115680,
+        "got_new": 6852750
       },
       {
         "id": "FY25_021",
@@ -85,87 +181,61 @@
         "exp_old": 209220,
         "got_old": 222220,
         "exp_new": 73410,
-        "got_new": 94210
+        "got_new": 89010
       },
       {
         "id": "FY25_056",
         "category": "fy25_26_crossover",
         "exp_old": 504820,
-        "got_old": 617190,
+        "got_old": 678580,
         "exp_new": 538200,
-        "got_new": 820820
+        "got_new": 866580
       },
       {
-        "id": "FY25_027",
-        "category": "fy25_26_new_regime",
-        "exp_old": 312000,
-        "got_old": 335400,
-        "exp_new": 124800,
-        "got_new": 145600
+        "id": "FY25_064",
+        "category": "fy25_26_age_and_80d",
+        "exp_old": 179920,
+        "got_old": 185120,
+        "exp_new": 97500,
+        "got_new": 118300
       },
       {
-        "id": "FY25_047",
-        "category": "fy25_26_crossover",
-        "exp_old": 51690,
-        "got_old": 38480,
-        "exp_new": 81900,
-        "got_new": 97500
+        "id": "FY25_075",
+        "category": "fy25_26_hra",
+        "exp_old": 388440,
+        "got_old": 609180,
+        "exp_new": 292500,
+        "got_new": 335400
       },
       {
-        "id": "FY25_035",
-        "category": "fy25_26_new_regime",
-        "exp_old": 561600,
-        "got_old": 639860,
-        "exp_new": 312000,
-        "got_new": 366080
-      },
-      {
-        "id": "FY25_048",
-        "category": "fy25_26_crossover",
-        "exp_old": 87670,
-        "got_old": 107640,
-        "exp_new": 113100,
-        "got_new": 175500
-      },
-      {
-        "id": "FY25_041",
-        "category": "fy25_26_new_regime",
-        "exp_old": 1417000,
-        "got_old": 1627340,
-        "exp_new": 1149200,
-        "got_new": 1472900
-      },
-      {
-        "id": "FY25_050",
-        "category": "fy25_26_crossover",
-        "exp_old": 180960,
-        "got_old": 163800,
-        "exp_new": 192400,
-        "got_new": 258700
-      },
-      {
-        "id": "FY25_051",
-        "category": "fy25_26_crossover",
-        "exp_old": 234940,
-        "got_old": 210810,
-        "exp_new": 240500,
-        "got_new": 357500
+        "id": "FY25_080",
+        "category": "fy25_26_senior_surcharge",
+        "exp_old": 20241000,
+        "got_old": 19870500,
+        "exp_new": 19314750,
+        "got_new": 19821750
       }
     ]
   },
   "llm_compiled_raw": {
     "engine": "llm_compiled_raw",
-    "cases_evaluated": 60,
-    "rupee_exact": 54,
-    "rupee_exact_pct": 90.0,
-    "old_exact_pct": 90.0,
-    "new_exact_pct": 93.33,
+    "cases_evaluated": 80,
+    "api_errors": 0,
+    "answered": 80,
+    "rupee_exact": 64,
+    "rupee_exact_pct": 80.0,
+    "rupee_exact_pct_answered": 80.0,
+    "old_exact_pct": 80.0,
+    "new_exact_pct": 91.25,
     "rec_exact_pct": 100.0,
-    "determinism_10x": "10/10",
-    "p50_latency_ms": 0.0598,
-    "p95_latency_ms": 0.1375,
+    "determinism_10x": "5/5 inputs identical across 10 runs",
+    "determinism_inputs": 5,
+    "determinism_inputs_consistent": 5,
+    "p50_latency_ms": 0.0588,
+    "p95_latency_ms": 0.1018,
     "cost_per_1k_usd": 0.0,
     "clause_auditability_pct": 100.0,
+    "silent_failures": 16,
     "sample_failures": [
       {
         "id": "FY25_040",
@@ -214,22 +284,108 @@
         "got_old": 21510920,
         "exp_new": 19314750,
         "got_new": 19314750
+      },
+      {
+        "id": "FY25_062",
+        "category": "fy25_26_age_and_80d",
+        "exp_old": 62400,
+        "got_old": 67600,
+        "exp_new": 0,
+        "got_new": 0
+      },
+      {
+        "id": "FY25_063",
+        "category": "fy25_26_age_and_80d",
+        "exp_old": 192400,
+        "got_old": 200200,
+        "exp_new": 97500,
+        "got_new": 97500
+      },
+      {
+        "id": "FY25_064",
+        "category": "fy25_26_age_and_80d",
+        "exp_old": 179920,
+        "got_old": 187720,
+        "exp_new": 97500,
+        "got_new": 97500
+      },
+      {
+        "id": "FY25_065",
+        "category": "fy25_26_age_and_80d",
+        "exp_old": 169520,
+        "got_old": 177320,
+        "exp_new": 97500,
+        "got_new": 97500
+      },
+      {
+        "id": "FY25_066",
+        "category": "fy25_26_age_and_80d",
+        "exp_old": 481520,
+        "got_old": 489320,
+        "exp_new": 319800,
+        "got_new": 319800
+      },
+      {
+        "id": "FY25_070",
+        "category": "fy25_26_age_and_80d",
+        "exp_old": 115960,
+        "got_old": 117520,
+        "exp_new": 0,
+        "got_new": 0
+      },
+      {
+        "id": "FY25_077",
+        "category": "fy25_26_senior_surcharge",
+        "exp_old": 1404000,
+        "got_old": 1553500,
+        "exp_new": 1149200,
+        "got_new": 1261520
+      },
+      {
+        "id": "FY25_078",
+        "category": "fy25_26_senior_surcharge",
+        "exp_old": 3255200,
+        "got_old": 3415750,
+        "exp_new": 2977520,
+        "got_new": 3111680
+      },
+      {
+        "id": "FY25_079",
+        "category": "fy25_26_senior_surcharge",
+        "exp_old": 7416760,
+        "got_old": 8024250,
+        "exp_new": 7115680,
+        "got_new": 7419750
+      },
+      {
+        "id": "FY25_080",
+        "category": "fy25_26_senior_surcharge",
+        "exp_old": 20241000,
+        "got_old": 21507360,
+        "exp_new": 19314750,
+        "got_new": 19314750
       }
     ]
   },
   "llm_compiled_reviewed": {
     "engine": "llm_compiled_reviewed",
-    "cases_evaluated": 60,
-    "rupee_exact": 60,
+    "cases_evaluated": 80,
+    "api_errors": 0,
+    "answered": 80,
+    "rupee_exact": 80,
     "rupee_exact_pct": 100.0,
+    "rupee_exact_pct_answered": 100.0,
     "old_exact_pct": 100.0,
     "new_exact_pct": 100.0,
     "rec_exact_pct": 100.0,
-    "determinism_10x": "10/10",
-    "p50_latency_ms": 0.0613,
-    "p95_latency_ms": 0.0931,
+    "determinism_10x": "5/5 inputs identical across 10 runs",
+    "determinism_inputs": 5,
+    "determinism_inputs_consistent": 5,
+    "p50_latency_ms": 0.0688,
+    "p95_latency_ms": 0.0861,
     "cost_per_1k_usd": 0.0,
     "clause_auditability_pct": 100.0,
+    "silent_failures": 0,
     "sample_failures": []
   }
 }

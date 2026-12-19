@@ -1,24 +1,42 @@
 {
   "engine": "llm_query (2024-25)",
   "cases_evaluated": 30,
-  "api_errors": 3,
-  "rupee_exact": 12,
-  "rupee_exact_pct": 40.0,
-  "old_exact_pct": 46.67,
-  "new_exact_pct": 46.67,
-  "rec_exact_pct": 83.33,
-  "determinism_10x": "10/10",
-  "determinism_unique_outputs": 1,
-  "p50_latency_ms": 3570.3,
-  "p95_latency_ms": 4810.0,
-  "cost_per_1k_usd": 0.4128,
-  "clause_auditability_pct": 40.0,
+  "api_errors": 0,
+  "answered": 30,
+  "rupee_exact": 13,
+  "rupee_exact_pct": 43.33,
+  "rupee_exact_pct_answered": 43.33,
+  "old_exact_pct": 50.0,
+  "new_exact_pct": 50.0,
+  "rec_exact_pct": 96.67,
+  "determinism_10x": "2/3 inputs identical across 10 runs",
+  "determinism_inputs": 3,
+  "determinism_inputs_consistent": 2,
+  "determinism_detail": [
+    {
+      "modal_count": 10,
+      "unique_outputs": 1
+    },
+    {
+      "modal_count": 2,
+      "unique_outputs": 8
+    },
+    {
+      "modal_count": 10,
+      "unique_outputs": 1
+    }
+  ],
+  "p50_latency_ms": 2093.4,
+  "p95_latency_ms": 2454.0,
+  "cost_per_1k_usd": 0.4424,
+  "clause_auditability_pct": 33.33,
+  "silent_failures": 17,
   "sample_failures": [
     {
       "id": "FY24_061",
       "category": "slab_boundaries",
       "exp_old": 124800,
-      "got_old": 120900,
+      "got_old": 122200,
       "exp_new": 52000,
       "got_new": 62400
     },
@@ -26,30 +44,25 @@
       "id": "FY24_083",
       "category": "hra_exemption",
       "exp_old": 110760,
-      "got_old": 169000,
+      "got_old": 148200,
       "exp_new": 71500,
       "got_new": 70200
     },
     {
       "id": "FY24_109",
       "category": "deductions_and_caps",
-      "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+      "exp_old": 117000,
+      "got_old": 101400,
+      "exp_new": 71500,
+      "got_new": 81900
     },
     {
       "id": "FY24_142",
       "category": "surcharge_marginal_relief",
       "exp_old": 1417000,
-      "got_old": 1595880,
+      "got_old": 1627440,
       "exp_new": 1263600,
-      "got_new": 1621620
-    },
-    {
-      "id": "FY24_181",
-      "category": "rounding_288a_288b",
-      "exp_old": 23400,
-      "got_old": 23400,
-      "exp_new": 0,
-      "got_new": 11700
+      "got_new": 1613040
     },
     {
       "id": "FY24_041",
@@ -63,7 +76,7 @@
       "id": "FY24_065",
       "category": "slab_boundaries",
       "exp_old": 187200,
-      "got_old": 195000,
+      "got_old": 191100,
       "exp_new": 83200,
       "got_new": 93600
     },
@@ -71,41 +84,41 @@
       "id": "FY24_086",
       "category": "hra_exemption",
       "exp_old": 85800,
-      "got_old": 169000,
+      "got_old": 92040,
       "exp_new": 71500,
-      "got_new": 80600
+      "got_new": 81900
     },
     {
       "id": "FY24_115",
       "category": "deductions_and_caps",
       "exp_old": 234000,
-      "got_old": 221520,
+      "got_old": 231400,
       "exp_new": 130000,
-      "got_new": 132600
+      "got_new": 137800
     },
     {
       "id": "FY24_154",
       "category": "surcharge_marginal_relief",
       "exp_old": 3269500,
-      "got_old": 3544940,
+      "got_old": 3588000,
       "exp_new": 3103360,
-      "got_new": 3390660
+      "got_new": 3274050
     },
     {
       "id": "FY24_206",
       "category": "mixed_salaried_profiles",
       "exp_old": 193960,
-      "got_old": 189800,
+      "got_old": 188240,
       "exp_new": 135200,
-      "got_new": 140400
+      "got_new": 132600
     },
     {
       "id": "FY24_030",
       "category": "age_brackets",
       "exp_old": 104000,
-      "got_old": 78000,
+      "got_old": 104000,
       "exp_new": 49400,
-      "got_new": 49400
+      "got_new": 59800
     },
     {
       "id": "FY24_047",
@@ -113,7 +126,7 @@
       "exp_old": 64420,
       "got_old": 64420,
       "exp_new": 23110,
-      "got_new": 26000
+      "got_new": 28310
     },
     {
       "id": "FY24_070",
@@ -121,12 +134,1596 @@
       "exp_old": 280800,
       "got_old": 288600,
       "exp_new": 145600,
-      "got_new": 156000
+      "got_new": 145600
     },
     {
       "id": "FY24_087",
       "category": "hra_exemption",
-      "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+      "exp_old": 98280,
+      "got_old": 169000,
+      "exp_new": 71500,
+      "got_new": 81900
+    },
+    {
+      "id": "FY24_121",
+      "category": "deductions_and_caps",
+      "exp_old": 195000,
+      "got_old": 210600,
+      "exp_new": 130000,
+      "got_new": 148200
+    },
+    {
+      "id": "FY24_163",
+      "category": "surcharge_marginal_relief",
+      "exp_old": 7419750,
+      "got_old": 7868260,
+      "exp_new": 7247240,
+      "got_new": 7770750
+    },
+    {
+      "id": "FY24_211",
+      "category": "mixed_salaried_profiles",
+      "exp_old": 386570,
+      "got_old": 454690,
+      "exp_new": 403000,
+      "got_new": 413400
     }
+  ],
+  "records": [
+    {
+      "id": "FY24_001",
+      "category": "low_income",
+      "exp_old": 0,
+      "exp_new": 0,
+      "exp_rec": "tie",
+      "latency_ms": 1885.72,
+      "cost_usd": 0.0003773,
+      "error": null,
+      "output": {
+        "old_regime": {
+          "taxable_income": 0,
+          "slab_tax": 0.0,
+          "rebate_87a": 0.0,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 0.0,
+          "cess": 0.0,
+          "total_tax": 0,
+          "clauses_cited": [
+            "Section 16(ia)",
+            "Section 10(13A)",
+            "Section 24(b)",
+            "Section 288A",
+            "Section 87A",
+            "Section 288B"
+          ]
+        },
+        "new_regime": {
+          "taxable_income": 0,
+          "slab_tax": 0.0,
+          "rebate_87a": 0.0,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 0.0,
+          "cess": 0.0,
+          "total_tax": 0,
+          "clauses_cited": [
+            "Section 16(ia)",
+            "Section 115BAC(1A)",
+            "Section 288A",
+            "Section 87A",
+            "Section 288B"
+          ]
+        },
+        "recommended_regime": "tie",
+        "savings": 0,
+        "reasoning": "Since the gross salary and all income components are 0, the total taxable income under both the old and new regimes is Rs. 0. Consequently, the slab tax, rebate, surcharge, cess, and total tax payable are all Rs. 0 for both regimes. Both regimes result in identical tax liabilities."
+      }
+    },
+    {
+      "id": "FY24_017",
+      "category": "old_87a_cliff",
+      "exp_old": 0,
+      "exp_new": 0,
+      "exp_rec": "tie",
+      "latency_ms": 1850.27,
+      "cost_usd": 0.0004114,
+      "error": null,
+      "output": {
+        "old_regime": {
+          "taxable_income": 500000,
+          "slab_tax": 12500.0,
+          "rebate_87a": 12500.0,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 0.0,
+          "cess": 0.0,
+          "total_tax": 0,
+          "clauses_cited": [
+            "Sec 16(ia)",
+            "Sec 288A",
+            "Sec 87A",
+            "Sec 288B"
+          ]
+        },
+        "new_regime": {
+          "taxable_income": 475000,
+          "slab_tax": 8750.0,
+          "rebate_87a": 8750.0,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 0.0,
+          "cess": 0.0,
+          "total_tax": 0,
+          "clauses_cited": [
+            "Sec 115BAC(1A)",
+            "Sec 16(ia)",
+            "Sec 288A",
+            "Sec 87A",
+            "Sec 288B"
+          ]
+        },
+        "recommended_regime": "tie",
+        "savings": 0,
+        "reasoning": "Under the old regime, gross salary of Rs. 550,000 minus standard deduction of Rs. 50,000 gives taxable income of Rs. 500,000. Slab tax is Rs. 12,500, fully rebated to Rs. 0 under Section 87A, resulting in a total tax of Rs. 0. Under the new regime, gross salary minus standard deduction of Rs. 75,000 yields a taxable income of Rs. 475,000. Slab tax is Rs. 8,750, fully rebated to Rs. 0 under Section 87A, resulting in a total tax of Rs. 0. Both regimes yield zero tax."
+      }
+    },
+    {
+      "id": "FY24_025",
+      "category": "age_brackets",
+      "exp_old": 0,
+      "exp_new": 0,
+      "exp_rec": "tie",
+      "latency_ms": 1817.77,
+      "cost_usd": 0.000445,
+      "error": null,
+      "output": {
+        "old_regime": {
+          "taxable_income": 500000,
+          "slab_tax": 12500.0,
+          "rebate_87a": 12500.0,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 0.0,
+          "cess": 0.0,
+          "total_tax": 0,
+          "clauses_cited": [
+            "Section 16(ia)",
+            "Section 87A",
+            "Section 288A",
+            "Section 288B",
+            "Finance (No. 2) Act, 2024"
+          ]
+        },
+        "new_regime": {
+          "taxable_income": 475000,
+          "slab_tax": 8750.0,
+          "rebate_87a": 8750.0,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 0.0,
+          "cess": 0.0,
+          "total_tax": 0,
+          "clauses_cited": [
+            "Section 16(ia)",
+            "Section 115BAC(1A)",
+            "Section 87A",
+            "Section 288A",
+            "Section 288B",
+            "Finance (No. 2) Act, 2024"
+          ]
+        },
+        "recommended_regime": "tie",
+        "savings": 0,
+        "reasoning": "Under the Old Regime, gross salary of Rs. 550,000 minus standard deduction of Rs. 50,000 results in a taxable income of Rs. 500,000. Applying the senior citizen (age 60) slab gives a tax of Rs. 12,500, which is fully rebated under Section 87A (taxable income <= Rs. 5,00,000), resulting in zero tax payable. Under the New Regime, gross salary of Rs. 550,000 minus standard deduction of Rs. 75,000 results in a taxable income of Rs. 475,000. Applying the new regime slabs gives a tax of Rs. 8,750, which is fully rebated under Section 87A (taxable income <= Rs. 7,00,000), resulting in zero tax payable. Both regimes yield zero tax."
+      }
+    },
+    {
+      "id": "FY24_034",
+      "category": "new_87a_marginal_relief",
+      "exp_old": 59800,
+      "exp_new": 0,
+      "exp_rec": "new",
+      "latency_ms": 2185.49,
+      "cost_usd": 0.00044380000000000005,
+      "error": null,
+      "output": {
+        "old_regime": {
+          "taxable_income": 725000,
+          "slab_tax": 57500.0,
+          "rebate_87a": 0.0,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 0.0,
+          "cess": 2300.0,
+          "total_tax": 59800,
+          "clauses_cited": [
+            "Section 16(ia) - Standard Deduction",
+            "Section 288A - Rounding of Income",
+            "Finance Act Slab Rates (Below 60 years)",
+            "Section 115(2) - Cess 4%",
+            "Section 288B - Rounding of Tax"
+          ]
+        },
+        "new_regime": {
+          "taxable_income": 700000,
+          "slab_tax": 25000.0,
+          "rebate_87a": 25000.0,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 0.0,
+          "cess": 0.0,
+          "total_tax": 0,
+          "clauses_cited": [
+            "Section 16(ia) - Standard Deduction",
+            "Section 288A - Rounding of Income",
+            "Section 115BAC(1A) - Slab Rates",
+            "Section 87A - Rebate",
+            "Section 288B - Rounding of Tax"
+          ]
+        },
+        "recommended_regime": "new",
+        "savings": 59800,
+        "reasoning": "Under the Old Regime, taxable income is calculated as gross salary of Rs. 7,75,000 minus standard deduction of Rs. 50,000, yielding Rs. 7,25,000. Slab tax comes to Rs. 57,500, and after 4% cess, final tax is Rs. 59,800. Under the New Regime, taxable income is Rs. 7,75,000 minus Rs. 75,000 standard deduction, rounded to Rs. 7,00,000. Due to Section 87A rebate for taxable incomes up to Rs. 7,00,000, the tax liability is reduced to nil. Hence, choosing the New Regime saves Rs. 59,800."
+      }
+    },
+    {
+      "id": "FY24_061",
+      "category": "slab_boundaries",
+      "exp_old": 124800,
+      "exp_new": 52000,
+      "exp_rec": "new",
+      "latency_ms": 1976.62,
+      "cost_usd": 0.0004135,
+      "error": null,
+      "output": {
+        "old_regime": {
+          "taxable_income": 1025000,
+          "slab_tax": 117500.0,
+          "rebate_87a": 0.0,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 0.0,
+          "cess": 4700.0,
+          "total_tax": 122200,
+          "clauses_cited": [
+            "Section 16(ia)",
+            "Section 111A",
+            "Section 288A",
+            "Section 288B"
+          ]
+        },
+        "new_regime": {
+          "taxable_income": 1000000,
+          "slab_tax": 60000.0,
+          "rebate_87a": 0.0,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 0.0,
+          "cess": 2400.0,
+          "total_tax": 62400,
+          "clauses_cited": [
+            "Section 16(ia)",
+            "Section 115BAC(1A)",
+            "Section 288A",
+            "Section 288B"
+          ]
+        },
+        "recommended_regime": "new",
+        "savings": 59800,
+        "reasoning": "Under the Old Regime, Gross Salary of Rs 10,75,000 minus Standard Deduction of Rs 50,000 results in a taxable income of Rs 10,25,000. Tax on this slab is Rs 1,17,500 plus 4% cess, total Rs 1,22,200. Under the New Regime (Sec 115BAC), Gross Salary minus Rs 75,000 standard deduction gives Rs 10,00,000 taxable income. Slab tax is Rs 60,000 plus 4% cess, totaling Rs 62,400. The New Regime saves Rs 59,800."
+      }
+    },
+    {
+      "id": "FY24_083",
+      "category": "hra_exemption",
+      "exp_old": 110760,
+      "exp_new": 71500,
+      "exp_rec": "new",
+      "latency_ms": 2094.75,
+      "cost_usd": 0.0004402000000000001,
+      "error": null,
+      "output": {
+        "old_regime": {
+          "taxable_income": 1100000,
+          "slab_tax": 142500.0,
+          "rebate_87a": 0.0,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 0.0,
+          "cess": 5700.0,
+          "total_tax": 148200,
+          "clauses_cited": [
+            "Sec 16(ia)",
+            "Sec 10(13A)",
+            "Sec 288A",
+            "Finance (No. 2) Act, 2024",
+            "Sec 288B"
+          ]
+        },
+        "new_regime": {
+          "taxable_income": 1125000,
+          "slab_tax": 67500.0,
+          "rebate_87a": 0.0,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 0.0,
+          "cess": 2700.0,
+          "total_tax": 70200,
+          "clauses_cited": [
+            "Sec 115BAC(1A)",
+            "Sec 16(ia)",
+            "Sec 288A",
+            "Finance (No. 2) Act, 2024",
+            "Sec 288B"
+          ]
+        },
+        "recommended_regime": "new",
+        "savings": 78000,
+        "reasoning": "Under the Old Regime, taxable income is calculated after deducting standard deduction (50000) and HRA exemption (min of actual HRA 240000, rent minus 10% basic 180000, 50% basic 300000 = 180000), resulting in a taxable income of 1100000. Tax on 1100000 is 142500 plus 4% cess, total 148200. Under the New Regime, standard deduction is 75000 and taxable income is 1125000. Slab tax is 67500 plus 4% cess, total 70200. The New Regime is more beneficial, saving 78000."
+      }
+    },
+    {
+      "id": "FY24_109",
+      "category": "deductions_and_caps",
+      "exp_old": 117000,
+      "exp_new": 71500,
+      "exp_rec": "new",
+      "latency_ms": 1852.61,
+      "cost_usd": 0.00041240000000000005,
+      "error": null,
+      "output": {
+        "old_regime": {
+          "taxable_income": 925000,
+          "slab_tax": 97500.0,
+          "rebate_87a": 0.0,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 0.0,
+          "cess": 3900.0,
+          "total_tax": 101400,
+          "clauses_cited": [
+            "Sec 16(ia) - Standard Deduction",
+            "Sec 80C",
+            "Sec 288A",
+            "Sec 87A",
+            "Sec 288B"
+          ]
+        },
+        "new_regime": {
+          "taxable_income": 1125000,
+          "slab_tax": 78750.0,
+          "rebate_87a": 0.0,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 0.0,
+          "cess": 3150.0,
+          "total_tax": 81900,
+          "clauses_cited": [
+            "Sec 115BAC(1A) - Standard Deduction",
+            "Sec 288A",
+            "Sec 115BAC Slab Rates",
+            "Sec 288B"
+          ]
+        },
+        "recommended_regime": "new",
+        "savings": 19500,
+        "reasoning": "Under the Old Regime, taxable income is calculated after deducting standard deduction (Rs. 50,000) and Sec 80C deductions capped at Rs. 150,000, yielding a taxable income of Rs. 9,25,000 with a total tax of Rs. 1,01,400. Under the New Regime, standard deduction is Rs. 75,000, yielding a taxable income of Rs. 11,25,000 with a total tax of Rs. 81,900. Choosing the New Regime saves Rs. 19,500."
+      }
+    },
+    {
+      "id": "FY24_142",
+      "category": "surcharge_marginal_relief",
+      "exp_old": 1417000,
+      "exp_new": 1263600,
+      "exp_rec": "new",
+      "latency_ms": 2094.7,
+      "cost_usd": 0.0004939,
+      "error": null,
+      "output": {
+        "old_regime": {
+          "taxable_income": 5050000,
+          "slab_tax": 1422500.0,
+          "rebate_87a": 0.0,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 142250.0,
+          "cess": 62690.0,
+          "total_tax": 1627440,
+          "clauses_cited": [
+            "Section 16(ia) - Standard Deduction of Rs. 50,000",
+            "Section 288A - Rounding of total income",
+            "Finance Act 2024 - Slab tax for age 30",
+            "Surcharge 10% for income between 50L and 1Cr",
+            "Section 4 - Health & Education Cess at 4%",
+            "Section 288B - Rounding of final tax payable"
+          ]
+        },
+        "new_regime": {
+          "taxable_income": 5025000,
+          "slab_tax": 1410000.0,
+          "rebate_87a": 0.0,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 141000.0,
+          "cess": 62040.0,
+          "total_tax": 1613040,
+          "clauses_cited": [
+            "Section 115BAC(1A) - Standard Deduction of Rs. 75,000",
+            "Section 288A - Rounding of total income",
+            "Section 115BAC - New slab tax rates",
+            "Surcharge 10% for income between 50L and 1Cr",
+            "Section 4 - Health & Education Cess at 4%",
+            "Section 288B - Rounding of final tax payable"
+          ]
+        },
+        "recommended_regime": "new",
+        "savings": 14400,
+        "reasoning": "Under the Old Regime, taxable income after standard deduction of Rs. 50,000 is Rs. 50,50,000, leading to a slab tax of Rs. 14,22,500, 10% surcharge (Rs. 1,42,250), and 4% cess, resulting in a total tax of Rs. 16,27,440. Under the New Regime, standard deduction is Rs. 75,000, bringing taxable income to Rs. 50,25,000, yielding a slab tax of Rs. 14,10,000, 10% surcharge (Rs. 1,41,000), and 4% cess, totaling Rs. 16,13,040. The New Regime is more beneficial, saving Rs. 14,400."
+      }
+    },
+    {
+      "id": "FY24_181",
+      "category": "rounding_288a_288b",
+      "exp_old": 23400,
+      "exp_new": 0,
+      "exp_rec": "new",
+      "latency_ms": 2454.03,
+      "cost_usd": 0.0005074000000000001,
+      "error": null,
+      "output": {
+        "old_regime": {
+          "taxable_income": 550001,
+          "slab_tax": 22500.0,
+          "rebate_87a": 0.0,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 0.0,
+          "cess": 900.0,
+          "total_tax": 23400,
+          "clauses_cited": [
+            "Sec 16(ia)",
+            "Sec 288A",
+            "Sec 87A",
+            "Cess 4%",
+            "Sec 288B"
+          ]
+        },
+        "new_regime": {
+          "taxable_income": 525001,
+          "slab_tax": 11250.0,
+          "rebate_87a": 11250.0,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 0.0,
+          "cess": 0.0,
+          "total_tax": 0,
+          "clauses_cited": [
+            "Sec 115BAC(1A)",
+            "Sec 16(ia)",
+            "Sec 288A",
+            "Sec 87A",
+            "Cess 4%",
+            "Sec 288B"
+          ]
+        },
+        "recommended_regime": "new",
+        "savings": 23400,
+        "reasoning": "Under the old regime, gross salary of Rs. 600,001 minus Standard Deduction of Rs. 50,000 gives a taxable income of Rs. 550,001 (rounded under Sec 288A to Rs. 550,001). Slab tax is calculated as 5% on income between 2.5L and 5L (Rs. 12,500) plus 20% on the amount above 5L (Rs. 50,001 * 0.20 = Rs. 10,000.20), totaling Rs. 22,500.20. No Section 87A rebate applies since taxable income exceeds Rs. 5,00,000. Adding 4% cess results in total tax of Rs. 23,400 after Sec 288B rounding. Under the new regime, gross salary minus the increased Standard Deduction of Rs. 75,000 gives a taxable income of Rs. 525,001. Slab tax is 5% on income between 3L and 5.25L (Rs. 225,001 * 0.05 = Rs. 11,250.05). Under Section 87A for the new regime, since taxable income is up to Rs. 7,00,000, a full rebate of up to Rs. 25,000 applies, reducing the slab tax to zero. Consequently, tax payable under the new regime is Rs. 0, making the new regime more beneficial with total savings of Rs. 23,400."
+      }
+    },
+    {
+      "id": "FY24_201",
+      "category": "mixed_salaried_profiles",
+      "exp_old": 0,
+      "exp_new": 0,
+      "exp_rec": "tie",
+      "latency_ms": 1991.97,
+      "cost_usd": 0.0004414000000000001,
+      "error": null,
+      "output": {
+        "old_regime": {
+          "taxable_income": 269500,
+          "slab_tax": 9750.0,
+          "rebate_87a": 9750.0,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 0.0,
+          "cess": 0.0,
+          "total_tax": 0,
+          "clauses_cited": [
+            "Sec 16(ia)",
+            "Sec 10(13A)",
+            "Sec 24(b)",
+            "Sec 80C",
+            "Sec 87A",
+            "Sec 288A",
+            "Sec 288B"
+          ]
+        },
+        "new_regime": {
+          "taxable_income": 575000,
+          "slab_tax": 13750.0,
+          "rebate_87a": 13750.0,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 0.0,
+          "cess": 0.0,
+          "total_tax": 0,
+          "clauses_cited": [
+            "Sec 16(ia) (New Regime)",
+            "Sec 115BAC(1A)",
+            "Sec 87A",
+            "Sec 288A",
+            "Sec 288B"
+          ]
+        },
+        "recommended_regime": "tie",
+        "savings": 0,
+        "reasoning": "Under the old regime, gross salary of 650000 is reduced by standard deduction (50000), HRA exemption (64750 computed via min of actual HRA 117000, rent paid minus 10% basic 104000-29250=74750, and 50% basic 146250), home loan interest (180000), and Sec 80C (50000) and Sec 80D (25000), giving a taxable income of 269500 resulting in zero tax due to Sec 87A rebate. Under the new regime, gross salary is reduced by standard deduction (75000) to 575000, which also results in zero tax due to Sec 87A rebate."
+      }
+    },
+    {
+      "id": "FY24_003",
+      "category": "low_income",
+      "exp_old": 0,
+      "exp_new": 0,
+      "exp_rec": "tie",
+      "latency_ms": 1385.36,
+      "cost_usd": 0.0003585,
+      "error": null,
+      "output": {
+        "old_regime": {
+          "taxable_income": 0,
+          "slab_tax": 0.0,
+          "rebate_87a": 0.0,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 0.0,
+          "cess": 0.0,
+          "total_tax": 0,
+          "clauses_cited": [
+            "Sec 16(ia)",
+            "Sec 288A",
+            "Sec 288B"
+          ]
+        },
+        "new_regime": {
+          "taxable_income": 0,
+          "slab_tax": 0.0,
+          "rebate_87a": 0.0,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 0.0,
+          "cess": 0.0,
+          "total_tax": 0,
+          "clauses_cited": [
+            "Sec 115BAC(1A)",
+            "Sec 288A",
+            "Sec 288B"
+          ]
+        },
+        "recommended_regime": "tie",
+        "savings": 0,
+        "reasoning": "Gross salary is Rs. 50,000. Under the Old Regime, standard deduction of Rs. 50,000 reduces taxable income to Rs. 0. Under the New Regime, standard deduction of Rs. 75,000 reduces taxable income to Rs. 0. Since taxable income is nil under both regimes, the tax payable is Rs. 0 for both."
+      }
+    },
+    {
+      "id": "FY24_020",
+      "category": "old_87a_cliff",
+      "exp_old": 13000,
+      "exp_new": 0,
+      "exp_rec": "new",
+      "latency_ms": 1850.82,
+      "cost_usd": 0.0004114,
+      "error": null,
+      "output": {
+        "old_regime": {
+          "taxable_income": 500010,
+          "slab_tax": 12502.0,
+          "rebate_87a": 0.0,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 0.0,
+          "cess": 500.08,
+          "total_tax": 13000,
+          "clauses_cited": [
+            "Section 16(ia)",
+            "Section 288A",
+            "Section 87A",
+            "Section 288B"
+          ]
+        },
+        "new_regime": {
+          "taxable_income": 475010,
+          "slab_tax": 8750.5,
+          "rebate_87a": 8750.5,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 0.0,
+          "cess": 0.0,
+          "total_tax": 0,
+          "clauses_cited": [
+            "Section 16(ia)",
+            "Section 115BAC(1A)",
+            "Section 288A",
+            "Section 87A",
+            "Section 288B"
+          ]
+        },
+        "recommended_regime": "new",
+        "savings": 13000,
+        "reasoning": "Under the Old Regime, gross salary of 550010 less standard deduction of 50000 gives 500010 (rounded under Sec 288A). The tax is 12502.0 plus 4% cess, totaling 13000. Under the New Regime, standard deduction is 75000, giving a taxable income of 475010, which falls below 700000 and is fully rebated under Section 87A resulting in zero tax. Thus, the New Regime is recommended with savings of 13000."
+      }
+    },
+    {
+      "id": "FY24_028",
+      "category": "age_brackets",
+      "exp_old": 0,
+      "exp_new": 0,
+      "exp_rec": "tie",
+      "latency_ms": 1791.08,
+      "cost_usd": 0.0004022,
+      "error": null,
+      "output": {
+        "old_regime": {
+          "taxable_income": 500000,
+          "slab_tax": 0.0,
+          "rebate_87a": 0.0,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 0.0,
+          "cess": 0.0,
+          "total_tax": 0,
+          "clauses_cited": [
+            "Sec 16(ia)",
+            "Sec 288A",
+            "Sec 87A",
+            "Sec 288B"
+          ]
+        },
+        "new_regime": {
+          "taxable_income": 475000,
+          "slab_tax": 8750.0,
+          "rebate_87a": 8750.0,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 0.0,
+          "cess": 0.0,
+          "total_tax": 0,
+          "clauses_cited": [
+            "Sec 115BAC(1A)",
+            "Sec 288A",
+            "Sec 87A",
+            "Sec 288B"
+          ]
+        },
+        "recommended_regime": "tie",
+        "savings": 0,
+        "reasoning": "Gross salary is 550000. Under old regime, with age 80 (super senior citizen) and standard deduction of 50000, taxable income is 500000. Under the old slab for super senior citizens, income up to 500000 is 0% tax, yielding 0 tax. Under new regime, standard deduction is 75000, leading to taxable income of 475000. Slab tax is 8750 (5% of 175000), which is fully rebated under Sec 87A since taxable income does not exceed 700000. Thus, total tax is 0 in both regimes."
+      }
+    },
+    {
+      "id": "FY24_041",
+      "category": "new_87a_marginal_relief",
+      "exp_old": 61880,
+      "exp_new": 10400,
+      "exp_rec": "new",
+      "latency_ms": 1766.36,
+      "cost_usd": 0.0004454,
+      "error": null,
+      "output": {
+        "old_regime": {
+          "taxable_income": 735000,
+          "slab_tax": 61000.0,
+          "rebate_87a": 0.0,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 0.0,
+          "cess": 2440.0,
+          "total_tax": 63440,
+          "clauses_cited": [
+            "Section 16(ia)",
+            "Section 288A",
+            "Section 111A/Slab",
+            "Section 288B",
+            "Section 4(b) Finance Act"
+          ]
+        },
+        "new_regime": {
+          "taxable_income": 710000,
+          "slab_tax": 26000.0,
+          "rebate_87a": 0.0,
+          "rebate_marginal_relief": 16000.0,
+          "surcharge": 0.0,
+          "cess": 400.0,
+          "total_tax": 10400,
+          "clauses_cited": [
+            "Section 16(ia)",
+            "Section 115BAC(1A)",
+            "Section 288A",
+            "Proviso to Section 87A",
+            "Section 288B"
+          ]
+        },
+        "recommended_regime": "new",
+        "savings": 53000,
+        "reasoning": "Under the old regime, standard deduction of Rs 50,000 reduces gross salary to Rs 735,000, leading to a slab tax of Rs 61,000, plus Rs 2,440 cess, totaling Rs 63,440. Under the new regime, standard deduction is Rs 75,000, reducing taxable income to Rs 710,000. The slab tax is Rs 26,000. Applying Section 87A marginal relief of Rs 16,000 (since taxable income exceeds Rs 7,00,000 by Rs 10,000 and tax cannot exceed income above Rs 7,00,000), the tax before cess becomes Rs 10,000. Adding 4% cess results in a final tax of Rs 10,400. The new regime yields savings of Rs 53,000."
+      }
+    },
+    {
+      "id": "FY24_065",
+      "category": "slab_boundaries",
+      "exp_old": 187200,
+      "exp_new": 83200,
+      "exp_rec": "new",
+      "latency_ms": 1951.21,
+      "cost_usd": 0.00045030000000000005,
+      "error": null,
+      "output": {
+        "old_regime": {
+          "taxable_income": 1225000,
+          "slab_tax": 183750.0,
+          "rebate_87a": 0.0,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 0.0,
+          "cess": 7350.0,
+          "total_tax": 191100,
+          "clauses_cited": [
+            "Sec 16(ia)",
+            "Sec 112A/Slabs",
+            "Sec 288A",
+            "Sec 288B",
+            "Cess 4%"
+          ]
+        },
+        "new_regime": {
+          "taxable_income": 1200000,
+          "slab_tax": 90000.0,
+          "rebate_87a": 0.0,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 0.0,
+          "cess": 3600.0,
+          "total_tax": 93600,
+          "clauses_cited": [
+            "Sec 16(ia)",
+            "Sec 115BAC(1A)",
+            "Sec 288A",
+            "Sec 288B",
+            "Cess 4%"
+          ]
+        },
+        "recommended_regime": "new",
+        "savings": 97500,
+        "reasoning": "Under the Old Regime, taxable income is Rs 12,25,000 (Gross salary 12,75,000 minus standard deduction of 50,000), resulting in slab tax of Rs 1,83,750 and total tax of Rs 1,91,100 after 4% cess. Under the New Regime, taxable income is Rs 12,00,000 (Gross salary 12,75,000 minus standard deduction of 75,000), resulting in slab tax of Rs 90,000 (3L-7L at 5% = 20,000; 7L-10L at 10% = 30,000; 10L-12L at 15% = 30,000) and total tax of Rs 93,600 after 4% cess. The New Regime is recommended as it yields savings of Rs 97,500."
+      }
+    },
+    {
+      "id": "FY24_086",
+      "category": "hra_exemption",
+      "exp_old": 85800,
+      "exp_new": 71500,
+      "exp_rec": "new",
+      "latency_ms": 2245.08,
+      "cost_usd": 0.0004986,
+      "error": null,
+      "output": {
+        "old_regime": {
+          "taxable_income": 880000,
+          "slab_tax": 88500.0,
+          "rebate_87a": 0.0,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 0.0,
+          "cess": 3540.0,
+          "total_tax": 92040,
+          "clauses_cited": [
+            "Section 16(ia) - Standard Deduction Rs 50,000",
+            "Section 10(13A) - HRA Exemption Rs 2,70,000",
+            "Section 288A - Rounding of total income",
+            "Finance (No. 2) Act, 2024 Slabs",
+            "Section 115(9) / Cess 4%",
+            "Section 288B - Rounding of final tax"
+          ]
+        },
+        "new_regime": {
+          "taxable_income": 1125000,
+          "slab_tax": 78750.0,
+          "rebate_87a": 0.0,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 0.0,
+          "cess": 3150.0,
+          "total_tax": 81900,
+          "clauses_cited": [
+            "Section 16(ia) - Standard Deduction Rs 75,000",
+            "Section 288A - Rounding of total income",
+            "Section 115BAC(1A) Slabs",
+            "Cess 4%",
+            "Section 288B - Rounding of final tax"
+          ]
+        },
+        "recommended_regime": "new",
+        "savings": 10140,
+        "reasoning": "Under the Old Regime, Gross Salary of Rs 12,00,000 is reduced by Standard Deduction (Rs 50,000) and HRA Exemption (Rs 2,70,000, calculated as minimum of actual HRA Rs 3,50,000, rent paid minus 10% Basic/DA Rs 3,60,000, and 50% Basic/DA Rs 3,00,000), leaving taxable income of Rs 8,80,000. Slab tax comes to Rs 88,500 plus 4% cess, totalling Rs 92,040. Under the New Regime, Gross Salary is reduced by Rs 75,000 standard deduction to yield a taxable income of Rs 11,25,000. Slab tax under Sec 115BAC(1A) is Rs 78,750 plus 4% cess, totalling Rs 81,900. The New Regime is beneficial with savings of Rs 10,140."
+      }
+    },
+    {
+      "id": "FY24_115",
+      "category": "deductions_and_caps",
+      "exp_old": 234000,
+      "exp_new": 130000,
+      "exp_rec": "new",
+      "latency_ms": 2092.02,
+      "cost_usd": 0.0004283,
+      "error": null,
+      "output": {
+        "old_regime": {
+          "taxable_income": 1350000,
+          "slab_tax": 222500.0,
+          "rebate_87a": 0.0,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 0.0,
+          "cess": 8900.0,
+          "total_tax": 231400,
+          "clauses_cited": [
+            "Section 16(ia)",
+            "Section 80D",
+            "Section 288A",
+            "Section 288B",
+            "Finance Act 2024 Slabs"
+          ]
+        },
+        "new_regime": {
+          "taxable_income": 1425000,
+          "slab_tax": 132500.0,
+          "rebate_87a": 0.0,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 0.0,
+          "cess": 5300.0,
+          "total_tax": 137800,
+          "clauses_cited": [
+            "Section 115BAC(1A)",
+            "Section 16(ia)",
+            "Section 288A",
+            "Section 288B",
+            "Finance Act 2024 New Slabs"
+          ]
+        },
+        "recommended_regime": "new",
+        "savings": 93600,
+        "reasoning": "Under the Old Regime, after standard deduction of Rs. 50,000 and Section 80D deductions of Rs. 1,00,000 (Rs. 25,000 self + Rs. 50,000 parents, capped at admissible limits), taxable income is Rs. 13,50,000, resulting in a total tax of Rs. 2,31,400. Under the New Regime, after standard deduction of Rs. 75,000, taxable income is Rs. 14,25,000, resulting in a total tax of Rs. 1,37,800. Choosing the New Regime yields savings of Rs. 93,600."
+      }
+    },
+    {
+      "id": "FY24_154",
+      "category": "surcharge_marginal_relief",
+      "exp_old": 3269500,
+      "exp_new": 3103360,
+      "exp_rec": "new",
+      "latency_ms": 2126.33,
+      "cost_usd": 0.0004580000000000001,
+      "error": null,
+      "output": {
+        "old_regime": {
+          "taxable_income": 10050000,
+          "slab_tax": 3000000.0,
+          "rebate_87a": 0.0,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 450000.0,
+          "cess": 138000.0,
+          "total_tax": 3588000,
+          "clauses_cited": [
+            "Section 16(ia)",
+            "Section 288A",
+            "Section 288B",
+            "Finance Act 2024 Slabs",
+            "Surcharge 15%"
+          ]
+        },
+        "new_regime": {
+          "taxable_income": 10025000,
+          "slab_tax": 2737500.0,
+          "rebate_87a": 0.0,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 410625.0,
+          "cess": 125925.0,
+          "total_tax": 3274050,
+          "clauses_cited": [
+            "Section 16(ia) [Sec 115BAC(1A)]",
+            "Section 288A",
+            "Section 288B",
+            "Section 115BAC Slabs",
+            "Surcharge 15%"
+          ]
+        },
+        "recommended_regime": "new",
+        "savings": 313950,
+        "reasoning": "Under Old Regime, gross salary of 10,100,000 minus standard deduction of 50,000 yields taxable income of 10,050,000. Tax on slabs is 3,000,000, surcharge at 15% is 450,000, and 4% cess is 138,000, leading to a total tax of 3,588,000. Under New Regime, standard deduction is 75,000, yielding taxable income of 10,025,000. Slab tax is 2,737,500, surcharge at 15% is 410,625, and 4% cess is 125,925, summing to 3,274,050 after rounding. The New Regime is recommended with savings of Rs. 313,950."
+      }
+    },
+    {
+      "id": "FY24_182",
+      "category": "rounding_288a_288b",
+      "exp_old": 23400,
+      "exp_new": 0,
+      "exp_rec": "new",
+      "latency_ms": 2148.66,
+      "cost_usd": 0.0004402,
+      "error": null,
+      "output": {
+        "old_regime": {
+          "taxable_income": 550000,
+          "slab_tax": 22500.0,
+          "rebate_87a": 0.0,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 0.0,
+          "cess": 900.0,
+          "total_tax": 23400,
+          "clauses_cited": [
+            "Section 16(ia) - Standard Deduction Rs 50,000",
+            "Section 288A - Rounding of total income",
+            "Section 87A - No rebate available as taxable income exceeds Rs 5,00,000",
+            "Section 288B - Rounding of final tax payable"
+          ]
+        },
+        "new_regime": {
+          "taxable_income": 525000,
+          "slab_tax": 11250.0,
+          "rebate_87a": 11250.0,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 0.0,
+          "cess": 0.0,
+          "total_tax": 0,
+          "clauses_cited": [
+            "Section 115BAC(1A) - Standard Deduction Rs 75,000",
+            "Section 288A - Rounding of total income",
+            "Section 87A - Rebate applied up to taxable income Rs 7,00,000",
+            "Section 288B - Rounding of final tax payable"
+          ]
+        },
+        "recommended_regime": "new",
+        "savings": 23400,
+        "reasoning": "Under the Old Regime, after standard deduction of Rs 50,000, taxable income is Rs 5,50,000, resulting in a slab tax of Rs 22,500 and total tax including cess of Rs 23,400. Under the New Regime, standard deduction is Rs 75,000, reducing taxable income to Rs 5,25,000. With slab tax of Rs 11,250, the full amount is rebated under Section 87A since taxable income is below Rs 7,00,000, making tax payable zero. Choosing the New Regime saves Rs 23,400."
+      }
+    },
+    {
+      "id": "FY24_206",
+      "category": "mixed_salaried_profiles",
+      "exp_old": 193960,
+      "exp_new": 135200,
+      "exp_rec": "new",
+      "latency_ms": 2197.95,
+      "cost_usd": 0.00045540000000000006,
+      "error": null,
+      "output": {
+        "old_regime": {
+          "taxable_income": 1205000,
+          "slab_tax": 181000.0,
+          "rebate_87a": 0.0,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 0.0,
+          "cess": 7240.0,
+          "total_tax": 188240,
+          "clauses_cited": [
+            "Sec 16(ia)",
+            "Sec 10(13A)",
+            "Sec 24(b)",
+            "Sec 80C",
+            "Sec 80CCD(1B)",
+            "Sec 80D",
+            "Sec 288A",
+            "Sec 288B"
+          ]
+        },
+        "new_regime": {
+          "taxable_income": 1450000,
+          "slab_tax": 127500.0,
+          "rebate_87a": 0.0,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 0.0,
+          "cess": 5100.0,
+          "total_tax": 132600,
+          "clauses_cited": [
+            "Sec 16(ia)",
+            "Sec 115BAC(1A)",
+            "Sec 288A",
+            "Sec 288B"
+          ]
+        },
+        "recommended_regime": "new",
+        "savings": 55640,
+        "reasoning": "Under the Old Regime, taxable income is Rs 12,05,000 after deductions (Standard Deduction Rs 50,000, 80C Rs 1,00,000, 80CCD(1B) Rs 50,000, and 80D Rs 80,000; HRA exemption is zero due to zero rent paid, and Home Loan interest is zero). Tax on this comes to Rs 1,81,000 plus 4% cess, totalling Rs 1,88,240. Under the New Regime, taxable income is Rs 14,50,000 after a Standard Deduction of Rs 75,000. Tax on this comes to Rs 1,27,500 plus 4% cess, totalling Rs 1,32,600. The New Regime is recommended as it results in savings of Rs 55,640."
+      }
+    },
+    {
+      "id": "FY24_005",
+      "category": "low_income",
+      "exp_old": 0,
+      "exp_new": 0,
+      "exp_rec": "tie",
+      "latency_ms": 1948.89,
+      "cost_usd": 0.0003897,
+      "error": null,
+      "output": {
+        "old_regime": {
+          "taxable_income": 25000,
+          "slab_tax": 0.0,
+          "rebate_87a": 0.0,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 0.0,
+          "cess": 0.0,
+          "total_tax": 0,
+          "clauses_cited": [
+            "Section 16(ia)",
+            "Section 288A",
+            "Section 288B"
+          ]
+        },
+        "new_regime": {
+          "taxable_income": 0,
+          "slab_tax": 0.0,
+          "rebate_87a": 0.0,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 0.0,
+          "cess": 0.0,
+          "total_tax": 0,
+          "clauses_cited": [
+            "Section 115BAC(1A)",
+            "Section 288A",
+            "Section 288B"
+          ]
+        },
+        "recommended_regime": "tie",
+        "savings": 0,
+        "reasoning": "Under the Old Regime, gross salary of Rs 75,000 is reduced by standard deduction of Rs 50,000 (Section 16(ia)), resulting in a net taxable income of Rs 25,000. Under the New Regime, standard deduction is Rs 75,000, resulting in a net taxable income of Rs 0. In both regimes, the net taxable income falls well below the basic exemption limit (Rs 2,50,000 for old regime and Rs 3,00,000 for new regime), resulting in a tax liability of Rs 0 in both cases."
+      }
+    },
+    {
+      "id": "FY24_023",
+      "category": "old_87a_cliff",
+      "exp_old": 15080,
+      "exp_new": 0,
+      "exp_rec": "new",
+      "latency_ms": 2151.24,
+      "cost_usd": 0.0004854,
+      "error": null,
+      "output": {
+        "old_regime": {
+          "taxable_income": 510000,
+          "slab_tax": 14500.0,
+          "rebate_87a": 0.0,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 0.0,
+          "cess": 580.0,
+          "total_tax": 15080,
+          "clauses_cited": [
+            "Section 16(ia) - Standard Deduction of Rs. 50,000",
+            "Section 288A - Taxable Income rounded to nearest Rs 10",
+            "Section 87A - No rebate available as taxable income exceeds Rs 5,00,000",
+            "Finance Act Slabs - 5% on 2.5L-5L and 20% on amount above 5L",
+            "Section 288B - Total tax rounded to nearest Rs 10"
+          ]
+        },
+        "new_regime": {
+          "taxable_income": 485000,
+          "slab_tax": 9250.0,
+          "rebate_87a": 9250.0,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 0.0,
+          "cess": 0.0,
+          "total_tax": 0,
+          "clauses_cited": [
+            "Section 115BAC(1A) - Standard Deduction of Rs. 75,000",
+            "Section 288A - Taxable Income rounded to nearest Rs 10",
+            "Section 87A - Rebate applied as taxable income does not exceed Rs 7,00,000",
+            "Section 288B - Total tax rounded to nearest Rs 10"
+          ]
+        },
+        "recommended_regime": "new",
+        "savings": 15080,
+        "reasoning": "Under the Old Regime, Gross Salary of Rs 5,60,000 minus Standard Deduction of Rs 50,000 gives a taxable income of Rs 5,10,000 (after rounding under Sec 288A). The tax on this comes to Rs 14,500 plus 4% cess of Rs 580, totaling Rs 15,080. Since taxable income exceeds Rs 5,00,000, Section 87A rebate is not available. Under the New Regime, Gross Salary of Rs 5,60,000 minus Standard Deduction of Rs 75,000 gives a taxable income of Rs 4,85,000. The tax before rebate is Rs 9,250, which is fully offset by Section 87A rebate, bringing the total tax liability to Rs 0. Thus, choosing the New Regime saves Rs 15,080."
+      }
+    },
+    {
+      "id": "FY24_030",
+      "category": "age_brackets",
+      "exp_old": 104000,
+      "exp_new": 49400,
+      "exp_rec": "new",
+      "latency_ms": 2532.96,
+      "cost_usd": 0.00047829999999999997,
+      "error": null,
+      "output": {
+        "old_regime": {
+          "taxable_income": 1000000,
+          "slab_tax": 100000.0,
+          "rebate_87a": 0.0,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 0.0,
+          "cess": 4000.0,
+          "total_tax": 104000,
+          "clauses_cited": [
+            "Sec 16(ia) - Standard Deduction Rs 50000",
+            "Sec 288A - Rounding of total income",
+            "Finance Act 2024 Slab Rates for Super Senior Citizen (80+ yrs)",
+            "Sec 288B - Rounding of tax payable"
+          ]
+        },
+        "new_regime": {
+          "taxable_income": 975000,
+          "slab_tax": 57500.0,
+          "rebate_87a": 0.0,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 0.0,
+          "cess": 2300.0,
+          "total_tax": 59800,
+          "clauses_cited": [
+            "Sec 115BAC(1A) - Standard Deduction Rs 75000",
+            "Sec 288A - Rounding of total income",
+            "Sec 115BAC(1A) - New Regime slab rates",
+            "Sec 288B - Rounding of tax payable"
+          ]
+        },
+        "recommended_regime": "new",
+        "savings": 44200,
+        "reasoning": "Under the Old Regime, gross salary of Rs 10,50,000 is reduced by a standard deduction of Rs 50,000, resulting in a taxable income of Rs 10,00,000. For a super senior citizen (age 80), the old regime slabs up to Rs 5,00,000 are exempt, and Rs 5,00,001 to Rs 10,00,000 is taxed at 20%, giving a slab tax of Rs 1,00,000. Adding 4% cess leads to a total tax of Rs 1,04,000. Under the New Regime, standard deduction is Rs 75,000, giving a taxable income of Rs 9,75,000. The new regime slab rates yield a tax of Rs 57,500. Adding 4% cess results in a total tax of Rs 59,800. The New Regime is recommended, saving Rs 44,200."
+      }
+    },
+    {
+      "id": "FY24_047",
+      "category": "new_87a_marginal_relief",
+      "exp_old": 64420,
+      "exp_new": 23110,
+      "exp_rec": "new",
+      "latency_ms": 2237.69,
+      "cost_usd": 0.000439,
+      "error": null,
+      "output": {
+        "old_regime": {
+          "taxable_income": 747220,
+          "slab_tax": 61944.0,
+          "rebate_87a": 0.0,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 0.0,
+          "cess": 2478.0,
+          "total_tax": 64420,
+          "clauses_cited": [
+            "Section 16(ia) - Standard Deduction",
+            "Section 288A - Rounding of Total Income",
+            "Finance Act Slabs for Old Regime",
+            "Section 288B - Rounding of Tax Payable",
+            "Section 4% Health and Education Cess"
+          ]
+        },
+        "new_regime": {
+          "taxable_income": 722220,
+          "slab_tax": 27222.0,
+          "rebate_87a": 0.0,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 0.0,
+          "cess": 1089.0,
+          "total_tax": 28310,
+          "clauses_cited": [
+            "Section 115BAC(1A) - Standard Deduction",
+            "Section 288A - Rounding of Total Income",
+            "Finance Act Slabs for New Regime",
+            "Section 87A Marginal Relief",
+            "Section 288B - Rounding of Tax Payable",
+            "Section 4% Health and Education Cess"
+          ]
+        },
+        "recommended_regime": "new",
+        "savings": 36110,
+        "reasoning": "Under the old regime, gross salary of 797,220 minus standard deduction of 50,000 gives taxable income of 747,220 with tax and cess totaling 64,420. Under the new regime, gross salary of 797,220 minus standard deduction of 75,000 gives taxable income of 722,220. With New Regime slab tax of 27,222 and Section 87A marginal relief applied, the tax and cess total 28,310. Choosing the new regime saves 36,110."
+      }
+    },
+    {
+      "id": "FY24_070",
+      "category": "slab_boundaries",
+      "exp_old": 280800,
+      "exp_new": 145600,
+      "exp_rec": "new",
+      "latency_ms": 1957.67,
+      "cost_usd": 0.0004263,
+      "error": null,
+      "output": {
+        "old_regime": {
+          "taxable_income": 1525000,
+          "slab_tax": 277500.0,
+          "rebate_87a": 0.0,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 0.0,
+          "cess": 11100.0,
+          "total_tax": 288600,
+          "clauses_cited": [
+            "Section 16(ia)",
+            "Section 288A",
+            "Section 288B",
+            "Finance Act 2024 Slabs"
+          ]
+        },
+        "new_regime": {
+          "taxable_income": 1500000,
+          "slab_tax": 140000.0,
+          "rebate_87a": 0.0,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 0.0,
+          "cess": 5600.0,
+          "total_tax": 145600,
+          "clauses_cited": [
+            "Section 115BAC(1A)",
+            "Section 288A",
+            "Section 288B",
+            "Finance Act 2024 Slabs"
+          ]
+        },
+        "recommended_regime": "new",
+        "savings": 143000,
+        "reasoning": "Under the old regime, gross salary of Rs 15,75,000 reduced by standard deduction of Rs 50,000 gives taxable income of Rs 15,25,000. Tax on this before cess is Rs 2,77,500, yielding a total tax of Rs 2,88,600 after 4% cess. Under the new regime (Sec 115BAC), standard deduction is Rs 75,000, resulting in a taxable income of Rs 15,00,000. Tax on slabs comes to Rs 1,40,000 and total tax after 4% cess is Rs 1,45,600. The new regime yields a savings of Rs 1,43,000 and is recommended."
+      }
+    },
+    {
+      "id": "FY24_087",
+      "category": "hra_exemption",
+      "exp_old": 98280,
+      "exp_new": 71500,
+      "exp_rec": "new",
+      "latency_ms": 5220.48,
+      "cost_usd": 0.0004202,
+      "error": null,
+      "output": {
+        "old_regime": {
+          "taxable_income": 1150000,
+          "slab_tax": 162500.0,
+          "rebate_87a": 0.0,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 0.0,
+          "cess": 6500.0,
+          "total_tax": 169000,
+          "clauses_cited": [
+            "Sec 16(ia)",
+            "Sec 10(13A)",
+            "Sec 288A",
+            "Sec 288B"
+          ]
+        },
+        "new_regime": {
+          "taxable_income": 1125000,
+          "slab_tax": 78750.0,
+          "rebate_87a": 0.0,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 0.0,
+          "cess": 3150.0,
+          "total_tax": 81900,
+          "clauses_cited": [
+            "Sec 115BAC(1A)",
+            "Sec 16(ia)",
+            "Sec 288A",
+            "Sec 288B"
+          ]
+        },
+        "recommended_regime": "new",
+        "savings": 87100,
+        "reasoning": "Under the Old Regime, taxable income is Rs 1,150,000 after standard deduction (Rs 50,000) and HRA exemption (Rs 300,000, limited by actual rent paid minus 10% of basic+DA). The slab tax is Rs 162,500, yielding a total tax of Rs 169,000 after 4% cess. Under the New Regime, taxable income is Rs 1,125,000 after standard deduction (Rs 75,000). The slab tax is Rs 78,750, yielding a total tax of Rs 81,900 after 4% cess. The New Regime saves Rs 87,100."
+      }
+    },
+    {
+      "id": "FY24_121",
+      "category": "deductions_and_caps",
+      "exp_old": 195000,
+      "exp_new": 130000,
+      "exp_rec": "new",
+      "latency_ms": 1842.32,
+      "cost_usd": 0.0004276,
+      "error": null,
+      "output": {
+        "old_regime": {
+          "taxable_income": 1250000,
+          "slab_tax": 202500.0,
+          "rebate_87a": 0.0,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 0.0,
+          "cess": 8100.0,
+          "total_tax": 210600,
+          "clauses_cited": [
+            "Sec 16(ia)",
+            "Sec 24(b)",
+            "Sec 288A",
+            "Sec 288B"
+          ]
+        },
+        "new_regime": {
+          "taxable_income": 1425000,
+          "slab_tax": 142500.0,
+          "rebate_87a": 0.0,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 0.0,
+          "cess": 5700.0,
+          "total_tax": 148200,
+          "clauses_cited": [
+            "Sec 115BAC(1A)",
+            "Sec 16(ia)",
+            "Sec 288A",
+            "Sec 288B"
+          ]
+        },
+        "recommended_regime": "new",
+        "savings": 62400,
+        "reasoning": "Under the Old Regime, Gross Salary of Rs 15,00,000 allows Standard Deduction of Rs 50,000 and Home-Loan Interest deduction of Rs 2,00,000 (capped), resulting in a taxable income of Rs 12,50,000. Tax on this comes to Rs 2,02,500 plus 4% cess, totalling Rs 2,10,600. Under the New Regime, standard deduction is Rs 75,000, and home-loan interest is not allowed, resulting in a taxable income of Rs 14,25,000. Slab tax is Rs 1,42,500 plus 4% cess, totalling Rs 1,48,200. The New Regime is recommended as it saves Rs 62,400."
+      }
+    },
+    {
+      "id": "FY24_163",
+      "category": "surcharge_marginal_relief",
+      "exp_old": 7419750,
+      "exp_new": 7247240,
+      "exp_rec": "new",
+      "latency_ms": 2164.57,
+      "cost_usd": 0.0004868,
+      "error": null,
+      "output": {
+        "old_regime": {
+          "taxable_income": 20450000,
+          "slab_tax": 6052500.0,
+          "rebate_87a": 0.0,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 1513125.0,
+          "cess": 302635.0,
+          "total_tax": 7868260,
+          "clauses_cited": [
+            "Sec 16(ia) Std Ded: 50,000",
+            "Sec 288A: 2,04,50,000",
+            "Slab Tax: 60,52,500",
+            "Surcharge 25%: 15,13,125",
+            "Cess 4%: 3,02,635",
+            "Sec 288B: 78,68,260"
+          ]
+        },
+        "new_regime": {
+          "taxable_income": 20425000,
+          "slab_tax": 5977500.0,
+          "rebate_87a": 0.0,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 1494375.0,
+          "cess": 298875.0,
+          "total_tax": 7770750,
+          "clauses_cited": [
+            "Sec 115BAC(1A) Std Ded: 75,000",
+            "Sec 288A: 2,04,25,000",
+            "Slab Tax: 59,77,500",
+            "Surcharge capped at 25%: 14,94,375",
+            "Cess 4%: 2,98,875",
+            "Sec 288B: 77,70,750"
+          ]
+        },
+        "recommended_regime": "new",
+        "savings": 97510,
+        "reasoning": "Under the old regime, gross salary of 2,05,00,000 is reduced by a standard deduction of 50,000 to arrive at a taxable income of 2,04,50,000. Under the new regime, standard deduction is 75,000, giving a taxable income of 2,04,25,000. Applying the respective slabs, surcharge at 25%, and 4% cess, the total tax under the old regime is 78,68,260 and under the new regime is 77,70,750. Choosing the new regime yields a savings of 97,510."
+      }
+    },
+    {
+      "id": "FY24_183",
+      "category": "rounding_288a_288b",
+      "exp_old": 23400,
+      "exp_new": 0,
+      "exp_rec": "new",
+      "latency_ms": 2112.79,
+      "cost_usd": 0.0004678,
+      "error": null,
+      "output": {
+        "old_regime": {
+          "taxable_income": 550000,
+          "slab_tax": 22500.0,
+          "rebate_87a": 0.0,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 0.0,
+          "cess": 900.0,
+          "total_tax": 23400,
+          "clauses_cited": [
+            "Section 16(ia)",
+            "Section 288A",
+            "Section 288B",
+            "Finance (No. 2) Act, 2024"
+          ]
+        },
+        "new_regime": {
+          "taxable_income": 525000,
+          "slab_tax": 11250.0,
+          "rebate_87a": 11250.0,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 0.0,
+          "cess": 0.0,
+          "total_tax": 0,
+          "clauses_cited": [
+            "Section 16(ia) read with 115BAC(1A)",
+            "Section 87A",
+            "Section 288A",
+            "Section 288B",
+            "Finance (No. 2) Act, 2024"
+          ]
+        },
+        "recommended_regime": "new",
+        "savings": 23400,
+        "reasoning": "Under the Old Regime, after subtracting the Rs. 50,000 standard deduction from the gross salary of Rs. 6,00,005, the taxable income is Rs. 5,50,005, rounded off to Rs. 5,50,000 under Sec 288A. The tax on slabs is Rs. 22,500. Since income exceeds Rs. 5,00,000, Section 87A rebate does not apply. Adding 4% cess, the total tax liability is Rs. 23,400. Under the New Regime, the standard deduction is Rs. 75,000, resulting in a taxable income of Rs. 5,25,005, rounded to Rs. 5,25,000. The slab tax is Rs. 11,250, which is fully rebated under Section 87A since taxable income is below Rs. 7,00,000, resulting in zero tax liability. Thus, the New Regime is recommended, saving Rs. 23,400."
+      }
+    },
+    {
+      "id": "FY24_211",
+      "category": "mixed_salaried_profiles",
+      "exp_old": 386570,
+      "exp_new": 403000,
+      "exp_rec": "old",
+      "latency_ms": 2435.89,
+      "cost_usd": 0.0005152,
+      "error": null,
+      "output": {
+        "old_regime": {
+          "taxable_income": 2049000,
+          "slab_tax": 437200.0,
+          "rebate_87a": 0.0,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 0.0,
+          "cess": 17488.0,
+          "total_tax": 454690,
+          "clauses_cited": [
+            "Section 16(ia) - Standard Deduction",
+            "Section 10(13A) read with Rule 2A - HRA Exemption",
+            "Section 24(b) - Home Loan Interest",
+            "Section 80C",
+            "Section 80D",
+            "Section 288A - Rounding of total income",
+            "Section 288B - Rounding of tax payable"
+          ]
+        },
+        "new_regime": {
+          "taxable_income": 2325000,
+          "slab_tax": 397500.0,
+          "rebate_87a": 0.0,
+          "rebate_marginal_relief": 0.0,
+          "surcharge": 0.0,
+          "cess": 15900.0,
+          "total_tax": 413400,
+          "clauses_cited": [
+            "Section 115BAC(1A) - New Tax Regime",
+            "Section 16(ia) - Standard Deduction",
+            "Section 288A - Rounding of total income",
+            "Section 288B - Rounding of tax payable"
+          ]
+        },
+        "recommended_regime": "new",
+        "savings": 41290,
+        "reasoning": "Under the old regime, gross salary of Rs. 24,00,000 is reduced by standard deduction (Rs. 50,000), HRA exemption (min of Rs. 4,32,000, rent paid minus 10% basic+DA of Rs. 2,76,000, and 40% of basic+DA of Rs. 4,32,000 giving Rs. 2,76,000), and Chapter VI-A deductions (80C of Rs. 1,50,000 and 80D of Rs. 25,000 + Rs. 35,000 capped at Rs. 50,000 for senior parents giving Rs. 75,000) leading to a taxable income of Rs. 20,49,000 and total tax of Rs. 4,54,690. Under the new regime, gross salary is reduced only by standard deduction of Rs. 75,000 giving taxable income of Rs. 23,25,000, slab tax of Rs. 397,500, cess of Rs. 15,900, and total tax of Rs. 4,13,400. The new regime results in lower tax liability, yielding savings of Rs. 41,290."
+      }
+    }
+  ],
+  "determinism_runs": [
+    [
+      [
+        59800,
+        0,
+        "new"
+      ],
+      [
+        59800,
+        0,
+        "new"
+      ],
+      [
+        59800,
+        0,
+        "new"
+      ],
+      [
+        59800,
+        0,
+        "new"
+      ],
+      [
+        59800,
+        0,
+        "new"
+      ],
+      [
+        59800,
+        0,
+        "new"
+      ],
+      [
+        59800,
+        0,
+        "new"
+      ],
+      [
+        59800,
+        0,
+        "new"
+      ],
+      [
+        59800,
+        0,
+        "new"
+      ],
+      [
+        59800,
+        0,
+        "new"
+      ]
+    ],
+    [
+      [
+        1813500,
+        1777750,
+        "new"
+      ],
+      [
+        2030920,
+        1794000,
+        "new"
+      ],
+      [
+        1595880,
+        1564420,
+        "new"
+      ],
+      [
+        1828010,
+        1824740,
+        "new"
+      ],
+      [
+        1501500,
+        1507220,
+        "old"
+      ],
+      [
+        2030340,
+        1484430,
+        "new"
+      ],
+      [
+        2030340,
+        1842750,
+        "new"
+      ],
+      [
+        2030920,
+        1764750,
+        "new"
+      ],
+      [
+        1595880,
+        1564420,
+        "new"
+      ],
+      [
+        1813500,
+        1777750,
+        "new"
+      ]
+    ],
+    [
+      [
+        0,
+        0,
+        "tie"
+      ],
+      [
+        0,
+        0,
+        "tie"
+      ],
+      [
+        0,
+        0,
+        "tie"
+      ],
+      [
+        0,
+        0,
+        "tie"
+      ],
+      [
+        0,
+        0,
+        "tie"
+      ],
+      [
+        0,
+        0,
+        "tie"
+      ],
+      [
+        0,
+        0,
+        "tie"
+      ],
+      [
+        0,
+        0,
+        "tie"
+      ],
+      [
+        0,
+        0,
+        "tie"
+      ],
+      [
+        0,
+        0,
+        "tie"
+      ]
+    ]
   ]
 }

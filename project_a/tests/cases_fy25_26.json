@@ -1798,5 +1798,605 @@
       "recommended_regime": "old",
       "savings": 67080
     }
+  },
+  {
+    "id": "FY25_061",
+    "category": "fy25_26_age_and_80d",
+    "description": "FY 2025-26 age 59, gross Rs 1000000, 80D self Rs 50000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2025-26",
+      "age": 59,
+      "gross_salary": 1000000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 150000,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 50000,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 775000,
+      "old_tax": 70200,
+      "new_taxable_income": 925000,
+      "new_tax": 0,
+      "recommended_regime": "new",
+      "savings": 70200
+    }
+  },
+  {
+    "id": "FY25_062",
+    "category": "fy25_26_age_and_80d",
+    "description": "FY 2025-26 age 60, gross Rs 1000000, 80D self Rs 50000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2025-26",
+      "age": 60,
+      "gross_salary": 1000000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 150000,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 50000,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 750000,
+      "old_tax": 62400,
+      "new_taxable_income": 925000,
+      "new_tax": 0,
+      "recommended_regime": "new",
+      "savings": 62400
+    }
+  },
+  {
+    "id": "FY25_063",
+    "category": "fy25_26_age_and_80d",
+    "description": "FY 2025-26 age 65, gross Rs 1500000, 80D self Rs 50000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2025-26",
+      "age": 65,
+      "gross_salary": 1500000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 150000,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 50000,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1250000,
+      "old_tax": 192400,
+      "new_taxable_income": 1425000,
+      "new_tax": 97500,
+      "recommended_regime": "new",
+      "savings": 94900
+    }
+  },
+  {
+    "id": "FY25_064",
+    "category": "fy25_26_age_and_80d",
+    "description": "FY 2025-26 age 79, gross Rs 1500000, 80D self Rs 50000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2025-26",
+      "age": 79,
+      "gross_salary": 1500000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 150000,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 50000,
+      "self_is_senior": false,
+      "section_80d_parents": 40000,
+      "parents_are_senior": true,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1210000,
+      "old_tax": 179920,
+      "new_taxable_income": 1425000,
+      "new_tax": 97500,
+      "recommended_regime": "new",
+      "savings": 82420
+    }
+  },
+  {
+    "id": "FY25_065",
+    "category": "fy25_26_age_and_80d",
+    "description": "FY 2025-26 age 80, gross Rs 1500000, 80D self Rs 50000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2025-26",
+      "age": 80,
+      "gross_salary": 1500000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 150000,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 50000,
+      "self_is_senior": false,
+      "section_80d_parents": 40000,
+      "parents_are_senior": true,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1210000,
+      "old_tax": 169520,
+      "new_taxable_income": 1425000,
+      "new_tax": 97500,
+      "recommended_regime": "new",
+      "savings": 72020
+    }
+  },
+  {
+    "id": "FY25_066",
+    "category": "fy25_26_age_and_80d",
+    "description": "FY 2025-26 age 85, gross Rs 2500000, 80D self Rs 60000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2025-26",
+      "age": 85,
+      "gross_salary": 2500000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 150000,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 60000,
+      "self_is_senior": false,
+      "section_80d_parents": 40000,
+      "parents_are_senior": true,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 2210000,
+      "old_tax": 481520,
+      "new_taxable_income": 2425000,
+      "new_tax": 319800,
+      "recommended_regime": "new",
+      "savings": 161720
+    }
+  },
+  {
+    "id": "FY25_067",
+    "category": "fy25_26_age_and_80d",
+    "description": "FY 2025-26 age 60, gross Rs 550000, 80D self Rs 0",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2025-26",
+      "age": 60,
+      "gross_salary": 550000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 150000,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 350000,
+      "old_tax": 0,
+      "new_taxable_income": 475000,
+      "new_tax": 0,
+      "recommended_regime": "tie",
+      "savings": 0
+    }
+  },
+  {
+    "id": "FY25_068",
+    "category": "fy25_26_age_and_80d",
+    "description": "FY 2025-26 age 80, gross Rs 550000, 80D self Rs 0",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2025-26",
+      "age": 80,
+      "gross_salary": 550000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 150000,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 350000,
+      "old_tax": 0,
+      "new_taxable_income": 475000,
+      "new_tax": 0,
+      "recommended_regime": "tie",
+      "savings": 0
+    }
+  },
+  {
+    "id": "FY25_069",
+    "category": "fy25_26_age_and_80d",
+    "description": "FY 2025-26 age 80, gross Rs 1050000, 80D self Rs 0",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2025-26",
+      "age": 80,
+      "gross_salary": 1050000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 150000,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 850000,
+      "old_tax": 72800,
+      "new_taxable_income": 975000,
+      "new_tax": 0,
+      "recommended_regime": "new",
+      "savings": 72800
+    }
+  },
+  {
+    "id": "FY25_070",
+    "category": "fy25_26_age_and_80d",
+    "description": "FY 2025-26 age 62, gross Rs 1275000, 80D self Rs 30000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2025-26",
+      "age": 62,
+      "gross_salary": 1275000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 150000,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 30000,
+      "self_is_senior": false,
+      "section_80d_parents": 40000,
+      "parents_are_senior": true,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1005000,
+      "old_tax": 115960,
+      "new_taxable_income": 1200000,
+      "new_tax": 0,
+      "recommended_regime": "new",
+      "savings": 115960
+    }
+  },
+  {
+    "id": "FY25_071",
+    "category": "fy25_26_age_and_80d",
+    "description": "FY 2025-26 age 55 with senior spouse, 80D self Rs 50,000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2025-26",
+      "age": 55,
+      "gross_salary": 1400000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 50000,
+      "self_is_senior": true,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1300000,
+      "old_tax": 210600,
+      "new_taxable_income": 1325000,
+      "new_tax": 81900,
+      "recommended_regime": "new",
+      "savings": 128700
+    }
+  },
+  {
+    "id": "FY25_072",
+    "category": "fy25_26_hra",
+    "description": "FY 2025-26 HRA gross Rs 1200000, rent Rs 240000, metro=True",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2025-26",
+      "age": 30,
+      "gross_salary": 1200000,
+      "basic_plus_da": 600000,
+      "hra_received": 240000,
+      "annual_rent_paid": 240000,
+      "is_metro_city": true,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 970000,
+      "old_tax": 110760,
+      "new_taxable_income": 1125000,
+      "new_tax": 0,
+      "recommended_regime": "new",
+      "savings": 110760
+    }
+  },
+  {
+    "id": "FY25_073",
+    "category": "fy25_26_hra",
+    "description": "FY 2025-26 HRA gross Rs 1200000, rent Rs 420000, metro=False",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2025-26",
+      "age": 30,
+      "gross_salary": 1200000,
+      "basic_plus_da": 600000,
+      "hra_received": 350000,
+      "annual_rent_paid": 420000,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 910000,
+      "old_tax": 98280,
+      "new_taxable_income": 1125000,
+      "new_tax": 0,
+      "recommended_regime": "new",
+      "savings": 98280
+    }
+  },
+  {
+    "id": "FY25_074",
+    "category": "fy25_26_hra",
+    "description": "FY 2025-26 HRA gross Rs 1800000, rent Rs 480000, metro=True",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2025-26",
+      "age": 30,
+      "gross_salary": 1800000,
+      "basic_plus_da": 900000,
+      "hra_received": 450000,
+      "annual_rent_paid": 480000,
+      "is_metro_city": true,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1360000,
+      "old_tax": 229320,
+      "new_taxable_income": 1725000,
+      "new_tax": 150800,
+      "recommended_regime": "new",
+      "savings": 78520
+    }
+  },
+  {
+    "id": "FY25_075",
+    "category": "fy25_26_hra",
+    "description": "FY 2025-26 HRA gross Rs 2400000, rent Rs 720000, metro=False",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2025-26",
+      "age": 30,
+      "gross_salary": 2400000,
+      "basic_plus_da": 1200000,
+      "hra_received": 600000,
+      "annual_rent_paid": 720000,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 1870000,
+      "old_tax": 388440,
+      "new_taxable_income": 2325000,
+      "new_tax": 292500,
+      "recommended_regime": "new",
+      "savings": 95940
+    }
+  },
+  {
+    "id": "FY25_076",
+    "category": "fy25_26_hra",
+    "description": "FY 2025-26 HRA gross Rs 900000, rent Rs 50000, metro=True",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2025-26",
+      "age": 30,
+      "gross_salary": 900000,
+      "basic_plus_da": 400000,
+      "hra_received": 160000,
+      "annual_rent_paid": 50000,
+      "is_metro_city": true,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 840000,
+      "old_tax": 83720,
+      "new_taxable_income": 825000,
+      "new_tax": 0,
+      "recommended_regime": "new",
+      "savings": 83720
+    }
+  },
+  {
+    "id": "FY25_077",
+    "category": "fy25_26_senior_surcharge",
+    "description": "FY 2025-26 age 82 surcharge gross Rs 5100000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2025-26",
+      "age": 82,
+      "gross_salary": 5100000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 5050000,
+      "old_tax": 1404000,
+      "new_taxable_income": 5025000,
+      "new_tax": 1149200,
+      "recommended_regime": "new",
+      "savings": 254800
+    }
+  },
+  {
+    "id": "FY25_078",
+    "category": "fy25_26_senior_surcharge",
+    "description": "FY 2025-26 age 82 surcharge gross Rs 10100000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2025-26",
+      "age": 82,
+      "gross_salary": 10100000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 10050000,
+      "old_tax": 3255200,
+      "new_taxable_income": 10025000,
+      "new_tax": 2977520,
+      "recommended_regime": "new",
+      "savings": 277680
+    }
+  },
+  {
+    "id": "FY25_079",
+    "category": "fy25_26_senior_surcharge",
+    "description": "FY 2025-26 age 65 surcharge gross Rs 20500000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2025-26",
+      "age": 65,
+      "gross_salary": 20500000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 20450000,
+      "old_tax": 7416760,
+      "new_taxable_income": 20425000,
+      "new_tax": 7115680,
+      "recommended_regime": "new",
+      "savings": 301080
+    }
+  },
+  {
+    "id": "FY25_080",
+    "category": "fy25_26_senior_surcharge",
+    "description": "FY 2025-26 age 70 surcharge gross Rs 51000000",
+    "verified_itd": false,
+    "input": {
+      "financial_year": "2025-26",
+      "age": 70,
+      "gross_salary": 51000000,
+      "basic_plus_da": 0,
+      "hra_received": 0,
+      "annual_rent_paid": 0,
+      "is_metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self": 0,
+      "self_is_senior": false,
+      "section_80d_parents": 0,
+      "parents_are_senior": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected": {
+      "old_taxable_income": 50950000,
+      "old_tax": 20241000,
+      "new_taxable_income": 50925000,
+      "new_tax": 19314750,
+      "recommended_regime": "new",
+      "savings": 926250
+    }
   }
 ]

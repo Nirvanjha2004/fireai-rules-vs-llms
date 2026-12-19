@@ -17,7 +17,12 @@ from google import genai
 from google.genai import types
 from pydantic import BaseModel, Field
 
-from project_a.engines.llm_query import DEFAULT_MODEL, INPUT_COST_PER_1M_USD, OUTPUT_COST_PER_1M_USD
+from project_a.engines.llm_query import (
+    DEFAULT_MODEL,
+    INPUT_COST_PER_1M_USD,
+    OUTPUT_COST_PER_1M_USD,
+    is_transient_error,
+)
 from project_a.schemas import ParseResult, TaxpayerInput
 
 load_dotenv()
@@ -254,7 +259,7 @@ def _validate_and_finalize(ext: ExtractedProfile) -> ParseResult:
 
 
 def parse_user_text(
-    text: str, model: str = DEFAULT_MODEL, max_retries: int = 4
+    text: str, model: str = DEFAULT_MODEL, max_retries: int = 6
 ) -> tuple[ParseResult, ParseMetrics]:
     """Parse free-text English or Hinglish into a structured TaxpayerInput or clarifications."""
     api_key = os.environ.get("GEMINI_API_KEY")
@@ -317,8 +322,8 @@ def parse_user_text(
             )
         except Exception as exc:
             last_err = f"{type(exc).__name__}: {exc}"
-            if "429" in last_err or "RESOURCE_EXHAUSTED" in last_err:
-                time.sleep(min(2.0 ** (attempt + 1), 20.0))
+            if is_transient_error(last_err) and attempt < max_retries - 1:
+                time.sleep(min(2.0 ** (attempt + 2), 30.0))
                 continue
             elapsed_ms = (time.perf_counter() - t0) * 1000.0
             return (

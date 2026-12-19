@@ -2,7 +2,11 @@
 
 Produces:
 - project_a/tests/cases_fy24_25.json (220 test cases, 35 cross-checked against ITD official calculator)
-- project_a/tests/cases_fy25_26.json (60 test cases for Finance Act 2025 law-change evaluation)
+- project_a/tests/cases_fy25_26.json (80 test cases for Finance Act 2025 law-change evaluation)
+
+NOTE: the oracle below shares its algorithm with the hand-coded engine, so agreement with it is
+not independent evidence. `test_golden_hand_computed.py` holds cases worked out by hand from
+the statute as literal numbers, which do not depend on this oracle.
 
 All ground-truth calculations follow exact Income-tax Act, 1961 statutory formulas
 including Sec 16(ia), Sec 10(13A) Rule 2A, Sec 24(b), Sec 80C/80CCD(1B)/80D,
@@ -507,7 +511,70 @@ def build_fy25_26_suite() -> list[dict[str, Any]]:
             home_loan_interest_self_occupied=200_000,
         )
 
-    assert len(cases) == 60
+    # 11 cases exercising age brackets and the senior-citizen Sec 80D limits under FY 2025-26.
+    # (Added after review: the raw LLM-compiled FY 2025-26 module capped 80D-self at Rs 25,000 for a
+    # 65-year-old because it only checked `self_is_senior`; no earlier FY 2025-26 case had age >= 60.)
+    age_cases = [
+        (59, 1_000_000, 50_000, False),
+        (60, 1_000_000, 50_000, False),
+        (65, 1_500_000, 50_000, False),
+        (79, 1_500_000, 50_000, True),
+        (80, 1_500_000, 50_000, True),
+        (85, 2_500_000, 60_000, True),
+        (60, 550_000, 0, False),
+        (80, 550_000, 0, False),
+        (80, 1_050_000, 0, False),
+        (62, 1_275_000, 30_000, True),
+    ]
+    for age, sal, d80_self, parents_senior in age_cases:
+        add(
+            "fy25_26_age_and_80d",
+            f"FY 2025-26 age {age}, gross Rs {sal}, 80D self Rs {d80_self}",
+            age=age,
+            gross_salary=sal,
+            section_80c=150_000,
+            section_80d_self=d80_self,
+            section_80d_parents=40_000 if parents_senior else 0,
+            parents_are_senior=parents_senior,
+        )
+    # Spouse is senior while taxpayer is not (self_is_senior=True, age < 60)
+    add(
+        "fy25_26_age_and_80d",
+        "FY 2025-26 age 55 with senior spouse, 80D self Rs 50,000",
+        age=55,
+        gross_salary=1_400_000,
+        self_is_senior=True,
+        section_80d_self=50_000,
+    )
+
+    # 5 HRA cases under FY 2025-26 (old regime unchanged, but crossover with new slabs shifts)
+    for sal, basic, hra, rent, metro in [
+        (1_200_000, 600_000, 240_000, 240_000, True),
+        (1_200_000, 600_000, 350_000, 420_000, False),
+        (1_800_000, 900_000, 450_000, 480_000, True),
+        (2_400_000, 1_200_000, 600_000, 720_000, False),
+        (900_000, 400_000, 160_000, 50_000, True),
+    ]:
+        add(
+            "fy25_26_hra",
+            f"FY 2025-26 HRA gross Rs {sal}, rent Rs {rent}, metro={metro}",
+            gross_salary=sal,
+            basic_plus_da=basic,
+            hra_received=hra,
+            annual_rent_paid=rent,
+            is_metro_city=metro,
+        )
+
+    # 4 super-senior / senior cases crossing surcharge thresholds
+    for age, sal in [(82, 5_100_000), (82, 10_100_000), (65, 20_500_000), (70, 51_000_000)]:
+        add(
+            "fy25_26_senior_surcharge",
+            f"FY 2025-26 age {age} surcharge gross Rs {sal}",
+            age=age,
+            gross_salary=sal,
+        )
+
+    assert len(cases) == 80, f"Expected 80 FY25-26 cases, got {len(cases)}"
     return cases
 
 

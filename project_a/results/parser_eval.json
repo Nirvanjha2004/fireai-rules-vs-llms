@@ -1,16 +1,23 @@
 {
   "total_cases": 50,
-  "status_accuracy_pct": 96.0,
+  "api_errors": 0,
+  "answered_cases": 50,
+  "status_correct_answered": 46,
+  "status_accuracy_pct": 92.0,
+  "status_accuracy_strict_pct": 92.0,
   "complete_cases": 30,
-  "complete_fields_exact": 29,
-  "complete_fields_exact_pct": 96.7,
-  "false_clarifications": 1,
+  "complete_cases_answered": 30,
+  "complete_fields_exact": 27,
+  "complete_fields_exact_pct": 90.0,
+  "false_clarifications": 3,
   "clarification_cases": 20,
+  "clarification_cases_answered": 20,
   "clarification_caught": 19,
   "clarification_recall_pct": 95.0,
-  "p50_latency_ms": 2138.7,
-  "p95_latency_ms": 2871.4,
-  "cost_per_1k_usd": 0.2013,
+  "clarification_recall_strict_pct": 95.0,
+  "p50_latency_ms": 1403.7,
+  "p95_latency_ms": 1776.0,
+  "cost_per_1k_usd": 0.2159,
   "records": [
     {
       "id": "NL_001",
@@ -20,7 +27,7 @@
       "status_ok": true,
       "field_mismatches": {},
       "clarifying_questions": [],
-      "latency_ms": 1776.31,
+      "latency_ms": 1492.4,
       "cost_usd": 0.0002021,
       "error": null
     },
@@ -32,7 +39,7 @@
       "status_ok": true,
       "field_mismatches": {},
       "clarifying_questions": [],
-      "latency_ms": 2163.92,
+      "latency_ms": 1523.08,
       "cost_usd": 0.00021520000000000003,
       "error": null
     },
@@ -43,11 +50,9 @@
       "got_status": "needs_clarification",
       "status_ok": false,
       "field_mismatches": {},
-      "clarifying_questions": [
-        "You mentioned living in your own house, but also claimed home loan interest. Is this home loan for the same self-occupied house or a different property?"
-      ],
-      "latency_ms": 1691.18,
-      "cost_usd": 0.0002382,
+      "clarifying_questions": [],
+      "latency_ms": 1240.36,
+      "cost_usd": 0.0002246,
       "error": null
     },
     {
@@ -58,7 +63,7 @@
       "status_ok": true,
       "field_mismatches": {},
       "clarifying_questions": [],
-      "latency_ms": 1729.57,
+      "latency_ms": 1399.63,
       "cost_usd": 0.00020680000000000004,
       "error": null
     },
@@ -70,8 +75,8 @@
       "status_ok": true,
       "field_mismatches": {},
       "clarifying_questions": [],
-      "latency_ms": 1736.21,
-      "cost_usd": 0.0002007,
+      "latency_ms": 1267.82,
+      "cost_usd": 0.0002011,
       "error": null
     },
     {
@@ -82,8 +87,8 @@
       "status_ok": true,
       "field_mismatches": {},
       "clarifying_questions": [],
-      "latency_ms": 1408.23,
-      "cost_usd": 0.0002142,
+      "latency_ms": 1289.25,
+      "cost_usd": 0.0002126,
       "error": null
     },
     {
@@ -94,7 +99,7 @@
       "status_ok": true,
       "field_mismatches": {},
       "clarifying_questions": [],
-      "latency_ms": 1556.21,
+      "latency_ms": 1183.76,
       "cost_usd": 0.0001999,
       "error": null
     },
@@ -106,7 +111,7 @@
       "status_ok": true,
       "field_mismatches": {},
       "clarifying_questions": [],
-      "latency_ms": 1848.07,
+      "latency_ms": 1555.25,
       "cost_usd": 0.0002053,
       "error": null
     },
@@ -118,7 +123,7 @@
       "status_ok": true,
       "field_mismatches": {},
       "clarifying_questions": [],
-      "latency_ms": 1349.18,
+      "latency_ms": 1476.32,
       "cost_usd": 0.000209,
       "error": null
     },
@@ -130,7 +135,7 @@
       "status_ok": true,
       "field_mismatches": {},
       "clarifying_questions": [],
-      "latency_ms": 2241.93,
+      "latency_ms": 1374.8,
       "cost_usd": 0.00021180000000000003,
       "error": null
     },
@@ -142,7 +147,7 @@
       "status_ok": true,
       "field_mismatches": {},
       "clarifying_questions": [],
-      "latency_ms": 1594.43,
+      "latency_ms": 1374.36,
       "cost_usd": 0.00020060000000000002,
       "error": null
     },
@@ -154,7 +159,7 @@
       "status_ok": true,
       "field_mismatches": {},
       "clarifying_questions": [],
-      "latency_ms": 2052.69,
+      "latency_ms": 1154.52,
       "cost_usd": 0.0002201,
       "error": null
     },
@@ -166,8 +171,8 @@
       "status_ok": true,
       "field_mismatches": {},
       "clarifying_questions": [],
-      "latency_ms": 1732.55,
-      "cost_usd": 0.00020160000000000002,
+      "latency_ms": 1343.68,
+      "cost_usd": 0.000202,
       "error": null
     },
     {
@@ -178,7 +183,7 @@
       "status_ok": true,
       "field_mismatches": {},
       "clarifying_questions": [],
-      "latency_ms": 1552.27,
+      "latency_ms": 1179.9,
       "cost_usd": 0.0002191,
       "error": null
     },
@@ -190,7 +195,7 @@
       "status_ok": true,
       "field_mismatches": {},
       "clarifying_questions": [],
-      "latency_ms": 1887.27,
+      "latency_ms": 1284.92,
       "cost_usd": 0.00021020000000000001,
       "error": null
     },
@@ -202,7 +207,7 @@
       "status_ok": true,
       "field_mismatches": {},
       "clarifying_questions": [],
-      "latency_ms": 2060.02,
+      "latency_ms": 1564.32,
       "cost_usd": 0.00020030000000000002,
       "error": null
     },
@@ -214,7 +219,7 @@
       "status_ok": true,
       "field_mismatches": {},
       "clarifying_questions": [],
-      "latency_ms": 1960.3,
+      "latency_ms": 1158.52,
       "cost_usd": 0.0002007,
       "error": null
     },
@@ -226,7 +231,7 @@
       "status_ok": true,
       "field_mismatches": {},
       "clarifying_questions": [],
-      "latency_ms": 1560.1,
+      "latency_ms": 1572.29,
       "cost_usd": 0.00021690000000000001,
       "error": null
     },
@@ -238,8 +243,8 @@
       "status_ok": true,
       "field_mismatches": {},
       "clarifying_questions": [],
-      "latency_ms": 1957.62,
-      "cost_usd": 0.0002057,
+      "latency_ms": 1272.91,
+      "cost_usd": 0.0002061,
       "error": null
     },
     {
@@ -250,7 +255,7 @@
       "status_ok": true,
       "field_mismatches": {},
       "clarifying_questions": [],
-      "latency_ms": 1810.09,
+      "latency_ms": 1278.48,
       "cost_usd": 0.000209,
       "error": null
     },
@@ -262,8 +267,8 @@
       "status_ok": true,
       "field_mismatches": {},
       "clarifying_questions": [],
-      "latency_ms": 2235.06,
-      "cost_usd": 0.0002032,
+      "latency_ms": 1458.45,
+      "cost_usd": 0.0002028,
       "error": null
     },
     {
@@ -274,7 +279,7 @@
       "status_ok": true,
       "field_mismatches": {},
       "clarifying_questions": [],
-      "latency_ms": 2185.71,
+      "latency_ms": 1373.41,
       "cost_usd": 0.00021410000000000003,
       "error": null
     },
@@ -282,12 +287,14 @@
       "id": "NL_023",
       "style": "hinglish",
       "expected_status": "complete",
-      "got_status": "complete",
-      "status_ok": true,
+      "got_status": "needs_clarification",
+      "status_ok": false,
       "field_mismatches": {},
-      "clarifying_questions": [],
-      "latency_ms": 2286.0,
-      "cost_usd": 0.00021110000000000004,
+      "clarifying_questions": [
+        "Since you mentioned it is your own house, is the home loan interest for a property you live in, or is it let-out/vacant?"
+      ],
+      "latency_ms": 1519.31,
+      "cost_usd": 0.00024230000000000003,
       "error": null
     },
     {
@@ -298,7 +305,7 @@
       "status_ok": true,
       "field_mismatches": {},
       "clarifying_questions": [],
-      "latency_ms": 2756.55,
+      "latency_ms": 1195.75,
       "cost_usd": 0.0002008,
       "error": null
     },
@@ -310,7 +317,7 @@
       "status_ok": true,
       "field_mismatches": {},
       "clarifying_questions": [],
-      "latency_ms": 1816.58,
+      "latency_ms": 1437.04,
       "cost_usd": 0.0002101,
       "error": null
     },
@@ -322,8 +329,8 @@
       "status_ok": true,
       "field_mismatches": {},
       "clarifying_questions": [],
-      "latency_ms": 2017.93,
-      "cost_usd": 0.00020560000000000004,
+      "latency_ms": 1269.75,
+      "cost_usd": 0.00020520000000000003,
       "error": null
     },
     {
@@ -334,7 +341,7 @@
       "status_ok": true,
       "field_mismatches": {},
       "clarifying_questions": [],
-      "latency_ms": 2175.53,
+      "latency_ms": 1446.09,
       "cost_usd": 0.00021070000000000003,
       "error": null
     },
@@ -346,8 +353,8 @@
       "status_ok": true,
       "field_mismatches": {},
       "clarifying_questions": [],
-      "latency_ms": 2825.06,
-      "cost_usd": 0.0002011,
+      "latency_ms": 1405.74,
+      "cost_usd": 0.0002007,
       "error": null
     },
     {
@@ -358,7 +365,7 @@
       "status_ok": true,
       "field_mismatches": {},
       "clarifying_questions": [],
-      "latency_ms": 4454.05,
+      "latency_ms": 1391.52,
       "cost_usd": 0.0002053,
       "error": null
     },
@@ -366,11 +373,13 @@
       "id": "NL_030",
       "style": "hinglish",
       "expected_status": "complete",
-      "got_status": "complete",
-      "status_ok": true,
+      "got_status": "needs_clarification",
+      "status_ok": false,
       "field_mismatches": {},
-      "clarifying_questions": [],
-      "latency_ms": 2449.2,
+      "clarifying_questions": [
+        "You mentioned living in your own house with zero rent, yet also claiming rent/HRA. Could you clarify whether you actually pay rent?"
+      ],
+      "latency_ms": 1660.13,
       "cost_usd": 0.00021040000000000002,
       "error": null
     },
@@ -382,17 +391,18 @@
       "status_ok": true,
       "field_mismatches": {},
       "clarifying_questions": [
-        "What is your annual gross salary?",
-        "What is your Basic salary plus Dearness Allowance?",
+        "What is your gross annual salary?",
+        "What is your basic salary + DA?",
         "How much HRA do you receive from your employer?",
+        "What is your age?",
         "What is your annual gross salary in INR?",
         "Which Financial Year should we calculate for: FY 2024-25 or FY 2025-26?",
         "What is your exact age (needed for <60, 60-79, and 80+ tax slabs)?",
         "What is your annual Basic Salary + Dearness Allowance (required for HRA)?",
         "How much annual HRA do you receive from your employer?"
       ],
-      "latency_ms": 2871.39,
-      "cost_usd": 0.0002234,
+      "latency_ms": 1775.95,
+      "cost_usd": 0.00023060000000000002,
       "error": null
     },
     {
@@ -403,14 +413,14 @@
       "status_ok": true,
       "field_mismatches": {},
       "clarifying_questions": [
-        "What is your Basic + DA salary?",
-        "How much HRA do you receive from your employer?",
+        "What is your Basic salary plus Dearness Allowance (DA) component?",
+        "What is the HRA component received from your employer?",
         "What is your exact age (needed for <60, 60-79, and 80+ tax slabs)?",
         "What is your annual Basic Salary + Dearness Allowance (required for HRA)?",
         "How much annual HRA do you receive from your employer?"
       ],
-      "latency_ms": 2589.04,
-      "cost_usd": 0.00021960000000000003,
+      "latency_ms": 1283.56,
+      "cost_usd": 0.00022200000000000003,
       "error": null
     },
     {
@@ -423,7 +433,7 @@
       "clarifying_questions": [
         "Are your parents aged 60 or above (senior citizens)? This changes your Section 80D cap from Rs 25,000 to Rs 50,000."
       ],
-      "latency_ms": 2283.88,
+      "latency_ms": 1407.3,
       "cost_usd": 0.00020140000000000002,
       "error": null
     },
@@ -435,11 +445,11 @@
       "status_ok": true,
       "field_mismatches": {},
       "clarifying_questions": [
-        "Which city do you live in for HRA calculation?",
+        "Which city do you live in for HRA exemption calculation?",
         "Which city is your rented house in (metro: Mumbai/Delhi/Kolkata/Chennai vs non-metro)?"
       ],
-      "latency_ms": 2208.11,
-      "cost_usd": 0.00021830000000000002,
+      "latency_ms": 1337.0,
+      "cost_usd": 0.00021870000000000003,
       "error": null
     },
     {
@@ -450,10 +460,10 @@
       "status_ok": true,
       "field_mismatches": {},
       "clarifying_questions": [
-        "Aapka financial year kaun sa hai (2024-25 ya 2025-26)?",
-        "Aapki age kitni hai?",
-        "Aap kitna annual rent pay karte hain aur kis city mein rehte hain?",
-        "Aapne LIC aur PPF mein kitna invest kiya hai?",
+        "Which financial year are you filing for (2024-25 or 2025-26)?",
+        "What is your age?",
+        "How much annual rent do you pay and in which city?",
+        "What are the specific amounts for your LIC and PPF investments under Section 80C?",
         "Which Financial Year should we calculate for: FY 2024-25 or FY 2025-26?",
         "What is your exact age (needed for <60, 60-79, and 80+ tax slabs)?",
         "What is your annual Basic Salary + Dearness Allowance (required for HRA)?",
@@ -462,8 +472,8 @@
         "Which city is your rented house in (metro: Mumbai/Delhi/Kolkata/Chennai vs non-metro)?",
         "You mentioned deductions/investments without exact amounts. Could you share the exact INR amounts?"
       ],
-      "latency_ms": 2113.44,
-      "cost_usd": 0.00024230000000000003,
+      "latency_ms": 1557.18,
+      "cost_usd": 0.00024070000000000002,
       "error": null
     },
     {
@@ -474,11 +484,12 @@
       "status_ok": true,
       "field_mismatches": {},
       "clarifying_questions": [
-        "Could you rephrase your salary and deduction details?"
+        "What is your exact age, as it is needed to determine the correct tax slab and senior citizen deduction limits?",
+        "What is your exact age (needed for <60, 60-79, and 80+ tax slabs)?"
       ],
-      "latency_ms": 2197.17,
-      "cost_usd": 0.0,
-      "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+      "latency_ms": 1534.38,
+      "cost_usd": 0.00021580000000000001,
+      "error": null
     },
     {
       "id": "NL_037",
@@ -488,11 +499,11 @@
       "status_ok": true,
       "field_mismatches": {},
       "clarifying_questions": [
-        "What is the split between the principal and interest components of your home loan EMI?",
+        "Could you please provide the split between the principal and interest components of your monthly home loan EMI?",
         "You gave your total home-loan EMI. How much of it is the annual interest component (Section 24(b)) vs principal (Section 80C)?"
       ],
-      "latency_ms": 2406.08,
-      "cost_usd": 0.00021480000000000002,
+      "latency_ms": 1359.52,
+      "cost_usd": 0.00021600000000000002,
       "error": null
     },
     {
@@ -503,11 +514,11 @@
       "status_ok": true,
       "field_mismatches": {},
       "clarifying_questions": [
-        "Could you please provide your annual or monthly gross salary before tax and PF deductions, rather than your in-hand salary?",
+        "Could you please provide your annual gross salary (before tax and deductions) instead of just the in-hand salary?",
         "You shared your in-hand salary; please provide your annual gross salary (before tax and PF)."
       ],
-      "latency_ms": 3446.15,
-      "cost_usd": 0.00021180000000000003,
+      "latency_ms": 1350.04,
+      "cost_usd": 0.00021140000000000002,
       "error": null
     },
     {
@@ -518,10 +529,10 @@
       "status_ok": true,
       "field_mismatches": {},
       "clarifying_questions": [
-        "Which financial year would you like to calculate the tax for (2024-25 or 2025-26)?",
+        "Which financial year would you like to calculate taxes for (2024-25 or 2025-26)?",
         "Which Financial Year should we calculate for: FY 2024-25 or FY 2025-26?"
       ],
-      "latency_ms": 2328.27,
+      "latency_ms": 1463.93,
       "cost_usd": 0.0002143,
       "error": null
     },
@@ -533,11 +544,11 @@
       "status_ok": true,
       "field_mismatches": {},
       "clarifying_questions": [
-        "What is the exact HRA component received from your employer?",
+        "What is the HRA received from your employer?",
         "How much annual HRA do you receive from your employer?"
       ],
-      "latency_ms": 3281.47,
-      "cost_usd": 0.00021600000000000002,
+      "latency_ms": 1401.41,
+      "cost_usd": 0.00021520000000000003,
       "error": null
     },
     {
@@ -548,11 +559,11 @@
       "status_ok": true,
       "field_mismatches": {},
       "clarifying_questions": [
-        "Do you live in your own house or are you living in a rented house in Mumbai for which you are paying rent?",
+        "Do you live in your own house or are you paying rent in Mumbai for HRA exemption?",
         "You mentioned living in your own house with zero rent, yet also claiming rent/HRA. Could you clarify whether you actually pay rent?"
       ],
-      "latency_ms": 1858.88,
-      "cost_usd": 0.0002335,
+      "latency_ms": 1421.72,
+      "cost_usd": 0.0002311,
       "error": null
     },
     {
@@ -563,11 +574,11 @@
       "status_ok": true,
       "field_mismatches": {},
       "clarifying_questions": [
-        "You mentioned you are 28 years old, but you asked for the senior citizen 80D limit of Rs 50,000 for your own health insurance. Are you sure you qualify as a senior citizen?",
+        "You mentioned you are 28 years old, but you asked for the senior citizen 80D limit of Rs 50,000 for your own health insurance. Since you are below 60, the standard self health insurance limit is Rs 25,000. Are your parents senior citizens, or is your age different?",
         "You stated your age is 28 (below 60), so the Rs 50,000 senior-citizen 80D self limit does not apply unless your spouse is 60+. Could you clarify?"
       ],
-      "latency_ms": 1944.76,
-      "cost_usd": 0.0002369,
+      "latency_ms": 1824.28,
+      "cost_usd": 0.0002505,
       "error": null
     },
     {
@@ -578,11 +589,11 @@
       "status_ok": true,
       "field_mismatches": {},
       "clarifying_questions": [
-        "Your basic salary is stated as 14 lakhs while your gross salary is 10 lakhs, which is a contradiction. Could you please clarify the correct gross and basic salary amounts?",
+        "Your basic salary (14 lakhs) is greater than your gross salary (10 lakhs). Could you please clarify your correct gross salary and basic salary amounts?",
         "Your Basic+DA (Rs 1,400,000) exceeds your gross salary (Rs 1,000,000). Could you check these figures?"
       ],
-      "latency_ms": 2266.07,
-      "cost_usd": 0.00023420000000000003,
+      "latency_ms": 1374.79,
+      "cost_usd": 0.0002302,
       "error": null
     },
     {
@@ -593,11 +604,11 @@
       "status_ok": true,
       "field_mismatches": {},
       "clarifying_questions": [
-        "You mentioned that you don't have any home loan at all, but you also claimed a home loan interest deduction under Section 24(b) of Rs 2,00,000. Do you have an active home loan or not?",
+        "You mentioned that you do not have any home loan at all, but you also claimed a home loan interest deduction of Rs 2,00,000. Do you have a home loan or not?",
         "You mentioned having no home loan yet also stated home-loan interest under Section 24(b). Could you clarify?"
       ],
-      "latency_ms": 1875.25,
-      "cost_usd": 0.00024419999999999997,
+      "latency_ms": 1560.62,
+      "cost_usd": 0.00024100000000000003,
       "error": null
     },
     {
@@ -608,11 +619,11 @@
       "status_ok": true,
       "field_mismatches": {},
       "clarifying_questions": [
-        "Do you live in Mumbai or Pune for work to calculate HRA correctly?",
+        "Which city do you primarily reside in for the purpose of HRA calculation: Mumbai or Pune?",
         "You mentioned two different cities (metro and non-metro) for the same residence. Which city is the rented house in?"
       ],
-      "latency_ms": 2690.33,
-      "cost_usd": 0.00022610000000000002,
+      "latency_ms": 6238.1,
+      "cost_usd": 0.00022689999999999999,
       "error": null
     },
     {
@@ -623,11 +634,12 @@
       "status_ok": true,
       "field_mismatches": {},
       "clarifying_questions": [
-        "Could you rephrase your salary and deduction details?"
+        "Your parents are 55 years old, but the higher Rs 50,000 deduction under Section 80D is only applicable if they are senior citizens (aged 60 or above). For parents below 60, the maximum deduction limit is Rs 25,000. Would you like to adjust the 80D claim for parents to Rs 25,000?",
+        "Your parents are aged 55 (under 60), so they qualify for the Rs 25,000 non-senior 80D limit rather than Rs 50,000. Please confirm."
       ],
-      "latency_ms": 1880.55,
-      "cost_usd": 0.0,
-      "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+      "latency_ms": 1506.95,
+      "cost_usd": 0.000253,
+      "error": null
     },
     {
       "id": "NL_047",
@@ -637,8 +649,8 @@
       "status_ok": false,
       "field_mismatches": {},
       "clarifying_questions": [],
-      "latency_ms": 2456.63,
-      "cost_usd": 0.00020630000000000003,
+      "latency_ms": 1483.56,
+      "cost_usd": 0.0002067,
       "error": null
     },
     {
@@ -649,11 +661,14 @@
       "status_ok": true,
       "field_mismatches": {},
       "clarifying_questions": [
-        "Could you rephrase your salary and deduction details?"
+        "You have multiple financial years (2024-25 and 2025-26) mentioned. Which one would you like to calculate for first?",
+        "You entered a negative gross salary of -5,00,000. Is this correct?",
+        "Gross salary cannot be negative. Could you confirm your annual gross salary in INR?",
+        "You mentioned multiple financial years. Should we calculate for FY 2024-25 or FY 2025-26?"
       ],
-      "latency_ms": 2182.13,
-      "cost_usd": 0.0,
-      "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+      "latency_ms": 2445.31,
+      "cost_usd": 0.00023970000000000003,
+      "error": null
     },
     {
       "id": "NL_049",
@@ -663,11 +678,11 @@
       "status_ok": true,
       "field_mismatches": {},
       "clarifying_questions": [
-        "You mentioned your age is 65, but also stated you are in the below-60 general category. Could you please clarify your correct age group?",
+        "You mentioned you are 65 years old but also stated you are in the below-60 general category. Which tax slab category applies to you?",
         "You stated your age is 65 yet requested the below-60 general slab. Could you confirm your age?"
       ],
-      "latency_ms": 2782.63,
-      "cost_usd": 0.00022590000000000002,
+      "latency_ms": 1505.7,
+      "cost_usd": 0.0002275,
       "error": null
     },
     {
@@ -678,11 +693,11 @@
       "status_ok": true,
       "field_mismatches": {},
       "clarifying_questions": [
-        "Your basic salary and HRA received total 18 lakhs, which is more than your stated gross salary of 15 lakhs. Could you please verify these salary components?",
+        "Your HRA received (10 lakhs) and basic salary (8 lakhs) combined exceed your gross salary (15 lakhs). Please verify these amounts.",
         "Your Basic+DA (Rs 800,000) + HRA (Rs 1,000,000) exceeds your gross salary (Rs 1,500,000). Could you confirm?"
       ],
-      "latency_ms": 2671.1,
-      "cost_usd": 0.00023620000000000002,
+      "latency_ms": 1401.7,
+      "cost_usd": 0.00022860000000000003,
       "error": null
     }
   ]

@@ -31,7 +31,8 @@ def _format_engine_table(bench: dict) -> str:
         rows.append(
             [
                 label,
-                f"{m['rupee_exact']}/{m['cases_evaluated']} ({m['rupee_exact_pct']}%)",
+                f"{m['rupee_exact']}/{m['cases_evaluated']} ({m['rupee_exact_pct']}%)"
+                + (f" [{m['rupee_exact_pct_answered']}% of {m['answered']} answered; {m['api_errors']} API err]" if m.get("api_errors") else ""),
                 m["determinism_10x"],
                 f"{m['p50_latency_ms']} ms",
                 f"{m['p95_latency_ms']} ms",
@@ -82,9 +83,10 @@ def main() -> None:
 
     p_rows = [
         ["Total NL Cases", p_res["total_cases"]],
-        ["Status Accuracy (complete vs clarify)", f"{p_res['status_accuracy_pct']}%"],
-        ["Complete Cases Field-Exact", f"{p_res['complete_fields_exact']}/{p_res['complete_cases']} ({p_res['complete_fields_exact_pct']}%)"],
-        ["Incomplete/Contradictory Clarification Recall", f"{p_res['clarification_caught']}/{p_res['clarification_cases']} ({p_res['clarification_recall_pct']}%)"],
+        ["API Errors (excluded below; counted as misses in strict)", p_res.get("api_errors", 0)],
+        ["Status Accuracy (answered / strict)", f"{p_res['status_accuracy_pct']}% / {p_res.get('status_accuracy_strict_pct', '-')}%"],
+        ["Complete Cases Field-Exact", f"{p_res['complete_fields_exact']}/{p_res.get('complete_cases_answered', p_res['complete_cases'])} ({p_res['complete_fields_exact_pct']}%)"],
+        ["Incomplete/Contradictory Clarification Recall (answered / strict)", f"{p_res['clarification_caught']}/{p_res.get('clarification_cases_answered', p_res['clarification_cases'])} ({p_res['clarification_recall_pct']}%) / {p_res.get('clarification_recall_strict_pct', '-')}%"],
         ["False Clarifications", p_res["false_clarifications"]],
         ["p50 / p95 Latency", f"{p_res['p50_latency_ms']} ms / {p_res['p95_latency_ms']} ms"],
         ["Cost / 1k Requests", f"${p_res['cost_per_1k_usd']:.4f}"],

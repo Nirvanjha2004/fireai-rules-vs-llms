@@ -60,6 +60,11 @@ class LLMCallMetrics:
     error: str | None = None
 
 
+def is_transient_error(err: str) -> bool:
+    """Rate-limit (429) and overload (503) errors are worth retrying; others are not."""
+    return any(tok in err for tok in ("429", "RESOURCE_EXHAUSTED", "503", "UNAVAILABLE"))
+
+
 def load_rule_text(fy: FinancialYear) -> str:
     filename = f"fy_{fy.replace('-', '_')}_rules.txt"
     path = DOCS_DIR / filename
@@ -79,7 +84,7 @@ def calculate_tax_llm(
     inp: TaxpayerInput,
     model: str = DEFAULT_MODEL,
     temperature: float = 0.0,
-    max_retries: int = 4,
+    max_retries: int = 6,
 ) -> tuple[LLMQueryResponse | None, LLMCallMetrics]:
     """Compute Old & New regime tax by prompting Gemini with official rule text."""
     rule_text = load_rule_text(inp.financial_year)
@@ -129,8 +134,8 @@ def calculate_tax_llm(
             )
         except Exception as exc:
             last_err = f"{type(exc).__name__}: {exc}"
-            if "429" in last_err or "RESOURCE_EXHAUSTED" in last_err:
-                time.sleep(min(2.0 ** (attempt + 1), 20.0))
+            if is_transient_error(last_err) and attempt < max_retries - 1:
+                time.sleep(min(2.0 ** (attempt + 2), 30.0))
                 continue
             elapsed_ms = (time.perf_counter() - t0) * 1000.0
             return None, LLMCallMetrics(
